@@ -1,0 +1,1057 @@
+{
+  "date": "2026-11-29",
+  "total_duration_sec": 412.426,
+  "cache_hits": 43,
+  "cache_misses": 61,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Nov 29.",
+      "start_sec": 0.0,
+      "end_sec": 4.557,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/07bb11620e47723fa735546da1d33523ddf3087031589bd41d729af07f35ec88.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜11 月 29 日。",
+      "start_sec": 4.957,
+      "end_sec": 10.328,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bae46a372d8222eb43e6c97095280793eabc634d49dfafd69c2d1baa3f60e8b3.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：蔣萬安連任臺北市長",
+      "start_sec": 11.328,
+      "end_sec": 14.859,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fbd81e7613e2fa2a0b35d57131d0afb1a2f8f2e76f65c8f3c0b877e6fb4e2a65.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taipei Mayor Chiang Wan-an secured his re-election on Saturday.",
+      "start_sec": 15.459,
+      "end_sec": 21.2,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/034d34db54b11c0a17e5bc5d3708b575a9ffd5b00e5347893a43388b6c3f1a70.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺北市長蔣萬安於週六成功連任。",
+      "start_sec": 22.0,
+      "end_sec": 25.651,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/19714897e259f4b4ed499475a367796734f5e3a0d69b3e06b7b65817c82c5970.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "secured",
+      "start_sec": 26.251,
+      "end_sec": 27.428,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4d705b9127174d4ebad3cdcc7a3f1506fa0a255835ffbf071eb1e1b520b46501.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "secured"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, E, C, U, R, E, D",
+      "start_sec": 27.828,
+      "end_sec": 29.101,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4c17789aa88110f7c4cd480c3ed70d24e4a71086d1f22c32b697601e3f74d07b.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "secured"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "secured",
+      "start_sec": 29.501,
+      "end_sec": 30.678,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4d705b9127174d4ebad3cdcc7a3f1506fa0a255835ffbf071eb1e1b520b46501.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "secured"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，確保；獲得。",
+      "start_sec": 31.078,
+      "end_sec": 35.089,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/da87187cd95bc7d625437711fe4215ee9865ec022170bc5380217f8d70ac1dee.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "secured"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "He represents the Kuomintang (KMT) party.",
+      "start_sec": 35.489,
+      "end_sec": 39.957,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d99c2db00fdfa4c861264cda65576eb264a626cb7d05175b43ecb4657fe67aeb.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "他代表中國國民黨（KMT）。",
+      "start_sec": 40.757,
+      "end_sec": 44.848,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3ac6c7f2e5a25490aa5cfab8a12654321d9b861b8b2d70616175ad37c78b167b.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Chiang won against Democratic Progressive Party (DPP) challenger Puma Shen.",
+      "start_sec": 45.448,
+      "end_sec": 53.078,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/52354f7838767f381d0687a27d0574216c7ce0c20f32495adc1071df9c8b48b1.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "蔣萬安擊敗了民主進步黨（DPP）的挑戰者沈伯洋。",
+      "start_sec": 53.878,
+      "end_sec": 60.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1b90e46eccca92fb9089195186c5359259c64be92931a03f82ea15499a353d3e.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "challenger",
+      "start_sec": 60.649,
+      "end_sec": 62.054,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9ca9fb3c090bfafc64eacee4611b6d09afd24f89b8573249be68cc990967686b.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "challenger"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, H, A, L, L, E, N, G, E, R",
+      "start_sec": 62.454,
+      "end_sec": 63.917,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d8a29b169409fb86091b939cbef7d756610d61b5904ad2aa8698ed80838c48c9.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "challenger"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "challenger",
+      "start_sec": 64.317,
+      "end_sec": 65.723,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9ca9fb3c090bfafc64eacee4611b6d09afd24f89b8573249be68cc990967686b.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "challenger"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，挑戰者。",
+      "start_sec": 66.123,
+      "end_sec": 69.174,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/238db9554a2e524798459eb4b4aa57db1277562b75f592c9b36a22ac4a3199cd.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "challenger"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taipei is considered a traditional stronghold for the KMT.",
+      "start_sec": 69.574,
+      "end_sec": 75.177,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/388a8bd661b292bf31816b5402f4a47f36105a10f1030b15605b76a8500fab5f.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺北被視為國民黨的傳統票倉。",
+      "start_sec": 75.977,
+      "end_sec": 78.908,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e2368d07149ad808925662a4dcb9b932b21431fe93ce0a5016437a8ae7c9d469.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "stronghold",
+      "start_sec": 79.508,
+      "end_sec": 81.296,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/67ba30922dff909c99cde2663a03d732fa3dcbfb1179e4b7f5d5f2a66b2dc09e.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "stronghold"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, T, R, O, N, G, H, O, L, D",
+      "start_sec": 81.696,
+      "end_sec": 83.111,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9898f02dd6ab3c7adb2529af1f9217237d4562cae41ac894c61b06863451fabd.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "stronghold"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "stronghold",
+      "start_sec": 83.511,
+      "end_sec": 85.298,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/67ba30922dff909c99cde2663a03d732fa3dcbfb1179e4b7f5d5f2a66b2dc09e.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "stronghold"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，根據地；堡壘。",
+      "start_sec": 85.698,
+      "end_sec": 89.789,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/72c759fa7e541d6cc61aabba7d485d5ea1493e6cd83426a82355ac85d2526913.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "stronghold"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The election results were announced on November 28, 2026.",
+      "start_sec": 90.189,
+      "end_sec": 95.985,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/de57e2c4a35e73ebeecaa7f7145f55cf99c0bca50174722b774b170b5100e772.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "選舉結果於 2026 年 11 月 28 日公布。",
+      "start_sec": 96.785,
+      "end_sec": 102.116,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/24ccd9adddc7673c2571ca44bb3ba9451e35e284e5c122753f8ad9e2dd0836da.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：輝達暫停對四個亞洲國家出貨人工智慧伺服器",
+      "start_sec": 104.216,
+      "end_sec": 111.347,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/98ce4ddfdf51c75d5f05612b855b733fd5e04a4c0dc8789c2fbb042970b630fd.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Nvidia has reportedly halted shipments of AI servers to four Asian nations.",
+      "start_sec": 111.947,
+      "end_sec": 118.547,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5863560d3b65f21b152c2e08d43d726d10687e5aa2027a44ed987a6382f263f2.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "據報導，輝達已暫停向四個亞洲國家出貨人工智慧伺服器。",
+      "start_sec": 119.347,
+      "end_sec": 125.098,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0cbd437e14fee0d48fa097db62d699f48222a19164b7ee4195de7793fb3ba880.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "reportedly",
+      "start_sec": 125.698,
+      "end_sec": 126.866,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/edd0e66a3129e42a2a481d86b08a54f6ad8cf508e289ca64e2e00441a68ffe9d.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "reportedly"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, P, O, R, T, E, D, L, Y",
+      "start_sec": 127.266,
+      "end_sec": 128.86,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a1e57b779c00c7c50e0a75294e247584e6308d8e94c38a08997d20fa78e86c93.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "reportedly"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "reportedly",
+      "start_sec": 129.26,
+      "end_sec": 130.428,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/edd0e66a3129e42a2a481d86b08a54f6ad8cf508e289ca64e2e00441a68ffe9d.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "reportedly"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，據報導。",
+      "start_sec": 130.828,
+      "end_sec": 134.119,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/56e2db2d6aad14f2a7944cad6e81dca93852fa91f7e43ebf8964ad8b27911218.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "reportedly"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "halted",
+      "start_sec": 134.519,
+      "end_sec": 135.984,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/10baa09814ee5771e7387db2b39e583c45eb40f6221482316154e74d80ba5353.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "halted"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "H, A, L, T, E, D",
+      "start_sec": 136.384,
+      "end_sec": 141.24,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ba29bc535bd87974ec80bfc8ced3d30c61bae4f11fcffdad1d0de98cfa7d7ff8.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "halted"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "halted",
+      "start_sec": 141.64,
+      "end_sec": 143.105,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/10baa09814ee5771e7387db2b39e583c45eb40f6221482316154e74d80ba5353.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "halted"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，暫停；停止。",
+      "start_sec": 143.505,
+      "end_sec": 147.586,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5ef2fbc611fcbc1808c6656ac209e0e91d1c3454f891e7ccde17797e0a21ab42.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "halted"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These countries include Malaysia, Singapore, Thailand, and Indonesia.",
+      "start_sec": 147.986,
+      "end_sec": 153.803,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6e8078841160197efd9a2901bf95a4538caf9ad0d6fd2b0f651ea5b928633c71.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些國家包括馬來西亞、新加坡、泰國和印尼。",
+      "start_sec": 154.603,
+      "end_sec": 159.184,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/03404c6146ed218fe9d8f9936fde8f18e4098f2718e87959d7d05af7a5680c4c.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The move follows tighter U.S. export controls on advanced AI chips.",
+      "start_sec": 159.784,
+      "end_sec": 164.985,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eb470f65e1f44a57312bed9b9581be0ee19ae884fdcbec9e607a7a53c18fc12c.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "此舉是為了配合美國對先進人工智慧晶片更嚴格的出口管制。",
+      "start_sec": 165.785,
+      "end_sec": 171.935,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/956483d392d8d33a1abee32c5f75863ba2d8861aa34a518517eda8ae8f771458.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "export",
+      "start_sec": 172.535,
+      "end_sec": 173.907,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7ae1ba5f8803168ba37b2f1e1f260b5c64884148ad10bc75d54a550a1ca6180c.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "export"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "E, X, P, O, R, T",
+      "start_sec": 174.307,
+      "end_sec": 179.316,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b403aaee7fba1706085f27c664dfb40a23e968b087fd209339708c92b032900f.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "export"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "export",
+      "start_sec": 179.716,
+      "end_sec": 181.087,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7ae1ba5f8803168ba37b2f1e1f260b5c64884148ad10bc75d54a550a1ca6180c.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "export"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，出口。",
+      "start_sec": 181.487,
+      "end_sec": 183.968,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/43bed337a0d08417a7aacf1cd51b925d2779d9d18f2c46f2cc6861b965ea7e20.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "export"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This aims to prevent Chinese companies from accessing powerful computing technology.",
+      "start_sec": 184.368,
+      "end_sec": 190.098,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/689e9e5925ea3a7cd6cb93d9b7b345696872ed5d74bbb9b1d765ed93b171dba2.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這旨在阻止中國公司取得強大運算技術。",
+      "start_sec": 190.898,
+      "end_sec": 195.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/55f8c530a5fc7c138c7c18803f4745cf27ccda4df449e30fa3167d6566b78044.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The suspension's duration remains unclear as companies assess compliance.",
+      "start_sec": 195.649,
+      "end_sec": 201.381,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d9d82a880a3e274089a5c92ddb0c3954d5b1853ca718283577725afee5c3b2e6.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "由於各公司正在評估法規遵循情況，暫停出貨的期限仍不明朗。",
+      "start_sec": 202.181,
+      "end_sec": 207.672,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f34e2324ce5cb23f633a76bc4ee24ee78c95885cf84521353e6ee05bef33c282.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "compliance",
+      "start_sec": 208.272,
+      "end_sec": 209.656,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dfa4625f49706665bd68a1aa7763564f7dc69fa036d6bca669af3f9fbaba7b2f.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "compliance"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, O, M, P, L, I, A, N, C, E",
+      "start_sec": 210.056,
+      "end_sec": 216.918,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/441e600b876d1146d9ddde86fb246113ae86af02b1b1382dc4650611048bd12d.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "compliance"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "compliance",
+      "start_sec": 217.318,
+      "end_sec": 218.702,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dfa4625f49706665bd68a1aa7763564f7dc69fa036d6bca669af3f9fbaba7b2f.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "compliance"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，遵守；符合。",
+      "start_sec": 219.102,
+      "end_sec": 223.412,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/678f264e8826b0b3740c30a6e6d532a320c1c592e00f084b04fe6c008d32c6ec.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "compliance"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：數百萬人次在美國感恩節假期期間旅行",
+      "start_sec": 225.312,
+      "end_sec": 230.283,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e3d110b75be258a181884e3630185737db517f761d3415b2d94c0ff68877d24.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Millions of Americans traveled for the Thanksgiving holiday weekend.",
+      "start_sec": 230.883,
+      "end_sec": 235.59,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b42d68f8c6daa1e89b50301a4b011b9e383609b593f5fc0678f67154673a56e5.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "數百萬美國民眾在感恩節假期週末期間出遊。",
+      "start_sec": 236.39,
+      "end_sec": 241.231,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2534abe1cb702a741e2f8ee074f9927340c9ce24177b6b43855d51eaf49dac66.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "millions",
+      "start_sec": 241.831,
+      "end_sec": 243.683,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3f0d732b5883db0e4ec489cf0816cfa2a3922afbfd84d166162c459aeb16cded.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "millions"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "M, I, L, L, I, O, N, S",
+      "start_sec": 244.083,
+      "end_sec": 247.956,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ddd1bd6a4f14587c3976eed64a216b6f3195c6e7403bcad9201ffa978314591a.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "millions"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "millions",
+      "start_sec": 248.356,
+      "end_sec": 250.208,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3f0d732b5883db0e4ec489cf0816cfa2a3922afbfd84d166162c459aeb16cded.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "millions"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，數百萬。",
+      "start_sec": 250.608,
+      "end_sec": 253.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f36961b77fd4bf4abc24de7436169eef99d27c10b4ee4127613c930ae68b3987.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "millions"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This period is one of the busiest travel times of the year.",
+      "start_sec": 254.079,
+      "end_sec": 258.214,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/50f8a932f153f7bfd249eba4bfc4735786097327603d8c5f97f751e0ab5f87ea.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這是一年中最繁忙的旅行時段之一。",
+      "start_sec": 259.014,
+      "end_sec": 262.464,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a8a43e2eb8b203a82e95e37dcc52b455d72e039739b34fc7976eab05d5f7721c.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Most travelers chose to drive to their destinations.",
+      "start_sec": 263.064,
+      "end_sec": 266.939,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/55d219b56c3ffced1c8c6a495d7b73c2ead063033abeb89ae7686893a309411f.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "大多數旅客選擇開車前往目的地。",
+      "start_sec": 267.739,
+      "end_sec": 271.179,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/49a6a102913ef1ab22f08b9c8b23bc89e3aa2a449973526e64fda45ac52842b0.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "destinations",
+      "start_sec": 271.779,
+      "end_sec": 273.309,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87dddd24ea43f6678b1bd580f64a5f1e51cd70f4fbce682d4ea8c5bab8e9119f.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "destinations"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "D, E, S, T, I, N, A, T, I, O, N, S",
+      "start_sec": 273.709,
+      "end_sec": 281.75,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8f82b54a20d7a567a2da4b31c185be339f171c35971ddc7bf7e6d9c96da00278.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "destinations"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "destinations",
+      "start_sec": 282.15,
+      "end_sec": 283.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87dddd24ea43f6678b1bd580f64a5f1e51cd70f4fbce682d4ea8c5bab8e9119f.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "destinations"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，目的地。",
+      "start_sec": 284.079,
+      "end_sec": 287.18,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6257e2ac6fc1aa585c548168f2a8715fb7ca5a2faf99c92e7f1bee7ba94c00ed.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "destinations"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Airports also saw a significant number of passengers.",
+      "start_sec": 287.58,
+      "end_sec": 292.477,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/37922e0a31c38a0e3dec0f52ecb4299c705eb30957c450a6444a89d66e888fcd.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "機場也湧入大量旅客。",
+      "start_sec": 293.277,
+      "end_sec": 295.628,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b78932536c049683b3f991a7ef75baa8285f3b8a8eae0022607c2a0717cb9d6b.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "significant",
+      "start_sec": 296.228,
+      "end_sec": 298.004,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5dd84f272a6867da92f24b1548b97b7d8939a2c2a5b2aa8737d30ea28c06f0f.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "significant"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, I, G, N, I, F, I, C, A, N, T",
+      "start_sec": 298.404,
+      "end_sec": 303.938,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ebd2954b3c1be838d6465ea258f379ca215374ca8074dc795cba13c5e69f72a6.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "significant"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "significant",
+      "start_sec": 304.338,
+      "end_sec": 306.114,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5dd84f272a6867da92f24b1548b97b7d8939a2c2a5b2aa8737d30ea28c06f0f.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "significant"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，顯著的；大量的。",
+      "start_sec": 306.514,
+      "end_sec": 310.884,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/28ab86afd0cea92f5b65138121eec84c6fac59269513248cc30c5bde7e433d9c.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "significant"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "High travel costs were noted, but volumes remained near record levels.",
+      "start_sec": 311.284,
+      "end_sec": 316.38,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f89924aee9e85735b2d8c946b913862f7ad3807061d8bef937da8e190e6c7fd4.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "儘管旅行費用高昂，但總量仍接近歷史新高。",
+      "start_sec": 317.18,
+      "end_sec": 321.481,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/36de3554edf80117079a488192838b01ae75923958b7e4e8ba51302e5d1caa07.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "volumes",
+      "start_sec": 322.081,
+      "end_sec": 323.396,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5aecdbb2ea0f8260310445fe56bbbd9ec30dd5a50183b4d449e0c528c8bcadde.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "volumes"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "V, O, L, U, M, E, S",
+      "start_sec": 323.796,
+      "end_sec": 329.186,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/727763ea7c5fd9debd3cd2862e2fb5030ab7c8876dc7dc029d83983eda9c5f98.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "volumes"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "volumes",
+      "start_sec": 329.586,
+      "end_sec": 330.901,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5aecdbb2ea0f8260310445fe56bbbd9ec30dd5a50183b4d449e0c528c8bcadde.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "volumes"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，數量；總量。",
+      "start_sec": 331.301,
+      "end_sec": 334.962,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/61b595890a8ba66e29a5fe77708a3681a0c748e58513690c3f222429bdb310c4.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "volumes"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 336.362,
+      "end_sec": 339.803,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "secured",
+      "start_sec": 340.303,
+      "end_sec": 341.48,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4d705b9127174d4ebad3cdcc7a3f1506fa0a255835ffbf071eb1e1b520b46501.wav",
+      "word": "secured"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，確保；獲得。",
+      "start_sec": 341.88,
+      "end_sec": 345.891,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/da87187cd95bc7d625437711fe4215ee9865ec022170bc5380217f8d70ac1dee.wav",
+      "word": "secured"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "challenger",
+      "start_sec": 346.291,
+      "end_sec": 347.696,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9ca9fb3c090bfafc64eacee4611b6d09afd24f89b8573249be68cc990967686b.wav",
+      "word": "challenger"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，挑戰者。",
+      "start_sec": 348.096,
+      "end_sec": 351.147,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/238db9554a2e524798459eb4b4aa57db1277562b75f592c9b36a22ac4a3199cd.wav",
+      "word": "challenger"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "stronghold",
+      "start_sec": 351.547,
+      "end_sec": 353.335,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/67ba30922dff909c99cde2663a03d732fa3dcbfb1179e4b7f5d5f2a66b2dc09e.wav",
+      "word": "stronghold"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，根據地；堡壘。",
+      "start_sec": 353.735,
+      "end_sec": 357.826,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/72c759fa7e541d6cc61aabba7d485d5ea1493e6cd83426a82355ac85d2526913.wav",
+      "word": "stronghold"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "reportedly",
+      "start_sec": 358.226,
+      "end_sec": 359.394,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/edd0e66a3129e42a2a481d86b08a54f6ad8cf508e289ca64e2e00441a68ffe9d.wav",
+      "word": "reportedly"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，據報導。",
+      "start_sec": 359.794,
+      "end_sec": 363.085,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/56e2db2d6aad14f2a7944cad6e81dca93852fa91f7e43ebf8964ad8b27911218.wav",
+      "word": "reportedly"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "halted",
+      "start_sec": 363.485,
+      "end_sec": 364.95,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/10baa09814ee5771e7387db2b39e583c45eb40f6221482316154e74d80ba5353.wav",
+      "word": "halted"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，暫停；停止。",
+      "start_sec": 365.35,
+      "end_sec": 369.43,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5ef2fbc611fcbc1808c6656ac209e0e91d1c3454f891e7ccde17797e0a21ab42.wav",
+      "word": "halted"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "export",
+      "start_sec": 369.83,
+      "end_sec": 371.202,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7ae1ba5f8803168ba37b2f1e1f260b5c64884148ad10bc75d54a550a1ca6180c.wav",
+      "word": "export"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，出口。",
+      "start_sec": 371.602,
+      "end_sec": 374.083,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/43bed337a0d08417a7aacf1cd51b925d2779d9d18f2c46f2cc6861b965ea7e20.wav",
+      "word": "export"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "compliance",
+      "start_sec": 374.483,
+      "end_sec": 375.867,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dfa4625f49706665bd68a1aa7763564f7dc69fa036d6bca669af3f9fbaba7b2f.wav",
+      "word": "compliance"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，遵守；符合。",
+      "start_sec": 376.267,
+      "end_sec": 380.577,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/678f264e8826b0b3740c30a6e6d532a320c1c592e00f084b04fe6c008d32c6ec.wav",
+      "word": "compliance"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "millions",
+      "start_sec": 380.977,
+      "end_sec": 382.83,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3f0d732b5883db0e4ec489cf0816cfa2a3922afbfd84d166162c459aeb16cded.wav",
+      "word": "millions"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，數百萬。",
+      "start_sec": 383.23,
+      "end_sec": 386.3,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f36961b77fd4bf4abc24de7436169eef99d27c10b4ee4127613c930ae68b3987.wav",
+      "word": "millions"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "destinations",
+      "start_sec": 386.7,
+      "end_sec": 388.23,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87dddd24ea43f6678b1bd580f64a5f1e51cd70f4fbce682d4ea8c5bab8e9119f.wav",
+      "word": "destinations"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，目的地。",
+      "start_sec": 388.63,
+      "end_sec": 391.73,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6257e2ac6fc1aa585c548168f2a8715fb7ca5a2faf99c92e7f1bee7ba94c00ed.wav",
+      "word": "destinations"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "significant",
+      "start_sec": 392.13,
+      "end_sec": 393.906,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5dd84f272a6867da92f24b1548b97b7d8939a2c2a5b2aa8737d30ea28c06f0f.wav",
+      "word": "significant"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，顯著的；大量的。",
+      "start_sec": 394.306,
+      "end_sec": 398.677,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/28ab86afd0cea92f5b65138121eec84c6fac59269513248cc30c5bde7e433d9c.wav",
+      "word": "significant"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "volumes",
+      "start_sec": 399.077,
+      "end_sec": 400.392,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5aecdbb2ea0f8260310445fe56bbbd9ec30dd5a50183b4d449e0c528c8bcadde.wav",
+      "word": "volumes"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，數量；總量。",
+      "start_sec": 400.792,
+      "end_sec": 404.453,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/61b595890a8ba66e29a5fe77708a3681a0c748e58513690c3f222429bdb310c4.wav",
+      "word": "volumes"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 404.853,
+      "end_sec": 408.985,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 409.385,
+      "end_sec": 412.426,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

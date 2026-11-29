@@ -1,0 +1,206 @@
+{
+  "date": "2026-11-29",
+  "title_en": "NEWS IN 10 — Nov 29",
+  "title_zh": "NEWS IN 10 每日新聞英語｜11 月 29 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Chiang Wan-an Re-elected as Taipei Mayor",
+      "headline_zh": "蔣萬安連任臺北市長",
+      "sources": [
+        "https://www.cna.com.tw/news/ai/202611280281.aspx",
+        "https://focustaiwan.tw/politics/202611280016"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taipei Mayor Chiang Wan-an secured his re-election on Saturday.",
+          "zh": "臺北市長蔣萬安於週六成功連任。",
+          "vocab": [
+            {
+              "word": "secured",
+              "ipa": "/sɪkjˈʊɹd/",
+              "pos": "v.",
+              "zh": "確保；獲得"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "He represents the Kuomintang (KMT) party.",
+          "zh": "他代表中國國民黨（KMT）。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "Chiang won against Democratic Progressive Party (DPP) challenger Puma Shen.",
+          "zh": "蔣萬安擊敗了民主進步黨（DPP）的挑戰者沈伯洋。",
+          "vocab": [
+            {
+              "word": "challenger",
+              "ipa": "/tʃˈæləndʒɚ/",
+              "pos": "n.",
+              "zh": "挑戰者"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Taipei is considered a traditional stronghold for the KMT.",
+          "zh": "臺北被視為國民黨的傳統票倉。",
+          "vocab": [
+            {
+              "word": "stronghold",
+              "ipa": "/stɹˈɔŋhˌoʊld/",
+              "pos": "n.",
+              "zh": "根據地；堡壘"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "The election results were announced on November 28, 2026.",
+          "zh": "選舉結果於 2026 年 11 月 28 日公布。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "Nvidia Halts AI Server Shipments to Four Asian Nations",
+      "headline_zh": "輝達暫停對四個亞洲國家出貨人工智慧伺服器",
+      "sources": [
+        "https://tnglobal.tech/2026/11/27/nvidia-said-to-halt-server-shipments-to-four-se-asian-countries-amid-tighter-us-export-controls-report/",
+        "https://hypebeast.com/2026/11/nvidia-freezes-ai-server-shipments-southeast-asia-us-crackdown-remote-chip-access"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Nvidia has reportedly halted shipments of AI servers to four Asian nations.",
+          "zh": "據報導，輝達已暫停向四個亞洲國家出貨人工智慧伺服器。",
+          "vocab": [
+            {
+              "word": "reportedly",
+              "ipa": "/ɹɪpˈɔɹtədli/",
+              "pos": "adv.",
+              "zh": "據報導"
+            },
+            {
+              "word": "halted",
+              "ipa": "/hˈɔltəd/",
+              "pos": "v.",
+              "zh": "暫停；停止"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "These countries include Malaysia, Singapore, Thailand, and Indonesia.",
+          "zh": "這些國家包括馬來西亞、新加坡、泰國和印尼。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "The move follows tighter U.S. export controls on advanced AI chips.",
+          "zh": "此舉是為了配合美國對先進人工智慧晶片更嚴格的出口管制。",
+          "vocab": [
+            {
+              "word": "export",
+              "ipa": "/ˈɛkspɔɹt/",
+              "pos": "v.",
+              "zh": "出口"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "This aims to prevent Chinese companies from accessing powerful computing technology.",
+          "zh": "這旨在阻止中國公司取得強大運算技術。",
+          "vocab": []
+        },
+        {
+          "id": "s05",
+          "en": "The suspension's duration remains unclear as companies assess compliance.",
+          "zh": "由於各公司正在評估法規遵循情況，暫停出貨的期限仍不明朗。",
+          "vocab": [
+            {
+              "word": "compliance",
+              "ipa": "/kəmplˈaɪəns/",
+              "pos": "n.",
+              "zh": "遵守；符合"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Millions Travel for Thanksgiving Holiday in the U.S.",
+      "headline_zh": "數百萬人次在美國感恩節假期期間旅行",
+      "sources": [
+        "https://www.travelpulse.com/news/airlines/nationwide-ground-stop-recovery-thanksgiving-travel-rush-and-top-air-travel-headlines-from-november-2026",
+        "https://www.kiro7.com/news/trending/thanksgiving-travel-best-worst-time-hit-road-where-are-people-going/62492723-E715-4D56-8381-807353982026/"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Millions of Americans traveled for the Thanksgiving holiday weekend.",
+          "zh": "數百萬美國民眾在感恩節假期週末期間出遊。",
+          "vocab": [
+            {
+              "word": "millions",
+              "ipa": "/mˈɪljənz/",
+              "pos": "n.",
+              "zh": "數百萬"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "This period is one of the busiest travel times of the year.",
+          "zh": "這是一年中最繁忙的旅行時段之一。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "Most travelers chose to drive to their destinations.",
+          "zh": "大多數旅客選擇開車前往目的地。",
+          "vocab": [
+            {
+              "word": "destinations",
+              "ipa": "/dˌɛstənˈeɪʃənz/",
+              "pos": "n.",
+              "zh": "目的地"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Airports also saw a significant number of passengers.",
+          "zh": "機場也湧入大量旅客。",
+          "vocab": [
+            {
+              "word": "significant",
+              "ipa": "/səɡnˈɪfɪkənt/",
+              "pos": "adj.",
+              "zh": "顯著的；大量的"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "High travel costs were noted, but volumes remained near record levels.",
+          "zh": "儘管旅行費用高昂，但總量仍接近歷史新高。",
+          "vocab": [
+            {
+              "word": "volumes",
+              "ipa": "/vˈɑljumz/",
+              "pos": "n.",
+              "zh": "數量；總量"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
