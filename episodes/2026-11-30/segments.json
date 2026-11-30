@@ -1,0 +1,1099 @@
+{
+  "date": "2026-11-30",
+  "total_duration_sec": 451.357,
+  "cache_hits": 53,
+  "cache_misses": 55,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Nov 30.",
+      "start_sec": 0.0,
+      "end_sec": 4.65,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/43265f0314a743072f14229078af4560ce11d71d034614f183a0d93d39b17e15.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜11 月 30 日。",
+      "start_sec": 5.05,
+      "end_sec": 11.221,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bbb0f778ad6d9c71d4d63c232b915f9c5b2da75cd33d1ac54bd58add84ef7bfc.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：國民黨在近期地方選舉中保住臺北市長寶座",
+      "start_sec": 12.221,
+      "end_sec": 17.872,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/97b78e1caddb92e6137d025d010b0f886a4f892d7eb53ef815094b669115fed9.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan held its local elections on November 28, 2026, with significant outcomes.",
+      "start_sec": 18.472,
+      "end_sec": 25.804,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1f4ae1e2674b4a0654637a270b28c38769bb8b88e0709272f20738d9160f930e.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣在 2026 年 11 月 28 日舉行了地方選舉，結果意義重大。",
+      "start_sec": 26.604,
+      "end_sec": 32.935,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eac0925a49db746dba70d069e4b68963ae26fbf62c8058a4b09681c36a8e29b5.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "outcomes",
+      "start_sec": 33.535,
+      "end_sec": 35.126,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/41e2f68010b114ed8cadd38da5a5aaec3afbf7b37dace21bfc76903606d72ba7.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "outcomes"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, U, T, C, O, M, E, S",
+      "start_sec": 35.526,
+      "end_sec": 42.004,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cca6b358decce320a8c8a4058c9719539829330dedca62c60b0083d7e5d3534d.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "outcomes"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "outcomes",
+      "start_sec": 42.404,
+      "end_sec": 43.995,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/41e2f68010b114ed8cadd38da5a5aaec3afbf7b37dace21bfc76903606d72ba7.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "outcomes"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，結果；成果。",
+      "start_sec": 44.395,
+      "end_sec": 48.326,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7adcd62cebd407e71cac45473ea65434bb855f92fe8e33c5524f8a3591efb3bf.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "outcomes"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The Kuomintang (KMT) successfully retained the Taipei mayoralty.",
+      "start_sec": 48.726,
+      "end_sec": 55.306,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/099eb5801fd40d3b18d9ab4f254860c699017dd556d2178af353b98267fcc25f.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "中國國民黨（KMT）成功保住了臺北市長的職位。",
+      "start_sec": 56.106,
+      "end_sec": 61.357,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f515c2c315a477fcc3290b8e3400dc9a071df39f77e5377c19c28d548a114c98.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "retains",
+      "start_sec": 61.957,
+      "end_sec": 63.644,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6f8b7b1d61a3bc8ee3060e97e8f46b27588801c512e02cf052fa7a7073347841.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "retains"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, T, A, I, N, S",
+      "start_sec": 64.044,
+      "end_sec": 65.259,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c684eadb534c356b4a4a01a7bcdffb7b7cc55fa8f2a64e7003d5a605b9b0878a.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "retains"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "retains",
+      "start_sec": 65.659,
+      "end_sec": 67.347,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6f8b7b1d61a3bc8ee3060e97e8f46b27588801c512e02cf052fa7a7073347841.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "retains"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保持；保留。",
+      "start_sec": 67.747,
+      "end_sec": 71.438,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d29162ba57d3e46c98814532739df25c374b6badfbe35c00e169cd52b4403271.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "retains"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "mayoralty",
+      "start_sec": 71.838,
+      "end_sec": 73.391,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d2cd0331fc2f25e830bf0bd755757823250aff5fb61012b17b6a70b04179959a.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "mayoralty"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "M, A, Y, O, R, A, L, T, Y",
+      "start_sec": 73.791,
+      "end_sec": 75.807,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/78d11356dd60c160f97156109c041ea2052f7d991bcdd777f9bc60da53ec974b.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "mayoralty"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "mayoralty",
+      "start_sec": 76.207,
+      "end_sec": 77.76,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d2cd0331fc2f25e830bf0bd755757823250aff5fb61012b17b6a70b04179959a.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "mayoralty"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，市長職位。",
+      "start_sec": 78.16,
+      "end_sec": 81.691,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/245760bd4f5edec8ee30a0fd5ee16d3f128be1b904cad26150fc0ab4e615515b.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "mayoralty"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "However, the KMT experienced losses in several other key areas.",
+      "start_sec": 82.091,
+      "end_sec": 87.459,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/179070415c1359e2d906148640c04efd325512f76b2c7c351a52548c3f120668.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "然而，國民黨在其他幾個關鍵地區遭遇了失利。",
+      "start_sec": 88.259,
+      "end_sec": 92.99,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b14520352bffee1742aada9629859deedc75ae11203b56587cc70659bb101406.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The Democratic Progressive Party (DPP) and Taiwan People's Party (TPP) gained ground.",
+      "start_sec": 93.59,
+      "end_sec": 102.057,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4e9acf75685468d52776851c56f9adf4b6edd927b9ff515f0169b021a40ea313.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "民主進步黨（DPP）和臺灣民眾黨（TPP）則有所斬獲。",
+      "start_sec": 102.857,
+      "end_sec": 108.628,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6a861525d4b7d93b22f927bd16087d61eab80314f19427106c1d30b720256c4f.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These results are seen as crucial indicators for the 2028 presidential race.",
+      "start_sec": 109.228,
+      "end_sec": 115.669,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f3422e17ae8c9ae03c7e324239cf22a23655b6db719915b25c924c2c8388a952.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些結果被視為 2028 年總統大選的關鍵指標。",
+      "start_sec": 116.469,
+      "end_sec": 121.32,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6f9a2d3c5c2d0f7380e42cca70baccf62a9caafdef4cdd13e46dadadab53893b.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：Google DeepMind 發表多款先進人工智慧模型",
+      "start_sec": 123.42,
+      "end_sec": 129.591,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/284f1b1a8119ef8f2d5ed252317dedff8946ec264c37f26428c30bd2c77f6584.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Google DeepMind announced several new artificial intelligence models in November 2026.",
+      "start_sec": 130.191,
+      "end_sec": 137.864,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7fa7f9ea2ed513284b7f08b7fcb8fd8fcd267ce1a1db5050c603c8c8a0965595.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "Google DeepMind 在 2026 年 11 月發表了數款全新的人工智慧模型。",
+      "start_sec": 138.664,
+      "end_sec": 146.035,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6098b05929a3490b0e34006c687fb6278ab7dd56b2f5dbecb59d7b4d2fffa9cd.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These include the Gemini 4 series: Neon, Hydrogen, and Carbon.",
+      "start_sec": 146.635,
+      "end_sec": 153.548,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5b36bf6d5fba5a3c6fe4ec926e53f2196e1ed8c7ee89b1c7c4b31a4939662882.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "其中包括 Gemini 4 系列：Neon、Hydrogen 和 Carbon。",
+      "start_sec": 154.348,
+      "end_sec": 160.199,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9958c24dcd8c39f1a7fe101fb6683253cbb8d83ce85ddaf5fdb6d888c932a75.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "unveiled",
+      "start_sec": 160.799,
+      "end_sec": 162.433,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f8ef9c6dfea49985f43e2a2976a8526d23c48866f311e9f203b89a312e2eb4e3.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "unveiled"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "U, N, V, E, I, L, E, D",
+      "start_sec": 162.833,
+      "end_sec": 167.331,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6a5c6e4bb5e1470a8f33c362b166c2342801aa242ede7c892354adb8e44d9230.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "unveiled"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "unveiled",
+      "start_sec": 167.731,
+      "end_sec": 169.365,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f8ef9c6dfea49985f43e2a2976a8526d23c48866f311e9f203b89a312e2eb4e3.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "unveiled"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，揭露；公開。",
+      "start_sec": 169.765,
+      "end_sec": 173.696,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0c957395165eed84dd48fb28f1e8d2f51bd1c18186ce61d09d2567cc5fcccc8b.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "unveiled"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Gemini Robotics 2.5 aims to accelerate real-world skill.",
+      "start_sec": 174.096,
+      "end_sec": 180.345,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5150bfb0e2f2f778f3919dff90dd7936293eea2642252d6b16a201d10af5d3f7.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "Gemini Robotics 2.5 旨在加速真實世界的技能。",
+      "start_sec": 181.145,
+      "end_sec": 186.556,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/91b70d0a068c556fc56c8ac6de8d1fc66573f839c14ce07cff4a1e187c09a2bb.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "accelerate",
+      "start_sec": 187.156,
+      "end_sec": 188.665,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e95ffa840a1168bb896d221bf603d5850c9f96475e0f9bcb97e6ec13e4bcd77.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "accelerate"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, C, C, E, L, E, R, A, T, E",
+      "start_sec": 189.065,
+      "end_sec": 199.14,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8a7d3658311f63ec088ba3092821e16b95ccfcacd5846352796a5611c9825ade.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "accelerate"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "accelerate",
+      "start_sec": 199.54,
+      "end_sec": 201.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e95ffa840a1168bb896d221bf603d5850c9f96475e0f9bcb97e6ec13e4bcd77.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "accelerate"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，加速。",
+      "start_sec": 201.449,
+      "end_sec": 204.35,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7c863145a16549067f78653ae0ce2635aba931466ca6de6a8172681ac257ffe2.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "accelerate"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "skill",
+      "start_sec": 204.75,
+      "end_sec": 205.749,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2d3546f2f8d498d54819d502039e818594b85dd435472fd719075239abb1a7a3.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "skill"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, K, I, L, L",
+      "start_sec": 206.149,
+      "end_sec": 209.341,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/effbda553746dbdbc496580ae3aeb02f415426f7d1afb0d6f3ecb47102367121.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "skill"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "skill",
+      "start_sec": 209.741,
+      "end_sec": 210.741,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2d3546f2f8d498d54819d502039e818594b85dd435472fd719075239abb1a7a3.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "skill"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，技能；技巧。",
+      "start_sec": 211.141,
+      "end_sec": 215.072,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eb86b313a7fe5261e621956512692df6368176474bebfb651c560f139d327db8.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "skill"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These advanced capabilities promise significant breakthroughs in AI applications.",
+      "start_sec": 215.472,
+      "end_sec": 221.957,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/933be918bd8a85a56a55e83f6e6da40335c939c9d85e7665d25dfbb9f0114583.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些先進的功能預示著人工智慧應用將有重大突破。",
+      "start_sec": 222.757,
+      "end_sec": 227.888,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0aedfb014f0ea1b7098f8db4d5c579b5f13e1f78ae646a4eacfc214cb0598cd4.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "advanced",
+      "start_sec": 228.488,
+      "end_sec": 230.218,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/381becb5e6f6002f82a79dd5e0a21dd2b3750c8b19aa5b2c14594f82d710cbee.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "advanced"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, D, V, A, N, C, E, D",
+      "start_sec": 230.618,
+      "end_sec": 237.755,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/47ccc86ef37ed375b67bd5f849359df7b874c8c1c30ef0a78402f5b087436eee.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "advanced"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "advanced",
+      "start_sec": 238.155,
+      "end_sec": 239.885,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/381becb5e6f6002f82a79dd5e0a21dd2b3750c8b19aa5b2c14594f82d710cbee.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "advanced"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，先進的。",
+      "start_sec": 240.285,
+      "end_sec": 243.366,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/31645032fb7e65ab024e050c29cc9d998f8ae1cb8e39169b1aad916886f9abbf.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "advanced"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "capabilities",
+      "start_sec": 243.766,
+      "end_sec": 245.552,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/44f413e3007c34810005bc9cd69d0cca9e4ccd606cf038f99f4e8b498ff4e82e.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "capabilities"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, A, P, A, B, I, L, I, T, I, E, S",
+      "start_sec": 245.952,
+      "end_sec": 247.594,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d12519f6caa63af1c9555bbc70c77cf573d29a4fdbc6eb099925b41f3fe7602b.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "capabilities"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "capabilities",
+      "start_sec": 247.994,
+      "end_sec": 249.78,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/44f413e3007c34810005bc9cd69d0cca9e4ccd606cf038f99f4e8b498ff4e82e.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "capabilities"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，能力；功能。",
+      "start_sec": 250.18,
+      "end_sec": 254.231,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/95d0fb66d35ec80a3f556e4c7d696e14dce2d51ca958f594861e67a09c1b7b04.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "capabilities"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：因健康考量，國際旅遊實施新規定",
+      "start_sec": 256.131,
+      "end_sec": 262.182,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ae03177160792d74fb02b5dc65d3c341f590bc6f281e3c5918879083f91ab7cf.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "New international travel requirements were implemented in October 2014.",
+      "start_sec": 262.782,
+      "end_sec": 269.122,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5ce142dc3259872d8a55e2dfdc32d9301299188ff26f34612e417f0575d850d4.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "新的國際旅遊規定已於 2014 年 10 月實施。",
+      "start_sec": 269.922,
+      "end_sec": 274.493,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/35106a28b3f14082f67cc1ea713796808a7633882be46c76fe59c2f796b5fd08.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "implemented",
+      "start_sec": 275.093,
+      "end_sec": 276.596,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3a495091daf6c1538c76f6a26dc77ff866aa96b13cc90c98efbdf30e64fa4556.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "implemented"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, M, P, L, E, M, E, N, T, E, D",
+      "start_sec": 276.996,
+      "end_sec": 278.637,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/18ac9f0ab0edd108da4e7a88c86ace508c411a72e5dffe79c63b5532b766f90f.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "implemented"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "implemented",
+      "start_sec": 279.037,
+      "end_sec": 280.539,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3a495091daf6c1538c76f6a26dc77ff866aa96b13cc90c98efbdf30e64fa4556.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "implemented"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，實施；執行。",
+      "start_sec": 280.939,
+      "end_sec": 284.99,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/01e3c0f6b96b0e92c5d688d5b051195abb9bb51d35c5a45d15d8a7f3a8de5b10.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "implemented"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These rules were a response to an Ebola outbreak in West Africa.",
+      "start_sec": 285.39,
+      "end_sec": 290.613,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ba31bef90745a1d505838998a49d104b304d75efa18a23401935b872dc27e178.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些規定是為了應對西非的伊波拉疫情。",
+      "start_sec": 291.413,
+      "end_sec": 295.024,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/149e3b99dc72da0388ea2554ee63a5e50738b665b62a6d9de797c011de518a7c.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "outbreak",
+      "start_sec": 295.624,
+      "end_sec": 296.888,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/36a1eebae269ab0eb47402aa3091514c7f29fb46749ceb49456c7ca08a7d7743.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "outbreak"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, U, T, B, R, E, A, K",
+      "start_sec": 297.288,
+      "end_sec": 298.701,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2bc850853d01e8168cd1899a9c8371f630dbde05077abd01c0782c0ea17bee24.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "outbreak"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "outbreak",
+      "start_sec": 299.101,
+      "end_sec": 300.365,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/36a1eebae269ab0eb47402aa3091514c7f29fb46749ceb49456c7ca08a7d7743.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "outbreak"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，爆發；疫情。",
+      "start_sec": 300.765,
+      "end_sec": 304.816,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/393b5c615add9db7969684663b60f78d5898379fc0d5a3e8d1aac6ee7f13ebb5.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "outbreak"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Travelers to the U.S. from affected regions faced enhanced screenings.",
+      "start_sec": 305.216,
+      "end_sec": 310.779,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4987eb42a33dd554b0955a640b921873b43c64b6b7c93391147a6becd35d39b7.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "前往美國的旅客若來自受影響地區，則面臨加強篩檢。",
+      "start_sec": 311.579,
+      "end_sec": 316.57,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4c5aa304da4fad4d9d034db6d82617f4462e20a1a6e3cb269ca0b6970f529997.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This mandatory screening applied to specific international flights.",
+      "start_sec": 317.17,
+      "end_sec": 322.776,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bf0c8f917397cf367097a86251b58e891539a04a847141e5ccffa9606f65deba.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項強制性篩檢適用於特定的國際航班。",
+      "start_sec": 323.576,
+      "end_sec": 327.376,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7c49b8e9fc6f605d8b3655b81aa887cb403e62e510d059db54b51a97b1c6e940.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "mandatory",
+      "start_sec": 327.976,
+      "end_sec": 329.427,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4182df2b2f70e85af18df74872bd4b44eca08b29bd30fc52daa70f73a54109fe.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "mandatory"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "M, A, N, D, A, T, O, R, Y",
+      "start_sec": 329.827,
+      "end_sec": 331.38,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0de4db3084a14a6f3e69e97d236c7f0a4b324efbc8433a5cb483d6a9f845cf27.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "mandatory"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "mandatory",
+      "start_sec": 331.78,
+      "end_sec": 333.23,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4182df2b2f70e85af18df74872bd4b44eca08b29bd30fc52daa70f73a54109fe.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "mandatory"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，強制性的。",
+      "start_sec": 333.63,
+      "end_sec": 336.721,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5486af02e48510f9508f94cf188e0059fa3fe27d109127ba6216de2435d1d6f8.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "mandatory"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Airlines and authorities ensured passenger adherence to these health measures.",
+      "start_sec": 337.121,
+      "end_sec": 342.551,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/38675291c21702ac117220384178a50a4cce2decbc575cb7916c6d25d7a40a43.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "航空公司和當局確保旅客遵守這些健康措施。",
+      "start_sec": 343.351,
+      "end_sec": 347.851,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8dc19742eb5d3569d64396e5824385863524d1ffb4c1e430e194990cb07ce921.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "adherence",
+      "start_sec": 348.451,
+      "end_sec": 350.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f7cc41a31fe3957e0b3f605a20ab5b3ef0c01fe4bba98a19c1a012b49d5b0a8f.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "adherence"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, D, H, E, R, E, N, C, E",
+      "start_sec": 350.449,
+      "end_sec": 359.999,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f41a79297c586b8675fe2a37667bb73c5738562fc2bbb97408edc6391f5f8638.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "adherence"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "adherence",
+      "start_sec": 360.399,
+      "end_sec": 361.997,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f7cc41a31fe3957e0b3f605a20ab5b3ef0c01fe4bba98a19c1a012b49d5b0a8f.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "adherence"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，遵守；堅持。",
+      "start_sec": 362.397,
+      "end_sec": 366.348,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f4ad8a0bc59194464b866fd71b40e5a19f0874bb63e86777eadf19ba96867646.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "adherence"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 367.748,
+      "end_sec": 371.188,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "outcomes",
+      "start_sec": 371.688,
+      "end_sec": 373.279,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/41e2f68010b114ed8cadd38da5a5aaec3afbf7b37dace21bfc76903606d72ba7.wav",
+      "word": "outcomes"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，結果；成果。",
+      "start_sec": 373.679,
+      "end_sec": 377.61,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7adcd62cebd407e71cac45473ea65434bb855f92fe8e33c5524f8a3591efb3bf.wav",
+      "word": "outcomes"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "retains",
+      "start_sec": 378.01,
+      "end_sec": 379.698,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6f8b7b1d61a3bc8ee3060e97e8f46b27588801c512e02cf052fa7a7073347841.wav",
+      "word": "retains"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保持；保留。",
+      "start_sec": 380.098,
+      "end_sec": 383.789,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d29162ba57d3e46c98814532739df25c374b6badfbe35c00e169cd52b4403271.wav",
+      "word": "retains"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "mayoralty",
+      "start_sec": 384.189,
+      "end_sec": 385.742,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d2cd0331fc2f25e830bf0bd755757823250aff5fb61012b17b6a70b04179959a.wav",
+      "word": "mayoralty"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，市長職位。",
+      "start_sec": 386.142,
+      "end_sec": 389.673,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/245760bd4f5edec8ee30a0fd5ee16d3f128be1b904cad26150fc0ab4e615515b.wav",
+      "word": "mayoralty"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "unveiled",
+      "start_sec": 390.073,
+      "end_sec": 391.707,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f8ef9c6dfea49985f43e2a2976a8526d23c48866f311e9f203b89a312e2eb4e3.wav",
+      "word": "unveiled"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，揭露；公開。",
+      "start_sec": 392.107,
+      "end_sec": 396.038,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0c957395165eed84dd48fb28f1e8d2f51bd1c18186ce61d09d2567cc5fcccc8b.wav",
+      "word": "unveiled"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "accelerate",
+      "start_sec": 396.438,
+      "end_sec": 397.947,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e95ffa840a1168bb896d221bf603d5850c9f96475e0f9bcb97e6ec13e4bcd77.wav",
+      "word": "accelerate"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，加速。",
+      "start_sec": 398.347,
+      "end_sec": 401.248,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7c863145a16549067f78653ae0ce2635aba931466ca6de6a8172681ac257ffe2.wav",
+      "word": "accelerate"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "skill",
+      "start_sec": 401.648,
+      "end_sec": 402.647,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2d3546f2f8d498d54819d502039e818594b85dd435472fd719075239abb1a7a3.wav",
+      "word": "skill"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，技能；技巧。",
+      "start_sec": 403.047,
+      "end_sec": 406.978,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eb86b313a7fe5261e621956512692df6368176474bebfb651c560f139d327db8.wav",
+      "word": "skill"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "advanced",
+      "start_sec": 407.378,
+      "end_sec": 409.108,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/381becb5e6f6002f82a79dd5e0a21dd2b3750c8b19aa5b2c14594f82d710cbee.wav",
+      "word": "advanced"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，先進的。",
+      "start_sec": 409.508,
+      "end_sec": 412.589,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/31645032fb7e65ab024e050c29cc9d998f8ae1cb8e39169b1aad916886f9abbf.wav",
+      "word": "advanced"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "capabilities",
+      "start_sec": 412.989,
+      "end_sec": 414.776,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/44f413e3007c34810005bc9cd69d0cca9e4ccd606cf038f99f4e8b498ff4e82e.wav",
+      "word": "capabilities"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，能力；功能。",
+      "start_sec": 415.176,
+      "end_sec": 419.227,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/95d0fb66d35ec80a3f556e4c7d696e14dce2d51ca958f594861e67a09c1b7b04.wav",
+      "word": "capabilities"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "implemented",
+      "start_sec": 419.627,
+      "end_sec": 421.129,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3a495091daf6c1538c76f6a26dc77ff866aa96b13cc90c98efbdf30e64fa4556.wav",
+      "word": "implemented"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，實施；執行。",
+      "start_sec": 421.529,
+      "end_sec": 425.58,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/01e3c0f6b96b0e92c5d688d5b051195abb9bb51d35c5a45d15d8a7f3a8de5b10.wav",
+      "word": "implemented"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "outbreak",
+      "start_sec": 425.98,
+      "end_sec": 427.244,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/36a1eebae269ab0eb47402aa3091514c7f29fb46749ceb49456c7ca08a7d7743.wav",
+      "word": "outbreak"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，爆發；疫情。",
+      "start_sec": 427.644,
+      "end_sec": 431.695,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/393b5c615add9db7969684663b60f78d5898379fc0d5a3e8d1aac6ee7f13ebb5.wav",
+      "word": "outbreak"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "mandatory",
+      "start_sec": 432.095,
+      "end_sec": 433.545,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4182df2b2f70e85af18df74872bd4b44eca08b29bd30fc52daa70f73a54109fe.wav",
+      "word": "mandatory"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，強制性的。",
+      "start_sec": 433.945,
+      "end_sec": 437.036,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5486af02e48510f9508f94cf188e0059fa3fe27d109127ba6216de2435d1d6f8.wav",
+      "word": "mandatory"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "adherence",
+      "start_sec": 437.436,
+      "end_sec": 439.034,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f7cc41a31fe3957e0b3f605a20ab5b3ef0c01fe4bba98a19c1a012b49d5b0a8f.wav",
+      "word": "adherence"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，遵守；堅持。",
+      "start_sec": 439.434,
+      "end_sec": 443.384,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f4ad8a0bc59194464b866fd71b40e5a19f0874bb63e86777eadf19ba96867646.wav",
+      "word": "adherence"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 443.784,
+      "end_sec": 447.917,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 448.317,
+      "end_sec": 451.357,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

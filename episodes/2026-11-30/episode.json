@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-30",
+  "title_en": "NEWS IN 10 — Nov 30",
+  "title_zh": "NEWS IN 10 每日新聞英語｜11 月 30 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "KMT Retains Taipei Mayoralty in Recent Local Elections",
+      "headline_zh": "國民黨在近期地方選舉中保住臺北市長寶座",
+      "sources": [
+        "https://www.cna.com.tw/news/aipl/202611290264.aspx",
+        "https://news.pts.org.tw/article/667315"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan held its local elections on November 28, 2026, with significant outcomes.",
+          "zh": "臺灣在 2026 年 11 月 28 日舉行了地方選舉，結果意義重大。",
+          "vocab": [
+            {
+              "word": "outcomes",
+              "ipa": "/ˈaʊtkˌʌmz/",
+              "pos": "n.",
+              "zh": "結果；成果"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "The Kuomintang (KMT) successfully retained the Taipei mayoralty.",
+          "zh": "中國國民黨（KMT）成功保住了臺北市長的職位。",
+          "vocab": [
+            {
+              "word": "retains",
+              "ipa": "/ɹɪtˈeɪnz/",
+              "pos": "v.",
+              "zh": "保持；保留"
+            },
+            {
+              "word": "mayoralty",
+              "ipa": "/mˈeɪɚəlti/",
+              "pos": "n.",
+              "zh": "市長職位"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "However, the KMT experienced losses in several other key areas.",
+          "zh": "然而，國民黨在其他幾個關鍵地區遭遇了失利。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "The Democratic Progressive Party (DPP) and Taiwan People's Party (TPP) gained ground.",
+          "zh": "民主進步黨（DPP）和臺灣民眾黨（TPP）則有所斬獲。",
+          "vocab": []
+        },
+        {
+          "id": "s05",
+          "en": "These results are seen as crucial indicators for the 2028 presidential race.",
+          "zh": "這些結果被視為 2028 年總統大選的關鍵指標。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "Google DeepMind Unveils Advanced Artificial Intelligence Models",
+      "headline_zh": "Google DeepMind 發表多款先進人工智慧模型",
+      "sources": [
+        "https://deepmind.google/models/",
+        "https://modelhunt.ai/google-ai-models"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Google DeepMind announced several new artificial intelligence models in November 2026.",
+          "zh": "Google DeepMind 在 2026 年 11 月發表了數款全新的人工智慧模型。",
+          "vocab": []
+        },
+        {
+          "id": "s02",
+          "en": "These include the Gemini 4 series: Neon, Hydrogen, and Carbon.",
+          "zh": "其中包括 Gemini 4 系列：Neon、Hydrogen 和 Carbon。",
+          "vocab": [
+            {
+              "word": "unveiled",
+              "ipa": "/ənvˈeɪld/",
+              "pos": "v.",
+              "zh": "揭露；公開"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Gemini Robotics 2.5 aims to accelerate real-world skill.",
+          "zh": "Gemini Robotics 2.5 旨在加速真實世界的技能。",
+          "vocab": [
+            {
+              "word": "accelerate",
+              "ipa": "/æksˈɛlɚˌeɪt/",
+              "pos": "v.",
+              "zh": "加速"
+            },
+            {
+              "word": "skill",
+              "ipa": "/skˈɪl/",
+              "pos": "n.",
+              "zh": "技能；技巧"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "These advanced capabilities promise significant breakthroughs in AI applications.",
+          "zh": "這些先進的功能預示著人工智慧應用將有重大突破。",
+          "vocab": [
+            {
+              "word": "advanced",
+              "ipa": "/ədvˈænst/",
+              "pos": "adj.",
+              "zh": "先進的"
+            },
+            {
+              "word": "capabilities",
+              "ipa": "/kˌeɪpəbˈɪlətiz/",
+              "pos": "n.",
+              "zh": "能力；功能"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "New International Travel Rules Implemented Due to Health Concerns",
+      "headline_zh": "因健康考量，國際旅遊實施新規定",
+      "sources": [
+        "https://www.theguardian.com/world/2014/oct/21/us-ebola-travel-restrictions-west-africa",
+        "https://www.cdc.gov/museum/exhibits/ebola/screening-travelers.html"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "New international travel requirements were implemented in October 2014.",
+          "zh": "新的國際旅遊規定已於 2014 年 10 月實施。",
+          "vocab": [
+            {
+              "word": "implemented",
+              "ipa": "/ˈɪmpləmˌɛntəd/",
+              "pos": "v.",
+              "zh": "實施；執行"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "These rules were a response to an Ebola outbreak in West Africa.",
+          "zh": "這些規定是為了應對西非的伊波拉疫情。",
+          "vocab": [
+            {
+              "word": "outbreak",
+              "ipa": "/ˈaʊtbɹˌeɪk/",
+              "pos": "n.",
+              "zh": "爆發；疫情"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Travelers to the U.S. from affected regions faced enhanced screenings.",
+          "zh": "前往美國的旅客若來自受影響地區，則面臨加強篩檢。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "This mandatory screening applied to specific international flights.",
+          "zh": "這項強制性篩檢適用於特定的國際航班。",
+          "vocab": [
+            {
+              "word": "mandatory",
+              "ipa": "/mˈændətˌɔɹi/",
+              "pos": "adj.",
+              "zh": "強制性的"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Airlines and authorities ensured passenger adherence to these health measures.",
+          "zh": "航空公司和當局確保旅客遵守這些健康措施。",
+          "vocab": [
+            {
+              "word": "adherence",
+              "ipa": "/ədhˈɪɹəns/",
+              "pos": "n.",
+              "zh": "遵守；堅持"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
