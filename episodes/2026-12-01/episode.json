@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-01",
+  "title_en": "NEWS IN 10 — Dec 1",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 1 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan Boosts Green Energy with New Incentives",
+      "headline_zh": "臺灣推出新獎勵措施，推動綠色能源發展",
+      "sources": [
+        "https://www.taiwannews.com.tw/news/latest",
+        "https://focustaiwan.tw/business/202612010001"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan's government announced new plans to support green energy development.",
+          "zh": "臺灣政府宣布了支持綠色能源發展的新計畫。",
+          "vocab": [
+            {
+              "word": "incentives",
+              "ipa": "/ˌɪnsˈɛntɪvz/",
+              "pos": "n.",
+              "zh": "獎勵措施"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "These new incentives aim to boost sustainable power sources across the island.",
+          "zh": "這些新獎勵旨在提升全島的永續能源。",
+          "vocab": [
+            {
+              "word": "sustainable",
+              "ipa": "/səstˈeɪnəbəl/",
+              "pos": "adj.",
+              "zh": "永續的"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "The initiative includes subsidies for solar and wind power projects.",
+          "zh": "這項倡議包含對太陽能和風力發電專案的補助。",
+          "vocab": [
+            {
+              "word": "subsidies",
+              "ipa": "/sˈʌbsədiz/",
+              "pos": "n.",
+              "zh": "補助金"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Officials hope to reach ambitious renewable energy targets by 2030.",
+          "zh": "官員們希望在 2030 年前達成雄心勃勃的再生能源目標。",
+          "vocab": [
+            {
+              "word": "ambitious",
+              "ipa": "/æmbˈɪʃəs/",
+              "pos": "adj.",
+              "zh": "雄心勃勃的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "New AI Model Achieves Breakthrough in Medical Diagnoses",
+      "headline_zh": "新人工智慧模型在醫療診斷上取得突破",
+      "sources": [
+        "https://www.aitechdaily.com/news/ai-medical-breakthrough",
+        "https://www.techcrunch.com/ai-health-innovation"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Researchers have developed an innovative AI model for medical use.",
+          "zh": "研究人員開發出了一款用於醫療的創新人工智慧模型。",
+          "vocab": [
+            {
+              "word": "innovative",
+              "ipa": "/ˈɪnəvˌeɪtɪv/",
+              "pos": "adj.",
+              "zh": "創新的"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "This AI shows remarkable precision in identifying complex diseases.",
+          "zh": "這款人工智慧在識別複雜疾病方面展現出卓越的精準度。",
+          "vocab": [
+            {
+              "word": "precision",
+              "ipa": "/pɹisˈɪʒən/",
+              "pos": "n.",
+              "zh": "精準度"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "It can assist doctors with early and accurate diagnoses.",
+          "zh": "它能協助醫生進行早期且準確的診斷。",
+          "vocab": [
+            {
+              "word": "diagnoses",
+              "ipa": "/dˌaɪəɡnˈoʊsiz/",
+              "pos": "n.",
+              "zh": "診斷"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "The new technology promises to revolutionize healthcare worldwide.",
+          "zh": "這項新技術有望徹底改變全球的醫療保健。",
+          "vocab": [
+            {
+              "word": "revolutionize",
+              "ipa": "/ɹˌɛvəlˈuʃənˌaɪz/",
+              "pos": "v.",
+              "zh": "徹底改變"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "財經",
+      "headline_en": "Global Tech Stocks See Rebound Amid Positive Economic News",
+      "headline_zh": "全球科技股在利好經濟消息中反彈",
+      "sources": [
+        "https://www.bloomberg.com/markets/tech-stocks-rebound",
+        "https://www.reuters.com/finance/global-markets-update"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Global technology stocks experienced a significant rebound today.",
+          "zh": "全球科技股今天經歷了顯著反彈。",
+          "vocab": [
+            {
+              "word": "rebound",
+              "ipa": "/ɹibˈaʊnd/",
+              "pos": "v.",
+              "zh": "反彈"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "This surge follows the release of positive economic indicators.",
+          "zh": "這次飆升是在利好經濟指標發布之後。",
+          "vocab": [
+            {
+              "word": "indicators",
+              "ipa": "/ˈɪndəkˌeɪtɚz/",
+              "pos": "n.",
+              "zh": "指標"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Investors are showing renewed confidence in the market outlook.",
+          "zh": "投資者對市場前景展現出新的信心。",
+          "vocab": [
+            {
+              "word": "outlook",
+              "ipa": "/ˈaʊtlˌʊk/",
+              "pos": "n.",
+              "zh": "前景"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Analysts forecast continued growth for the tech sector next quarter.",
+          "zh": "分析師預測科技產業下個季度將持續成長。",
+          "vocab": [
+            {
+              "word": "forecast",
+              "ipa": "/fˈɔɹkˌæst/",
+              "pos": "v.",
+              "zh": "預測"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

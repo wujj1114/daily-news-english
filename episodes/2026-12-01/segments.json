@@ -1,0 +1,1059 @@
+{
+  "date": "2026-12-01",
+  "total_duration_sec": 400.319,
+  "cache_hits": 53,
+  "cache_misses": 51,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 1.",
+      "start_sec": 0.0,
+      "end_sec": 3.716,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/14b3db3beaeae21dc0f14354bd106bd5c117c2fbb17a9dfb07be51061539ed2b.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 1 日。",
+      "start_sec": 4.116,
+      "end_sec": 9.807,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6d16f93ace29d60995842ad9ca03492d0fb40ac473cf41114b3b8d41f1ab8813.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：臺灣推出新獎勵措施，推動綠色能源發展",
+      "start_sec": 10.807,
+      "end_sec": 15.618,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/930c92f8822a82b4c8751084dcf3175de6752550b62fe3e3c654633b4bb44d23.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan's government announced new plans to support green energy development.",
+      "start_sec": 16.218,
+      "end_sec": 22.192,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/694be442a256f26f63f545ebee7a2b559ad7462843b53e7f04a99db3b833dadb.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣政府宣布了支持綠色能源發展的新計畫。",
+      "start_sec": 22.992,
+      "end_sec": 27.843,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3d53a28a5dfc2f38286d900bacab2cbdf573a4345a5339bb9491ac33a26f53e.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "incentives",
+      "start_sec": 28.443,
+      "end_sec": 30.084,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a6848c10feb43e67feef8b8b34d79de723d965f31e4f560db9c79ff38736ea80.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "incentives"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, C, E, N, T, I, V, E, S",
+      "start_sec": 30.484,
+      "end_sec": 33.065,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/18c9d6836b70ea2517824d38b8412d5b1031e0623a96b973ab15bff16f9ca3f0.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "incentives"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "incentives",
+      "start_sec": 33.465,
+      "end_sec": 35.106,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a6848c10feb43e67feef8b8b34d79de723d965f31e4f560db9c79ff38736ea80.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "incentives"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，獎勵措施。",
+      "start_sec": 35.506,
+      "end_sec": 39.117,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7991f4cf14db0331bb3919618f05bfc84d012ea5a11712bf4713c5ace866acb6.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "incentives"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These new incentives aim to boost sustainable power sources across the island.",
+      "start_sec": 39.517,
+      "end_sec": 46.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/226dbfa1d1bf79667d7cf7f4f4413bb75baaf0ce1bb081c5c54abf96603f3f6e.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些新獎勵旨在提升全島的永續能源。",
+      "start_sec": 46.849,
+      "end_sec": 51.14,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/22b439b89832860474679aac50a76cdaf42b2c52b615e974446ecda542ee0295.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "sustainable",
+      "start_sec": 51.74,
+      "end_sec": 53.33,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0824070df40785b5a4c1b7403ce111d871928e80daba808d059f955dab56fa74.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "sustainable"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, U, S, T, A, I, N, A, B, L, E",
+      "start_sec": 53.73,
+      "end_sec": 55.649,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0ad78afa76d91f13dd15482dc1fe79bb4302ebeaa9415c3e494a79617ae5bc95.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "sustainable"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "sustainable",
+      "start_sec": 56.049,
+      "end_sec": 57.638,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0824070df40785b5a4c1b7403ce111d871928e80daba808d059f955dab56fa74.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "sustainable"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，永續的。",
+      "start_sec": 58.038,
+      "end_sec": 61.129,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/67c7b51a1059472f96aff73b5efa0634de3bd92899455544bd690cef33b4a4d4.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "sustainable"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The initiative includes subsidies for solar and wind power projects.",
+      "start_sec": 61.529,
+      "end_sec": 67.223,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4572c8a674d4a5323136b47c3cac85c9325b69b60a346ecb835a7d4e7d1e9f63.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項倡議包含對太陽能和風力發電專案的補助。",
+      "start_sec": 68.023,
+      "end_sec": 72.634,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b3cfcde4001ecfefbfe7335acb14aeb384e6880f2ae54c47ec5c8352a403c54.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "subsidies",
+      "start_sec": 73.234,
+      "end_sec": 74.782,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4720154a2cacf48db0c832aebd056e3586f8bfb0a892e59a425b4c6841333062.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "subsidies"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, U, B, S, I, D, I, E, S",
+      "start_sec": 75.182,
+      "end_sec": 77.017,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e9673ad480f27912b891d1c604d97952280840918718c39de4b82f58b250019b.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "subsidies"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "subsidies",
+      "start_sec": 77.417,
+      "end_sec": 78.965,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4720154a2cacf48db0c832aebd056e3586f8bfb0a892e59a425b4c6841333062.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "subsidies"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，補助金。",
+      "start_sec": 79.365,
+      "end_sec": 82.496,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0388675cc8a0e0d6258fc28721cd21b7715d0f2e1b5b74407af754346962599a.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "subsidies"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials hope to reach ambitious renewable energy targets by 2030.",
+      "start_sec": 82.896,
+      "end_sec": 88.396,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/03a72f00bbe6a971ba474d9bae9772ef7d93f0886e1a856b231bb1bdf64cc4e3.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官員們希望在 2030 年前達成雄心勃勃的再生能源目標。",
+      "start_sec": 89.196,
+      "end_sec": 95.247,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ecdeb4eaacd371c6e2300c33cad04bb4d30f261b7c58ba02f64150c72d211fe7.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "ambitious",
+      "start_sec": 95.847,
+      "end_sec": 97.68,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/539b7a879ce7dd617e4a392be920aa05f3577c4364f4444b4ff52a90127a8c40.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "ambitious"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, M, B, I, T, I, O, U, S",
+      "start_sec": 98.08,
+      "end_sec": 106.181,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cf017906567e51cc8943947f3b1fc6692f08df82f640819155b3f76579ceba5c.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "ambitious"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "ambitious",
+      "start_sec": 106.581,
+      "end_sec": 108.414,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/539b7a879ce7dd617e4a392be920aa05f3577c4364f4444b4ff52a90127a8c40.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "ambitious"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，雄心勃勃的。",
+      "start_sec": 108.814,
+      "end_sec": 112.585,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c8b5ab73abf9c5c0f3ab561f363d03834249944d8b162d6079123f0a20195b5f.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "ambitious"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：新人工智慧模型在醫療診斷上取得突破",
+      "start_sec": 114.485,
+      "end_sec": 120.856,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8e95a9423d2271d4aa8e4ad93a3cf6c0a87487a5f6a70d1b4a19ad653a30e4e8.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Researchers have developed an innovative AI model for medical use.",
+      "start_sec": 121.456,
+      "end_sec": 126.864,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4887e787b388b041e6af971ad06d87f361f984f3708ffd4a00215bcfc5d8ce43.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "研究人員開發出了一款用於醫療的創新人工智慧模型。",
+      "start_sec": 127.664,
+      "end_sec": 132.435,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bf03f3b26bb824a1af62008561dbf141aff54df28f487f2ac98cacdeb9ee40f2.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "innovative",
+      "start_sec": 133.035,
+      "end_sec": 134.529,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7d4fe934d0f19aff82a18973d7550d3bcc2f697a6217dd1ce9c04b523aa202f2.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "innovative"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, N, O, V, A, T, I, V, E",
+      "start_sec": 134.929,
+      "end_sec": 136.432,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a3d2a05db4b7e79f0325d12dcbbe73228ec012c79ead01847e5217afe80af893.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "innovative"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "innovative",
+      "start_sec": 136.832,
+      "end_sec": 138.325,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7d4fe934d0f19aff82a18973d7550d3bcc2f697a6217dd1ce9c04b523aa202f2.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "innovative"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，創新的。",
+      "start_sec": 138.725,
+      "end_sec": 141.896,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/122bca4153a98f7cf261ef5eb40fdcdf1fddae73ce1fab02e9a9a4ab407b9cf4.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "innovative"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This AI shows remarkable precision in identifying complex diseases.",
+      "start_sec": 142.296,
+      "end_sec": 148.837,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2c476c4b6129b97b9b74a49ca055decb2db79e57b0b184b37887cbb9b352b60c.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這款人工智慧在識別複雜疾病方面展現出卓越的精準度。",
+      "start_sec": 149.637,
+      "end_sec": 155.488,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c0a52bcf649a9540c7709be66ee0e59907cc3b94e239aca4cbcebb8d51c381fb.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "precision",
+      "start_sec": 156.088,
+      "end_sec": 157.628,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5b5730be6fd830baf44ba13e47583e409644f415c7f9145ec3ab67335255b54d.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "precision"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, E, C, I, S, I, O, N",
+      "start_sec": 158.028,
+      "end_sec": 159.583,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0fe8305d554e1c3fa3a76ccb715320b609a47af9ff6ce6c68dd959f9f1bf1115.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "precision"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "precision",
+      "start_sec": 159.983,
+      "end_sec": 161.523,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5b5730be6fd830baf44ba13e47583e409644f415c7f9145ec3ab67335255b54d.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "precision"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，精準度。",
+      "start_sec": 161.923,
+      "end_sec": 164.874,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a73cedb4af688880684cf4944bf8b894eb826e096d27637f4c5f13622ba03d90.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "precision"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "It can assist doctors with early and accurate diagnoses.",
+      "start_sec": 165.274,
+      "end_sec": 170.025,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3a981b7b281796c41ee9f3cbf423960c8235c47b85b8572203a74ae735bdd8b7.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "它能協助醫生進行早期且準確的診斷。",
+      "start_sec": 170.825,
+      "end_sec": 174.896,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/56f6c4a39265e6320c89113e294c7b39a8907c2a4f21cdc4a9ce78f0f393262f.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "diagnoses",
+      "start_sec": 175.496,
+      "end_sec": 177.262,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a037a7eb69be7470ae04b8b66a1558e9fc3d15cc4ece9aebdb9b7dcbc51098.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "diagnoses"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "D, I, A, G, N, O, S, E, S",
+      "start_sec": 177.662,
+      "end_sec": 183.946,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f41b0d535038d9a328c6c73fe9d48225d3d6ea77833656c7d55a9970df9e5e5d.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "diagnoses"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "diagnoses",
+      "start_sec": 184.346,
+      "end_sec": 186.113,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a037a7eb69be7470ae04b8b66a1558e9fc3d15cc4ece9aebdb9b7dcbc51098.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "diagnoses"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，診斷。",
+      "start_sec": 186.513,
+      "end_sec": 189.484,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7a9542ae1438a9a010b172887897f2e405227c43f5b9ce050bb8f5479590bdcf.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "diagnoses"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The new technology promises to revolutionize healthcare worldwide.",
+      "start_sec": 189.884,
+      "end_sec": 194.977,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/510d6a9094f57d12e91704183418520949a67d9e9429817117ca740463b0dd91.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項新技術有望徹底改變全球的醫療保健。",
+      "start_sec": 195.777,
+      "end_sec": 199.937,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d65cb9e55ffe14d8924bc92ae963bff047693a9ca812cb7ab3863f2f461e6fd1.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "revolutionize",
+      "start_sec": 200.537,
+      "end_sec": 202.599,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4350452a98fe195a04fe7e48fb756e1ed38693357ccc3c3c1c22df1460f69641.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "revolutionize"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, V, O, L, U, T, I, O, N, I, Z, E",
+      "start_sec": 202.999,
+      "end_sec": 214.088,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f865d99728f01e5be3b88bfe8f59f3a02ec6d6779f666b25ad28d2f61084c314.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "revolutionize"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "revolutionize",
+      "start_sec": 214.488,
+      "end_sec": 216.55,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4350452a98fe195a04fe7e48fb756e1ed38693357ccc3c3c1c22df1460f69641.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "revolutionize"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，徹底改變。",
+      "start_sec": 216.95,
+      "end_sec": 220.67,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f250ead30f0bf6e0a31ba442202fdb8346ca86c0f3c61a6f23fdf42b768a7e16.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "revolutionize"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：全球科技股在利好經濟消息中反彈",
+      "start_sec": 222.57,
+      "end_sec": 227.671,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ebac6e7bc6fa9b7f900b8a7ab6db5b00a09fc8e4d2a934febf9dea838c0bf226.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Global technology stocks experienced a significant rebound today.",
+      "start_sec": 228.271,
+      "end_sec": 233.228,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bc7d830cf9b553778a83d154f3cd03a50a2a1e4e12543ba909b1f49610396e25.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "全球科技股今天經歷了顯著反彈。",
+      "start_sec": 234.028,
+      "end_sec": 237.249,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/97993d0c78976e2fff45ac2ae25c48cb494e0f50853fc2b69873bfc507620238.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "rebound",
+      "start_sec": 237.849,
+      "end_sec": 239.101,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/039fdfaf983d0b293047db93b3218b26f185a907546e1c16ccd8dcd8ce62de87.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "rebound"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, B, O, U, N, D",
+      "start_sec": 239.501,
+      "end_sec": 245.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/68edbc46158264b9b767e660187df09857eb68fbc434bd1b6ce68e8ffca42ccd.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "rebound"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "rebound",
+      "start_sec": 246.079,
+      "end_sec": 247.331,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/039fdfaf983d0b293047db93b3218b26f185a907546e1c16ccd8dcd8ce62de87.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "rebound"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，反彈。",
+      "start_sec": 247.731,
+      "end_sec": 250.882,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/06a05e7315a60d897c3e9809a74554f1498a06338e1849e9e6491616f4b6c6aa.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "rebound"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This surge follows the release of positive economic indicators.",
+      "start_sec": 251.282,
+      "end_sec": 256.544,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a799c6b9b0f1b7c9741e6def695a5877faa6a6842c054722b84ace2525e4951f.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這次飆升是在利好經濟指標發布之後。",
+      "start_sec": 257.344,
+      "end_sec": 260.764,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c756873c1f7c6683e8572a421f6713c9d170016b53d164b70ac2592a63fbbc46.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "indicators",
+      "start_sec": 261.364,
+      "end_sec": 262.85,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87b86e901a34cef599d6a86f471b1839af682f0e78361b958c7ed745fb2a8cee.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "indicators"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, D, I, C, A, T, O, R, S",
+      "start_sec": 263.25,
+      "end_sec": 273.251,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a45db303adb4afc191f12ec26754683699309305453cbe463c149f62a3160770.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "indicators"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "indicators",
+      "start_sec": 273.651,
+      "end_sec": 275.137,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87b86e901a34cef599d6a86f471b1839af682f0e78361b958c7ed745fb2a8cee.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "indicators"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，指標。",
+      "start_sec": 275.537,
+      "end_sec": 278.217,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e13bff460650478bfdcd0151b8010a778c7c0b8cd7da595dd64463a7726131d5.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "indicators"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Investors are showing renewed confidence in the market outlook.",
+      "start_sec": 278.617,
+      "end_sec": 283.343,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5c688f19fe8fab927c3967ff1ad2b04b0f11c182839c9fc5b6a40362e34c07dc.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "投資者對市場前景展現出新的信心。",
+      "start_sec": 284.143,
+      "end_sec": 287.934,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8e5afea8fc7760e1c80dbf82711c2e37a81b250b0497d4553fc135e67c05a8e0.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "outlook",
+      "start_sec": 288.534,
+      "end_sec": 290.163,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/47b52cf94df48c3a66f473bb81c96b7c09cd106d4e440ad9f01e752f626ea5a3.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "outlook"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, U, T, L, O, O, K",
+      "start_sec": 290.563,
+      "end_sec": 295.498,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/262a5bc672db6d8db81a0b11bc01e917d73ec18b3214af463b77131c31efe444.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "outlook"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "outlook",
+      "start_sec": 295.898,
+      "end_sec": 297.527,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/47b52cf94df48c3a66f473bb81c96b7c09cd106d4e440ad9f01e752f626ea5a3.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "outlook"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，前景。",
+      "start_sec": 297.927,
+      "end_sec": 300.918,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ec6fa351708b03b41d6230c873c64a4cddcd866b0a9e31f74e58e9930701f4d8.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "outlook"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Analysts forecast continued growth for the tech sector next quarter.",
+      "start_sec": 301.318,
+      "end_sec": 306.263,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7e2edc712141c80246b79ec780501001b1cf64eac9e1d3974b1a8802c795d648.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "分析師預測科技產業下個季度將持續成長。",
+      "start_sec": 307.063,
+      "end_sec": 311.293,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0760e380638bdd3c9a0772eb2b25fc2ba3e73bf8b60e2c1be1c506718777499f.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 311.893,
+      "end_sec": 313.244,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "F, O, R, E, C, A, S, T",
+      "start_sec": 313.644,
+      "end_sec": 315.201,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/628945215ef1f88b9ee14129ceca24529e5e4eab80f0c7835caaf71ba9d09484.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 315.601,
+      "end_sec": 316.952,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測。",
+      "start_sec": 317.352,
+      "end_sec": 320.363,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/16e9b1fb2c913e8514b031ed14bb09f972474e1101bb09635e42a7c0b70ddf10.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "forecast"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 321.763,
+      "end_sec": 325.204,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "incentives",
+      "start_sec": 325.704,
+      "end_sec": 327.345,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a6848c10feb43e67feef8b8b34d79de723d965f31e4f560db9c79ff38736ea80.wav",
+      "word": "incentives"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，獎勵措施。",
+      "start_sec": 327.745,
+      "end_sec": 331.356,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7991f4cf14db0331bb3919618f05bfc84d012ea5a11712bf4713c5ace866acb6.wav",
+      "word": "incentives"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "sustainable",
+      "start_sec": 331.756,
+      "end_sec": 333.346,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0824070df40785b5a4c1b7403ce111d871928e80daba808d059f955dab56fa74.wav",
+      "word": "sustainable"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，永續的。",
+      "start_sec": 333.746,
+      "end_sec": 336.837,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/67c7b51a1059472f96aff73b5efa0634de3bd92899455544bd690cef33b4a4d4.wav",
+      "word": "sustainable"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "subsidies",
+      "start_sec": 337.237,
+      "end_sec": 338.785,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4720154a2cacf48db0c832aebd056e3586f8bfb0a892e59a425b4c6841333062.wav",
+      "word": "subsidies"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，補助金。",
+      "start_sec": 339.185,
+      "end_sec": 342.316,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0388675cc8a0e0d6258fc28721cd21b7715d0f2e1b5b74407af754346962599a.wav",
+      "word": "subsidies"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "ambitious",
+      "start_sec": 342.716,
+      "end_sec": 344.549,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/539b7a879ce7dd617e4a392be920aa05f3577c4364f4444b4ff52a90127a8c40.wav",
+      "word": "ambitious"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，雄心勃勃的。",
+      "start_sec": 344.949,
+      "end_sec": 348.72,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c8b5ab73abf9c5c0f3ab561f363d03834249944d8b162d6079123f0a20195b5f.wav",
+      "word": "ambitious"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "innovative",
+      "start_sec": 349.12,
+      "end_sec": 350.614,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7d4fe934d0f19aff82a18973d7550d3bcc2f697a6217dd1ce9c04b523aa202f2.wav",
+      "word": "innovative"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，創新的。",
+      "start_sec": 351.014,
+      "end_sec": 354.185,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/122bca4153a98f7cf261ef5eb40fdcdf1fddae73ce1fab02e9a9a4ab407b9cf4.wav",
+      "word": "innovative"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "precision",
+      "start_sec": 354.585,
+      "end_sec": 356.125,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5b5730be6fd830baf44ba13e47583e409644f415c7f9145ec3ab67335255b54d.wav",
+      "word": "precision"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，精準度。",
+      "start_sec": 356.525,
+      "end_sec": 359.475,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a73cedb4af688880684cf4944bf8b894eb826e096d27637f4c5f13622ba03d90.wav",
+      "word": "precision"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "diagnoses",
+      "start_sec": 359.875,
+      "end_sec": 361.642,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a037a7eb69be7470ae04b8b66a1558e9fc3d15cc4ece9aebdb9b7dcbc51098.wav",
+      "word": "diagnoses"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，診斷。",
+      "start_sec": 362.042,
+      "end_sec": 365.013,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7a9542ae1438a9a010b172887897f2e405227c43f5b9ce050bb8f5479590bdcf.wav",
+      "word": "diagnoses"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "revolutionize",
+      "start_sec": 365.413,
+      "end_sec": 367.475,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4350452a98fe195a04fe7e48fb756e1ed38693357ccc3c3c1c22df1460f69641.wav",
+      "word": "revolutionize"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，徹底改變。",
+      "start_sec": 367.875,
+      "end_sec": 371.595,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f250ead30f0bf6e0a31ba442202fdb8346ca86c0f3c61a6f23fdf42b768a7e16.wav",
+      "word": "revolutionize"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "rebound",
+      "start_sec": 371.995,
+      "end_sec": 373.248,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/039fdfaf983d0b293047db93b3218b26f185a907546e1c16ccd8dcd8ce62de87.wav",
+      "word": "rebound"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，反彈。",
+      "start_sec": 373.648,
+      "end_sec": 376.798,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/06a05e7315a60d897c3e9809a74554f1498a06338e1849e9e6491616f4b6c6aa.wav",
+      "word": "rebound"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "indicators",
+      "start_sec": 377.198,
+      "end_sec": 378.684,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87b86e901a34cef599d6a86f471b1839af682f0e78361b958c7ed745fb2a8cee.wav",
+      "word": "indicators"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，指標。",
+      "start_sec": 379.084,
+      "end_sec": 381.764,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e13bff460650478bfdcd0151b8010a778c7c0b8cd7da595dd64463a7726131d5.wav",
+      "word": "indicators"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "outlook",
+      "start_sec": 382.164,
+      "end_sec": 383.793,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/47b52cf94df48c3a66f473bb81c96b7c09cd106d4e440ad9f01e752f626ea5a3.wav",
+      "word": "outlook"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，前景。",
+      "start_sec": 384.193,
+      "end_sec": 387.184,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ec6fa351708b03b41d6230c873c64a4cddcd866b0a9e31f74e58e9930701f4d8.wav",
+      "word": "outlook"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 387.584,
+      "end_sec": 388.935,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測。",
+      "start_sec": 389.335,
+      "end_sec": 392.346,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/16e9b1fb2c913e8514b031ed14bb09f972474e1101bb09635e42a7c0b70ddf10.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 392.746,
+      "end_sec": 396.878,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 397.278,
+      "end_sec": 400.319,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}
