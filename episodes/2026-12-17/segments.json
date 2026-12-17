@@ -1,0 +1,935 @@
+{
+  "date": "2026-12-17",
+  "total_duration_sec": 373.558,
+  "cache_hits": 39,
+  "cache_misses": 53,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 17.",
+      "start_sec": 0.0,
+      "end_sec": 4.84,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e2fda032726159c95ae86eb26b048275c444af81f3478ac5cf54b6a4724dfc6.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 17 日。",
+      "start_sec": 5.24,
+      "end_sec": 10.931,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/57323be4ee47f101d31187c853afbad856c9d7a00d7ebf9b6b97daca20a31bc5.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：臺灣觀光署推出高齡友善旅遊專案",
+      "start_sec": 11.931,
+      "end_sec": 16.563,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5edf71dda675e820a274334c4ba69cbfcb121457ec77281ed6c4e2e59382fb3c.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan recently introduced special travel options for mature international visitors.",
+      "start_sec": 17.163,
+      "end_sec": 23.154,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9660dce7dd4e9c4703c04fd22a0acd56ab0c8aa54e6cbff611b24f0bff0777af.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣最近為成熟的國際訪客推出了特別的旅遊選擇。",
+      "start_sec": 23.954,
+      "end_sec": 28.826,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f068f64857d37230fd7cd3b5c1a1972e59040c270079864e88d5fe7c6adfa222.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "mature",
+      "start_sec": 29.426,
+      "end_sec": 30.382,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/460ec9edbeb4631c32ab8d3457c2ff232fd0dc5ace5b1d80ef24bb83491f43fd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "mature"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "M, A, T, U, R, E",
+      "start_sec": 30.782,
+      "end_sec": 33.47,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93dd1628fa77b9531ec2690580da1102e9e05a0117977097de030d21babd9483.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "mature"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "mature",
+      "start_sec": 33.87,
+      "end_sec": 34.827,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/460ec9edbeb4631c32ab8d3457c2ff232fd0dc5ace5b1d80ef24bb83491f43fd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "mature"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，成熟的；年長的。",
+      "start_sec": 35.227,
+      "end_sec": 38.858,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/157e4e705e2b9a1de99b3e45ef8e5cf2321bd2f3f3f44efc38004dbcadef6e70.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "mature"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The new program provides comfortable itineraries and age-friendly services.",
+      "start_sec": 39.258,
+      "end_sec": 44.739,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6c20201783c6734b9ebda8b61c46a2931f3c39ea3b3c173fba5bebec22d8a549.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項新計畫提供舒適的行程與高齡友善的服務。",
+      "start_sec": 45.538,
+      "end_sec": 49.72,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f5bbcef60884c1fe71e81ef66b19266045bd8d201b26f8b0fdfb14308053bd31.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "itinerary",
+      "start_sec": 50.32,
+      "end_sec": 51.61,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad1d49d60342aa71b3417cbf8660c4d91de1c7b2f19603a97d5856351781209.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "itinerary"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, T, I, N, E, R, A, R, Y",
+      "start_sec": 52.01,
+      "end_sec": 57.598,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5662670791f03d2910a50a1659b8c6a7953f79f29938c880e1c51d9bb4a22546.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "itinerary"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "itinerary",
+      "start_sec": 57.998,
+      "end_sec": 59.287,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad1d49d60342aa71b3417cbf8660c4d91de1c7b2f19603a97d5856351781209.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "itinerary"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，行程；旅遊計畫。",
+      "start_sec": 59.687,
+      "end_sec": 63.269,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/06e148c1f315b2e5e28a2920c8ab2e124dd64147b14c7160af7783c406439b79.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "itinerary"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Travelers can easily explore famous scenic spots across the island.",
+      "start_sec": 63.669,
+      "end_sec": 69.13,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1e447f703bcea43c196017b98dab8c9d909b6555eef89ec273ffb435b44e8c4e.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "旅客可以輕鬆探索全臺各地的著名景點。",
+      "start_sec": 69.93,
+      "end_sec": 73.742,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/949f8f05be1a70e7875b984e8a7ac030544a8cad0d0fa175f7d065d36156f294.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Certified tour operators offer professional guides and convenient transportation.",
+      "start_sec": 74.342,
+      "end_sec": 80.268,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/98c773b444b84781b7d3a1e22dae9eb52880cfa16b70660072d9e3ba787170f1.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "認證的旅行業者提供專業導遊與便利的交通。",
+      "start_sec": 81.068,
+      "end_sec": 85.059,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0c9634c89022f6e2ff093fe0aec04a4e65753f3eb8adad1f0f95759af97d9863.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "operator",
+      "start_sec": 85.659,
+      "end_sec": 86.699,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/079768d96a716eda726991256f3bc158f279eadf0f733e99fa43389ee250c0eb.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "operator"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, P, E, R, A, T, O, R",
+      "start_sec": 87.099,
+      "end_sec": 93.769,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6ff172d235eb43bb93d37c264babb80e45bffd356e3f3378bc7af50d7fedd26a.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "operator"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "operator",
+      "start_sec": 94.169,
+      "end_sec": 95.209,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/079768d96a716eda726991256f3bc158f279eadf0f733e99fa43389ee250c0eb.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "operator"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，業者；營運商。",
+      "start_sec": 95.609,
+      "end_sec": 99.34,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e3b413e2edadcd10d21b8b8a6c22edbe19b683d873aa6c21ec48e3ca4d155ffb.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "operator"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：科技巨頭面臨人工智慧模型的快速變革",
+      "start_sec": 101.24,
+      "end_sec": 105.922,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0a6f5d9d8b4f8c7be81b05f53e97fd70ae4654f2cd44140a79187acc82454da5.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Artificial intelligence tools are transforming how people handle software tasks.",
+      "start_sec": 106.522,
+      "end_sec": 112.366,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/aaf34f50a0ae5ba2c5ad06007fc9ad42067a0fa53597463602a4255c08178dde.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "人工智慧工具正在改變人們處理軟體任務的方式。",
+      "start_sec": 113.166,
+      "end_sec": 117.598,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/342de2298da22763641c645b0aaa9a4f26c2825f3044788eb3b0d1a49e087405.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "transform",
+      "start_sec": 118.198,
+      "end_sec": 119.365,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1741142cbb21cb4dfb9338d701bf3b84f0c95dc888fffea0b28a8bbd9f28938f.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "transform"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "T, R, A, N, S, F, O, R, M",
+      "start_sec": 119.765,
+      "end_sec": 128.374,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/73f0c2c56ee43bdadaa4c0351eaebe44f4cdaea383e81b5f995faa40d3396e69.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "transform"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "transform",
+      "start_sec": 128.774,
+      "end_sec": 129.941,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1741142cbb21cb4dfb9338d701bf3b84f0c95dc888fffea0b28a8bbd9f28938f.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "transform"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，轉變；改造。",
+      "start_sec": 130.341,
+      "end_sec": 133.813,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/66e5b0c664d2a8c63238ad52a7e8bdc7287f886ef1d155c6441c63284f423546.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "transform"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Experts emphasize that human oversight remains crucial for safety.",
+      "start_sec": 134.213,
+      "end_sec": 139.364,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/159bfd7e924964d32a405d04d575b3b49ee77b12fd018aa3fce701b291d0270f.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "專家強調，人類的監督對於安全性仍然至關重要。",
+      "start_sec": 140.164,
+      "end_sec": 144.716,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d49510d76eacf140383a09d2b5396661556a64afaeec3ba828881f4d858d4011.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "crucial",
+      "start_sec": 145.316,
+      "end_sec": 146.328,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b5b5735e8a08470d353c56590d75961484883ec5e7a12f8087e297bddf45ad9.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "crucial"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, R, U, C, I, A, L",
+      "start_sec": 146.728,
+      "end_sec": 153.247,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/696b488bfce2dccfde5349c9d2d86eb55b28f1cdfdf2b2083852b049227b1fc4.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "crucial"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "crucial",
+      "start_sec": 153.647,
+      "end_sec": 154.659,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b5b5735e8a08470d353c56590d75961484883ec5e7a12f8087e297bddf45ad9.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "crucial"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，至關重要的；關鍵的。",
+      "start_sec": 155.059,
+      "end_sec": 158.92,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1932f6c3896cd2118738155d7eebb6ddc92833f1a4ea8f48823b8eb812d6ea62.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "crucial"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Many companies are releasing advanced models at an incredible speed.",
+      "start_sec": 159.32,
+      "end_sec": 165.239,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/487f36aacb5c28c7921bba1f3eaebc50158f02567fcad0acaf647298b0324cd3.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "許多公司正以驚人的速度發布先進的模型。",
+      "start_sec": 166.039,
+      "end_sec": 169.611,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b25f83d454873f6af2b939a891b074722c82000ee9ef697845b996ae8591b31b.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Proper governance helps reduce risks in this fast-moving digital race.",
+      "start_sec": 170.211,
+      "end_sec": 176.537,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a3d62daf0b321d902b8ccabb3e0b9dea664c3e579358526052b6592a401bb9de.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "適當的治理有助於降低這場快速發展的數位競賽中的風險。",
+      "start_sec": 177.337,
+      "end_sec": 181.998,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/428a2e29feb1cf54a77e585021bcfb15d103cd40fc660111b6e3e2b7cc5c384c.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "governance",
+      "start_sec": 182.598,
+      "end_sec": 184.335,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c222bd31fbaf34eb0fb5c8c3b3872d14ce9659736dd595c880e405af1c55d1b4.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "governance"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "G, O, V, E, R, N, A, N, C, E",
+      "start_sec": 184.735,
+      "end_sec": 194.43,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5ce6055d0ba5142fe6c7f4090f98a1402b76ceb3df84a9b604a0205c985d569a.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "governance"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "governance",
+      "start_sec": 194.83,
+      "end_sec": 196.567,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c222bd31fbaf34eb0fb5c8c3b3872d14ce9659736dd595c880e405af1c55d1b4.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "governance"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，治理；管理。",
+      "start_sec": 196.967,
+      "end_sec": 200.579,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1ea90e63858d19747acae647df0ab7b000d571756ae2c673058660f2dffd314d.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "governance"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：臺灣股市隨產業發展收高",
+      "start_sec": 202.479,
+      "end_sec": 206.431,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2afc411268ac3ccd8e3bcb40f3741d50504131f14caa542eee1297a324df6a44.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwanese stocks experienced positive momentum after recent industry updates.",
+      "start_sec": 207.031,
+      "end_sec": 213.258,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fb348f54d4a5a33f95099b806dcba332d418170c70be7b8c37d9a94c072abbba.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "在近期的產業動態後，臺股展現了正向的動能。",
+      "start_sec": 214.058,
+      "end_sec": 218.44,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b111dc560456d7a53c1a0bcb0709278d36964bfa28ae4f5631f3ae681a42a899.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "momentum",
+      "start_sec": 219.04,
+      "end_sec": 220.253,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a52ca1fa9b16c4c33a0bc1c8b0167828b9644e7fc33a1d03ff56b40569d9950e.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "momentum"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "M, O, M, E, N, T, U, M",
+      "start_sec": 220.653,
+      "end_sec": 226.874,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e298ef76596b08783bc50a2788b0070374300fc155233a09db4b6e0a4e1ec351.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "momentum"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "momentum",
+      "start_sec": 227.274,
+      "end_sec": 228.487,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a52ca1fa9b16c4c33a0bc1c8b0167828b9644e7fc33a1d03ff56b40569d9950e.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "momentum"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，動能；氣勢。",
+      "start_sec": 228.887,
+      "end_sec": 232.738,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/832fa014fe9be18e6ede5bf61979160b7c56bf99f72192eed814f53a9ec0e197.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "momentum"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Major technology heavyweights led the market recovery during the trading session.",
+      "start_sec": 233.138,
+      "end_sec": 238.876,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4171eca191114d332bfae5a9bcd585dd226c41158ba7b3757607c83f28cd33df.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "主要科技權值股在交易時段帶動了市場復甦。",
+      "start_sec": 239.676,
+      "end_sec": 243.967,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c2de21774aa33dee8244eba050545ea2735d3853d2ed6ece3e8115904b694b94.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "recovery",
+      "start_sec": 244.567,
+      "end_sec": 245.734,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d0ec5f0741026bd37568dcee255ca10146c35f743154c179462aff3198a0ef6a.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "recovery"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, C, O, V, E, R, Y",
+      "start_sec": 246.134,
+      "end_sec": 250.733,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/13ba8c4e8f5789bb6452e76fa168d162a6842d81d7bed218845b12d1ad23ca3c.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "recovery"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "recovery",
+      "start_sec": 251.133,
+      "end_sec": 252.299,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d0ec5f0741026bd37568dcee255ca10146c35f743154c179462aff3198a0ef6a.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "recovery"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，復甦；恢復。",
+      "start_sec": 252.699,
+      "end_sec": 256.151,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0d616ca281b074d5584f823fa013e1a95bf2a91f82c53998770e20214c467e8.wav",
+      "story_index": 3,
+      "sentence_id": "s02",
+      "word": "recovery"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Financial institutions recently updated their economic forecasts for the year.",
+      "start_sec": 256.551,
+      "end_sec": 261.797,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/77ab106ccbc8425841ea438604ac0e4d67135c7485eb765c115408a4992cd6db.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "金融機構最近更新了全年的經濟預測。",
+      "start_sec": 262.597,
+      "end_sec": 265.879,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2fad449dec420f56f2640bef08ad2b46e1c4bc08113e0653a48d4e147ace25b4.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 266.479,
+      "end_sec": 267.83,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "F, O, R, E, C, A, S, T",
+      "start_sec": 268.23,
+      "end_sec": 269.787,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/628945215ef1f88b9ee14129ceca24529e5e4eab80f0c7835caaf71ba9d09484.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 270.187,
+      "end_sec": 271.538,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測；預報。",
+      "start_sec": 271.938,
+      "end_sec": 274.879,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fe2d286b63afed0063a7fd32efdb21e7b0f990400c421e0c69bcb6b97d5aa8b5.wav",
+      "story_index": 3,
+      "sentence_id": "s03",
+      "word": "forecast"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Strong export performance continues to support overall domestic growth.",
+      "start_sec": 275.279,
+      "end_sec": 280.452,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4eb906977ca58811f0f36be22e690d5820a93b5e2fec5c2b9f1b3ac3d83ffbc1.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "強勁的出口表現持續支撐整體國內成長。",
+      "start_sec": 281.252,
+      "end_sec": 285.144,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/44b7f8223a48a82713f6cb7dae1b3909f9ce34d503d3acecca988dc92b0e5f7e.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "performance",
+      "start_sec": 285.744,
+      "end_sec": 287.129,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5a482eff57c67178fd2a31e848e9501b1c711fa87d8cbdada780ebd6c71f118b.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "performance"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, E, R, F, O, R, M, A, N, C, E",
+      "start_sec": 287.529,
+      "end_sec": 299.763,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a6ea755871afb53ed5f06dee52b73f8268dadb3a65b95a5f4510766d13daf968.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "performance"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "performance",
+      "start_sec": 300.163,
+      "end_sec": 301.548,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5a482eff57c67178fd2a31e848e9501b1c711fa87d8cbdada780ebd6c71f118b.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "performance"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，表現；績效。",
+      "start_sec": 301.948,
+      "end_sec": 305.07,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/98cf8b631aa7d8f2768d5113372bd54f7365a1bfde2023ab12e5ec782c73ff6e.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "performance"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 306.47,
+      "end_sec": 309.911,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "mature",
+      "start_sec": 310.411,
+      "end_sec": 311.368,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/460ec9edbeb4631c32ab8d3457c2ff232fd0dc5ace5b1d80ef24bb83491f43fd.wav",
+      "word": "mature"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，成熟的；年長的。",
+      "start_sec": 311.767,
+      "end_sec": 315.399,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/157e4e705e2b9a1de99b3e45ef8e5cf2321bd2f3f3f44efc38004dbcadef6e70.wav",
+      "word": "mature"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "itinerary",
+      "start_sec": 315.799,
+      "end_sec": 317.089,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad1d49d60342aa71b3417cbf8660c4d91de1c7b2f19603a97d5856351781209.wav",
+      "word": "itinerary"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，行程；旅遊計畫。",
+      "start_sec": 317.489,
+      "end_sec": 321.07,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/06e148c1f315b2e5e28a2920c8ab2e124dd64147b14c7160af7783c406439b79.wav",
+      "word": "itinerary"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "operator",
+      "start_sec": 321.47,
+      "end_sec": 322.51,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/079768d96a716eda726991256f3bc158f279eadf0f733e99fa43389ee250c0eb.wav",
+      "word": "operator"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，業者；營運商。",
+      "start_sec": 322.91,
+      "end_sec": 326.642,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e3b413e2edadcd10d21b8b8a6c22edbe19b683d873aa6c21ec48e3ca4d155ffb.wav",
+      "word": "operator"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "transform",
+      "start_sec": 327.042,
+      "end_sec": 328.209,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1741142cbb21cb4dfb9338d701bf3b84f0c95dc888fffea0b28a8bbd9f28938f.wav",
+      "word": "transform"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，轉變；改造。",
+      "start_sec": 328.609,
+      "end_sec": 332.08,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/66e5b0c664d2a8c63238ad52a7e8bdc7287f886ef1d155c6441c63284f423546.wav",
+      "word": "transform"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "crucial",
+      "start_sec": 332.48,
+      "end_sec": 333.492,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b5b5735e8a08470d353c56590d75961484883ec5e7a12f8087e297bddf45ad9.wav",
+      "word": "crucial"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，至關重要的；關鍵的。",
+      "start_sec": 333.892,
+      "end_sec": 337.754,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1932f6c3896cd2118738155d7eebb6ddc92833f1a4ea8f48823b8eb812d6ea62.wav",
+      "word": "crucial"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "governance",
+      "start_sec": 338.154,
+      "end_sec": 339.891,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c222bd31fbaf34eb0fb5c8c3b3872d14ce9659736dd595c880e405af1c55d1b4.wav",
+      "word": "governance"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，治理；管理。",
+      "start_sec": 340.291,
+      "end_sec": 343.902,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1ea90e63858d19747acae647df0ab7b000d571756ae2c673058660f2dffd314d.wav",
+      "word": "governance"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "momentum",
+      "start_sec": 344.302,
+      "end_sec": 345.515,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a52ca1fa9b16c4c33a0bc1c8b0167828b9644e7fc33a1d03ff56b40569d9950e.wav",
+      "word": "momentum"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，動能；氣勢。",
+      "start_sec": 345.915,
+      "end_sec": 349.767,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/832fa014fe9be18e6ede5bf61979160b7c56bf99f72192eed814f53a9ec0e197.wav",
+      "word": "momentum"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "recovery",
+      "start_sec": 350.167,
+      "end_sec": 351.333,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d0ec5f0741026bd37568dcee255ca10146c35f743154c179462aff3198a0ef6a.wav",
+      "word": "recovery"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，復甦；恢復。",
+      "start_sec": 351.733,
+      "end_sec": 355.185,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0d616ca281b074d5584f823fa013e1a95bf2a91f82c53998770e20214c467e8.wav",
+      "word": "recovery"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 355.585,
+      "end_sec": 356.936,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測；預報。",
+      "start_sec": 357.336,
+      "end_sec": 360.278,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fe2d286b63afed0063a7fd32efdb21e7b0f990400c421e0c69bcb6b97d5aa8b5.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "performance",
+      "start_sec": 360.678,
+      "end_sec": 362.063,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5a482eff57c67178fd2a31e848e9501b1c711fa87d8cbdada780ebd6c71f118b.wav",
+      "word": "performance"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，表現；績效。",
+      "start_sec": 362.463,
+      "end_sec": 365.585,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/98cf8b631aa7d8f2768d5113372bd54f7365a1bfde2023ab12e5ec782c73ff6e.wav",
+      "word": "performance"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 365.985,
+      "end_sec": 370.117,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 370.517,
+      "end_sec": 373.558,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

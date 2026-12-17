@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-17",
+  "title_en": "NEWS IN 10 — Dec 17",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 17 日",
+  "stories": [
+    {
+      "topic": "旅遊",
+      "headline_en": "Taiwan Tourism Administration Launches Senior-Friendly Tours",
+      "headline_zh": "臺灣觀光署推出高齡友善旅遊專案",
+      "sources": [
+        "https://eng.taiwan.net.tw/userfiles/image/2026-epaper/1113/%5B12%E6%9C%88%5D%E8%A7%80%E5%85%89%E5%B9%B4%E6%9B%86_%E8%A7%80%E5%85%89%E5%B1%80(%E8%8B%B1)(2).jpg",
+        "https://www.prnewswire.com/news-releases/taiwan-brings-age-friendly-travel-to-the-world-302331899.html"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan recently introduced special travel options for mature international visitors.",
+          "zh": "臺灣最近為成熟的國際訪客推出了特別的旅遊選擇。",
+          "vocab": [
+            {
+              "word": "mature",
+              "ipa": "/mətʃˈʊɹ/",
+              "pos": "adj.",
+              "zh": "成熟的；年長的"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "The new program provides comfortable itineraries and age-friendly services.",
+          "zh": "這項新計畫提供舒適的行程與高齡友善的服務。",
+          "vocab": [
+            {
+              "word": "itinerary",
+              "ipa": "/aɪtˈɪnɚˌɛɹi/",
+              "pos": "n.",
+              "zh": "行程；旅遊計畫"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Travelers can easily explore famous scenic spots across the island.",
+          "zh": "旅客可以輕鬆探索全臺各地的著名景點。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "Certified tour operators offer professional guides and convenient transportation.",
+          "zh": "認證的旅行業者提供專業導遊與便利的交通。",
+          "vocab": [
+            {
+              "word": "operator",
+              "ipa": "/ˈɑpɚˌeɪtɚ/",
+              "pos": "n.",
+              "zh": "業者；營運商"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "Tech Giants Face Rapid Changes in Artificial Intelligence Models",
+      "headline_zh": "科技巨頭面臨人工智慧模型的快速變革",
+      "sources": [
+        "https://www.zdnet.com/article/the-ai-winners-and-losers-of-2026-from-useful-to-just-plain-evil/",
+        "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait-we-need-bold-action-now-to-protect-public/"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Artificial intelligence tools are transforming how people handle software tasks.",
+          "zh": "人工智慧工具正在改變人們處理軟體任務的方式。",
+          "vocab": [
+            {
+              "word": "transform",
+              "ipa": "/tɹænsfˈɔɹm/",
+              "pos": "v.",
+              "zh": "轉變；改造"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "Experts emphasize that human oversight remains crucial for safety.",
+          "zh": "專家強調，人類的監督對於安全性仍然至關重要。",
+          "vocab": [
+            {
+              "word": "crucial",
+              "ipa": "/kɹˈuʃəl/",
+              "pos": "adj.",
+              "zh": "至關重要的；關鍵的"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Many companies are releasing advanced models at an incredible speed.",
+          "zh": "許多公司正以驚人的速度發布先進的模型。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "Proper governance helps reduce risks in this fast-moving digital race.",
+          "zh": "適當的治理有助於降低這場快速發展的數位競賽中的風險。",
+          "vocab": [
+            {
+              "word": "governance",
+              "ipa": "/ɡˈʌvɚnəns/",
+              "pos": "n.",
+              "zh": "治理；管理"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "財經",
+      "headline_en": "Taiwan Shares Close Up Following Industry Developments",
+      "headline_zh": "臺灣股市隨產業發展收高",
+      "sources": [
+        "https://focustaiwan.tw/business/202612150014",
+        "https://focustaiwan.tw/business/202612160004"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwanese stocks experienced positive momentum after recent industry updates.",
+          "zh": "在近期的產業動態後，臺股展現了正向的動能。",
+          "vocab": [
+            {
+              "word": "momentum",
+              "ipa": "/moʊmˈɛntəm/",
+              "pos": "n.",
+              "zh": "動能；氣勢"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "Major technology heavyweights led the market recovery during the trading session.",
+          "zh": "主要科技權值股在交易時段帶動了市場復甦。",
+          "vocab": [
+            {
+              "word": "recovery",
+              "ipa": "/ɹɪkˈʌvɹi/",
+              "pos": "n.",
+              "zh": "復甦；恢復"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Financial institutions recently updated their economic forecasts for the year.",
+          "zh": "金融機構最近更新了全年的經濟預測。",
+          "vocab": [
+            {
+              "word": "forecast",
+              "ipa": "/fˈɔɹkˌæst/",
+              "pos": "n.",
+              "zh": "預測；預報"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Strong export performance continues to support overall domestic growth.",
+          "zh": "強勁的出口表現持續支撐整體國內成長。",
+          "vocab": [
+            {
+              "word": "performance",
+              "ipa": "/pɚfˈɔɹməns/",
+              "pos": "n.",
+              "zh": "表現；績效"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
