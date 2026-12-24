@@ -1,0 +1,1057 @@
+{
+  "date": "2026-12-25",
+  "total_duration_sec": 404.011,
+  "cache_hits": 41,
+  "cache_misses": 63,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 25.",
+      "start_sec": 0.0,
+      "end_sec": 4.799,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d0bc4bd646badf6820e97ac6fe1a04a4b7c50f259166da05afc2767e92ece221.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 25 日。",
+      "start_sec": 5.199,
+      "end_sec": 11.29,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/45ab023f4149ad40e8e74a6f53db91cd98147ff47f793c709518017488bba09e.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：美國總統澄清關於半導體製造的相關言論",
+      "start_sec": 12.29,
+      "end_sec": 16.101,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/431bb3f29653e2035c692db6b51676eb06645198664425b13b0886ba017ed454.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The American leader recently discussed the global chip supply chain.",
+      "start_sec": 16.701,
+      "end_sec": 22.442,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2d00974f23f1b7d768fa3e480e5c5fd66af5e9332ed99e396d5f518938f5ba65.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "美國領導人近日討論了全球晶片供應鏈。",
+      "start_sec": 23.242,
+      "end_sec": 26.812,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/19da8518bb2b1b079dcbc9ba8fdb3836750d65e0e945e9af4c47a544642b3151.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "supply",
+      "start_sec": 27.412,
+      "end_sec": 28.621,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5485fd5d344b3148326c3a54c61acb9ee9eeee6a8635f5e6602502034d2743d7.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "supply"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, U, P, P, L, Y",
+      "start_sec": 29.021,
+      "end_sec": 30.659,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/62813b3734c3775cd65c5020026bb895756e144dcb2b6350a899454ad076af10.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "supply"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "supply",
+      "start_sec": 31.059,
+      "end_sec": 32.268,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5485fd5d344b3148326c3a54c61acb9ee9eeee6a8635f5e6602502034d2743d7.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "supply"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，供應。",
+      "start_sec": 32.668,
+      "end_sec": 35.519,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b359964221cc9d4ef34bcc8ac9ce9f92392ab0275c210fc0fe7fbfe9b62e1e42.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "supply"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "He stated that advanced semiconductors are largely produced in Taiwan.",
+      "start_sec": 35.919,
+      "end_sec": 41.518,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d59f428e7814808687827bd9f8b9e80d5e296776c289e50ba9a21becbbde72f5.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "他表示，先進半導體大多是在臺灣生產的。",
+      "start_sec": 42.318,
+      "end_sec": 46.649,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1e395d4b118d3b99200fc9a271c5c1eb58cfcfb724a8c8f8f3083bdcf0b0e158.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "produce",
+      "start_sec": 47.249,
+      "end_sec": 48.425,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3d8ad24933bf395b2d27e4066073fc06cca3359f1cb7454b4f0f25f527e703d.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "produce"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, O, D, U, C, E",
+      "start_sec": 48.825,
+      "end_sec": 50.195,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/620a537a22b6f4f144a09f5d3999501db1d9e12dfbfdcc1409c00c25cb59fd5f.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "produce"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "produce",
+      "start_sec": 50.595,
+      "end_sec": 51.771,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3d8ad24933bf395b2d27e4066073fc06cca3359f1cb7454b4f0f25f527e703d.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "produce"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，生產；製造。",
+      "start_sec": 52.171,
+      "end_sec": 55.742,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e5d2f00ad2fa465cf1b26029b4d94f0da1a2a61ca2b9880c87d2166181dcb8df.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "produce"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This statement followed earlier confusion regarding manufacturing locations.",
+      "start_sec": 56.142,
+      "end_sec": 61.977,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3ae6bcc50f08288cd88001c59bad903b85dda722340e452df9e45a66df2eab55.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項聲明是在先前的製造地點混淆之後發布的。",
+      "start_sec": 62.777,
+      "end_sec": 67.588,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1f2c157ac7f62a84d4b2a74545c17940137825ae7a5cc732ebb106728db9c1a8.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "location",
+      "start_sec": 68.188,
+      "end_sec": 69.782,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fa3e2f7ae96e608441967b7d98d4e7e34dab243b1966b9efba366b88b8bfc083.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "location"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "L, O, C, A, T, I, O, N",
+      "start_sec": 70.182,
+      "end_sec": 75.353,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3935ad3dc5b32469a2fce452e0046bddb62f2d118a9fe9adb3a70a1646840434.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "location"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "location",
+      "start_sec": 75.753,
+      "end_sec": 77.348,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fa3e2f7ae96e608441967b7d98d4e7e34dab243b1966b9efba366b88b8bfc083.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "location"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，地點；場所。",
+      "start_sec": 77.748,
+      "end_sec": 81.479,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/947bf8384ba39c5a3a30092bdb9637fd30c71f56dff9241eebad0eeb9e5540cd.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "location"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Major tech executives met with officials to talk about future investments.",
+      "start_sec": 81.879,
+      "end_sec": 87.95,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/370b75ced6899b18466c1f3d4c284d3b193b1274ec276eb74ee7a29e1c3567b8.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "各大科技高階主管與官員會面，討論未來的投資。",
+      "start_sec": 88.75,
+      "end_sec": 93.721,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/63566aeda6d41344ca2bfff3230b5a08a02dee1f6f63cb5cf6ea9c6a484873ef.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "investment",
+      "start_sec": 94.321,
+      "end_sec": 95.397,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e0adda19e14f177b88b407fdcdd73f169bad383554cc5095057f8d32c878e44d.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "investment"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, V, E, S, T, M, E, N, T",
+      "start_sec": 95.797,
+      "end_sec": 97.295,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ff82e049ce116c82ee8f59f3ac03151dc6781b5a45a7db9a6ce7c2fe24ec975d.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "investment"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "investment",
+      "start_sec": 97.695,
+      "end_sec": 98.772,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e0adda19e14f177b88b407fdcdd73f169bad383554cc5095057f8d32c878e44d.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "investment"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，投資。",
+      "start_sec": 99.172,
+      "end_sec": 102.263,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3e3887b3026f2debe498b2c66a3fe1587fd99fffd26518a61ceabd2833e7ef2.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "investment"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Industry experts continue to monitor cross-border business trends closely.",
+      "start_sec": 102.663,
+      "end_sec": 108.211,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6982fcc58e6d3cdaa09eb3d1af47d1d488f237500ef2755710d2540aa96a9e1d.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "產業專家持續密切關注跨國商業趨勢。",
+      "start_sec": 109.011,
+      "end_sec": 113.542,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4cb074816d55f494110583f3e8366a0a69c2ea2e4a12a4bcb70a001f16ef3836.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "trend",
+      "start_sec": 114.142,
+      "end_sec": 115.36,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2ca43ddcc3289124b64563f0fbff65bfcde9fda201eb09f41a9cde2fb97bbbdb.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "trend"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "T, R, E, N, D",
+      "start_sec": 115.76,
+      "end_sec": 116.927,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a2c4e0eea09f9276340ab6758d61ef1221432a3b8c4835954d7ba2fb98d44bc9.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "trend"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "trend",
+      "start_sec": 117.327,
+      "end_sec": 118.545,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2ca43ddcc3289124b64563f0fbff65bfcde9fda201eb09f41a9cde2fb97bbbdb.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "trend"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，趨勢；傾向。",
+      "start_sec": 118.945,
+      "end_sec": 122.836,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/114817ab049c37561d03d4f0fd0cd5682a0f7291e70e3f36b41adf4284864752.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "trend"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：人工智慧安全專家警告明年的內部威脅",
+      "start_sec": 124.736,
+      "end_sec": 131.187,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e8a9270b28a2cdf1069b5db288c6ba71cccbb057633703911e3992c91e08a967.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Cybersecurity firms released new forecasts for upcoming enterprise risks.",
+      "start_sec": 131.787,
+      "end_sec": 138.1,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9c8abe16245fa02ba4618059ca93c626c9e606274d79470f5b1d7341662e7f2b.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "資安公司針對即將到來的企業風險發布了最新預測。",
+      "start_sec": 138.9,
+      "end_sec": 144.071,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/85d731cab8c06cdd862704470c329cfabeca73c141080062ed92c447f023cd10.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 144.671,
+      "end_sec": 146.022,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "F, O, R, E, C, A, S, T",
+      "start_sec": 146.422,
+      "end_sec": 147.979,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/628945215ef1f88b9ee14129ceca24529e5e4eab80f0c7835caaf71ba9d09484.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 148.379,
+      "end_sec": 149.73,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測；預報。",
+      "start_sec": 150.13,
+      "end_sec": 153.072,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fe2d286b63afed0063a7fd32efdb21e7b0f990400c421e0c69bcb6b97d5aa8b5.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "forecast"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Companies are now adopting smart software to automate daily tasks.",
+      "start_sec": 153.472,
+      "end_sec": 158.794,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c86304b91b06ef8103b6ef010200b2d966aa59d36a9b93ae74e89255b24437f8.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "各公司現在正採用智慧軟體來自動化日常任務。",
+      "start_sec": 159.594,
+      "end_sec": 163.866,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c867df08b027172a771080a2ca12965d0ceb58632dd199bf757ffaacde3e795f.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "automate",
+      "start_sec": 164.466,
+      "end_sec": 165.438,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4ba80b7fa28db64cdc29283bf1f20742ab8f4012c26cf94aff717037dbcbe14e.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "automate"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, U, T, O, M, A, T, E",
+      "start_sec": 165.838,
+      "end_sec": 173.304,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c836322e02fcc8cc22e5e0cfc39eb0a8675c9aaa078dc3a744a5ec0d6dc41bd2.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "automate"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "automate",
+      "start_sec": 173.704,
+      "end_sec": 174.676,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4ba80b7fa28db64cdc29283bf1f20742ab8f4012c26cf94aff717037dbcbe14e.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "automate"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，使自動化。",
+      "start_sec": 175.076,
+      "end_sec": 177.618,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/63d8a0926055e9c2d4dc22d5455006358d9b52cd8aabf76b0ad5dca2fc95dce1.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "automate"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "However, security analysts suggest that internal agents might cause breaches.",
+      "start_sec": 178.018,
+      "end_sec": 184.284,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1b4ca56031ab25a6df1f34d62bd896d6a0b3b40d78aed8accb011f3bce0817b0.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "然而，安全分析師指出，內部代理程式可能會造成資料外洩。",
+      "start_sec": 185.084,
+      "end_sec": 190.316,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/58edcbc4b133c9a6ab1f31b48b62d1c3e68fd83ffbc2278d11b1656d08ba3d99.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "internal",
+      "start_sec": 190.916,
+      "end_sec": 192.143,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5877a16289d775b259e90115c495001798420bbb3f213799979907b6466bbe36.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "internal"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, T, E, R, N, A, L",
+      "start_sec": 192.543,
+      "end_sec": 197.852,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d9caa5f32ae5ecdef9a2bcbdf64fbad420f3cd12800a99bfaf40f03e35f5db86.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "internal"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "internal",
+      "start_sec": 198.252,
+      "end_sec": 199.479,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5877a16289d775b259e90115c495001798420bbb3f213799979907b6466bbe36.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "internal"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，內部的。",
+      "start_sec": 199.879,
+      "end_sec": 202.371,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cc139706f3a49e859f22bcc089f079b0000ff233d888984752de164d3fcf61a4.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "internal"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Organizations need to establish stronger digital guardrails immediately.",
+      "start_sec": 202.771,
+      "end_sec": 208.141,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7b6f2c5a3217433be99fe6c8f3b916542da05f32056e96ec08a511952a796039.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "各組織需要立即建立更強固的數位防護欄。",
+      "start_sec": 208.941,
+      "end_sec": 212.673,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65f0459117207c3d2a909fc4b401b25d55720fb7d202f9f925a7c66c492fd576.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "establish",
+      "start_sec": 213.273,
+      "end_sec": 214.886,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e6d4c4690f5620c130dae7a5d5dc647de1212fc2bb1450b30d483e4ea97bc53.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "establish"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "E, S, T, A, B, L, I, S, H",
+      "start_sec": 215.286,
+      "end_sec": 224.557,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ba3f383bf3322f803ba2c0ce7e86f6b4e5ddf6c010c70dd21e5fcc461c7d4ac3.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "establish"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "establish",
+      "start_sec": 224.957,
+      "end_sec": 226.57,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e6d4c4690f5620c130dae7a5d5dc647de1212fc2bb1450b30d483e4ea97bc53.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "establish"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，建立；設立。",
+      "start_sec": 226.97,
+      "end_sec": 230.551,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c6dbdef564ab6672a4d699c1b2d1c5cce824443ad223619cce84f079a5822c90.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "establish"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Proper governance will help protect sensitive databases from unauthorized access.",
+      "start_sec": 230.951,
+      "end_sec": 236.132,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cdd394ef97c6d63e51e8ac351b04d821663a52dab34bdf484e0bbccac3e87075.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "妥善的治理將有助於保護敏感資料庫免受未授權的存取。",
+      "start_sec": 236.932,
+      "end_sec": 241.924,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/89398f91aee38c2821bca211b6343bc06c968297a0912bc3a153b3d2ffb1db12.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 242.524,
+      "end_sec": 243.564,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, O, T, E, C, T",
+      "start_sec": 243.964,
+      "end_sec": 249.757,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/266dee96c3f7e516dba187a466edddb0ef1095aefbe84871f97dad69a884a01e.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 250.157,
+      "end_sec": 251.197,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保護。",
+      "start_sec": 251.597,
+      "end_sec": 254.169,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/093be152c5e297bcfd198596ab40c99687490fb5262a079f160a206afcf9272f.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "protect"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：數以百萬計的旅客準備進行年底假期旅遊",
+      "start_sec": 256.069,
+      "end_sec": 262.09,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65fa86e486c083240df918d352ca889901ad6130088296582364282fa7e6436f.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Transportation agencies expect heavy traffic during the holiday season.",
+      "start_sec": 262.69,
+      "end_sec": 268.209,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dd620f5624a68f370c34ab0e0df36c4392624171880d49ebf968fc2da3e5b20e.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "交通運輸機構預期假期期間將有龐大車潮。",
+      "start_sec": 269.009,
+      "end_sec": 273.471,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/09535a23ff014e5a269698b1e8d8f71d535f2137a01ce234b9b84bbd7781c588.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "transportation",
+      "start_sec": 274.071,
+      "end_sec": 275.938,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9bc2a6b81d4eee7eb5a8a815cb99009c80f769eb3ac73a719664a5c113ead750.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "transportation"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "T, R, A, N, S, P, O, R, T, A, T, I, O, N",
+      "start_sec": 276.338,
+      "end_sec": 290.219,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5fed223ad7ad2dfb84d24e8b132b50d58018cb12816d1b066bde46abdfe8d5a9.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "transportation"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "transportation",
+      "start_sec": 290.619,
+      "end_sec": 292.486,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9bc2a6b81d4eee7eb5a8a815cb99009c80f769eb3ac73a719664a5c113ead750.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "transportation"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，交通運輸。",
+      "start_sec": 292.886,
+      "end_sec": 295.767,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7a4e03ab8655e0a083d81c107232e2fcf5c427ba8cb0d1034f6066fb539d7c4b.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "transportation"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Many people are visiting family members across different regions.",
+      "start_sec": 296.167,
+      "end_sec": 300.534,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b825a1fcf37b78839a7b266995eebbadb6631287c5348920e67bca5f89320f74.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "許多人正前往不同地區探望親屬。",
+      "start_sec": 301.334,
+      "end_sec": 304.476,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c87bbd88d4d5dbfcf59f748e48a3b41f02a99356c24d9591079ac24644c8685c.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Airports and train stations remain extremely busy this week.",
+      "start_sec": 305.076,
+      "end_sec": 309.042,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4ea43417193e7858292f39ab639e87ab803f91f7137485e084bdde5801bc3e54.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "機場與火車站這週依然極為忙碌。",
+      "start_sec": 309.842,
+      "end_sec": 312.583,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bb1e8c8bf54262775797eee70112ef6d5490fe52a9a3e8f3aedac1ad7fd5a509.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Tourists should check their flight schedules before heading out.",
+      "start_sec": 313.183,
+      "end_sec": 317.568,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8c699285fa480b450b6eebfb979b535134922fe5443a1ca1bef37c704705b46c.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "遊客在出門前應該先檢查航班時刻表。",
+      "start_sec": 318.368,
+      "end_sec": 321.61,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/37b255001cf52ab6ab9f2d71e16277957eeee602868a084110aef011e5308c55.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Local authorities advise everyone to pack patience for crowded terminals.",
+      "start_sec": 322.21,
+      "end_sec": 328.028,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e2295fd55972bcf6732732834254ad47a805b0588530262492891a064d440ee3.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "當地主管機關建議大家面對擁擠的航廈時要保持耐心。",
+      "start_sec": 328.828,
+      "end_sec": 333.609,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cbf538e0ee9ef18e1664ec3ba9022fc8120e0d6ce87a2a632a3b3d6cd35c73f2.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 335.209,
+      "end_sec": 338.65,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "supply",
+      "start_sec": 339.15,
+      "end_sec": 340.359,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5485fd5d344b3148326c3a54c61acb9ee9eeee6a8635f5e6602502034d2743d7.wav",
+      "word": "supply"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，供應。",
+      "start_sec": 340.759,
+      "end_sec": 343.61,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b359964221cc9d4ef34bcc8ac9ce9f92392ab0275c210fc0fe7fbfe9b62e1e42.wav",
+      "word": "supply"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "produce",
+      "start_sec": 344.01,
+      "end_sec": 345.185,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3d8ad24933bf395b2d27e4066073fc06cca3359f1cb7454b4f0f25f527e703d.wav",
+      "word": "produce"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，生產；製造。",
+      "start_sec": 345.585,
+      "end_sec": 349.156,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e5d2f00ad2fa465cf1b26029b4d94f0da1a2a61ca2b9880c87d2166181dcb8df.wav",
+      "word": "produce"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "location",
+      "start_sec": 349.556,
+      "end_sec": 351.151,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fa3e2f7ae96e608441967b7d98d4e7e34dab243b1966b9efba366b88b8bfc083.wav",
+      "word": "location"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，地點；場所。",
+      "start_sec": 351.551,
+      "end_sec": 355.282,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/947bf8384ba39c5a3a30092bdb9637fd30c71f56dff9241eebad0eeb9e5540cd.wav",
+      "word": "location"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "investment",
+      "start_sec": 355.682,
+      "end_sec": 356.758,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e0adda19e14f177b88b407fdcdd73f169bad383554cc5095057f8d32c878e44d.wav",
+      "word": "investment"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，投資。",
+      "start_sec": 357.158,
+      "end_sec": 360.249,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d3e3887b3026f2debe498b2c66a3fe1587fd99fffd26518a61ceabd2833e7ef2.wav",
+      "word": "investment"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "trend",
+      "start_sec": 360.649,
+      "end_sec": 361.867,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2ca43ddcc3289124b64563f0fbff65bfcde9fda201eb09f41a9cde2fb97bbbdb.wav",
+      "word": "trend"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，趨勢；傾向。",
+      "start_sec": 362.267,
+      "end_sec": 366.158,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/114817ab049c37561d03d4f0fd0cd5682a0f7291e70e3f36b41adf4284864752.wav",
+      "word": "trend"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 366.558,
+      "end_sec": 367.909,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測；預報。",
+      "start_sec": 368.309,
+      "end_sec": 371.251,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fe2d286b63afed0063a7fd32efdb21e7b0f990400c421e0c69bcb6b97d5aa8b5.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "automate",
+      "start_sec": 371.651,
+      "end_sec": 372.623,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4ba80b7fa28db64cdc29283bf1f20742ab8f4012c26cf94aff717037dbcbe14e.wav",
+      "word": "automate"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，使自動化。",
+      "start_sec": 373.023,
+      "end_sec": 375.565,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/63d8a0926055e9c2d4dc22d5455006358d9b52cd8aabf76b0ad5dca2fc95dce1.wav",
+      "word": "automate"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "internal",
+      "start_sec": 375.965,
+      "end_sec": 377.192,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5877a16289d775b259e90115c495001798420bbb3f213799979907b6466bbe36.wav",
+      "word": "internal"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，內部的。",
+      "start_sec": 377.592,
+      "end_sec": 380.084,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cc139706f3a49e859f22bcc089f079b0000ff233d888984752de164d3fcf61a4.wav",
+      "word": "internal"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "establish",
+      "start_sec": 380.484,
+      "end_sec": 382.096,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e6d4c4690f5620c130dae7a5d5dc647de1212fc2bb1450b30d483e4ea97bc53.wav",
+      "word": "establish"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，建立；設立。",
+      "start_sec": 382.496,
+      "end_sec": 386.078,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c6dbdef564ab6672a4d699c1b2d1c5cce824443ad223619cce84f079a5822c90.wav",
+      "word": "establish"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 386.478,
+      "end_sec": 387.518,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "word": "protect"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保護。",
+      "start_sec": 387.918,
+      "end_sec": 390.49,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/093be152c5e297bcfd198596ab40c99687490fb5262a079f160a206afcf9272f.wav",
+      "word": "protect"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "transportation",
+      "start_sec": 390.89,
+      "end_sec": 392.757,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9bc2a6b81d4eee7eb5a8a815cb99009c80f769eb3ac73a719664a5c113ead750.wav",
+      "word": "transportation"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，交通運輸。",
+      "start_sec": 393.157,
+      "end_sec": 396.038,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7a4e03ab8655e0a083d81c107232e2fcf5c427ba8cb0d1034f6066fb539d7c4b.wav",
+      "word": "transportation"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 396.438,
+      "end_sec": 400.571,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 400.971,
+      "end_sec": 404.011,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-25",
+  "title_en": "NEWS IN 10 — Dec 25",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 25 日",
+  "stories": [
+    {
+      "topic": "財經",
+      "headline_en": "US President Clarifies Remarks on Semiconductor Manufacturing",
+      "headline_zh": "美國總統澄清關於半導體製造的相關言論",
+      "sources": [
+        "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003849341",
+        "https://www.taipeitimes.com"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "The American leader recently discussed the global chip supply chain.",
+          "zh": "美國領導人近日討論了全球晶片供應鏈。",
+          "vocab": [
+            {
+              "word": "supply",
+              "ipa": "/səplˈaɪ/",
+              "pos": "n.",
+              "zh": "供應"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "He stated that advanced semiconductors are largely produced in Taiwan.",
+          "zh": "他表示，先進半導體大多是在臺灣生產的。",
+          "vocab": [
+            {
+              "word": "produce",
+              "ipa": "/pɹədˈus/",
+              "pos": "v.",
+              "zh": "生產；製造"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "This statement followed earlier confusion regarding manufacturing locations.",
+          "zh": "這項聲明是在先前的製造地點混淆之後發布的。",
+          "vocab": [
+            {
+              "word": "location",
+              "ipa": "/loʊkˈeɪʃən/",
+              "pos": "n.",
+              "zh": "地點；場所"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Major tech executives met with officials to talk about future investments.",
+          "zh": "各大科技高階主管與官員會面，討論未來的投資。",
+          "vocab": [
+            {
+              "word": "investment",
+              "ipa": "/ˌɪnvˈɛstmənt/",
+              "pos": "n.",
+              "zh": "投資"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Industry experts continue to monitor cross-border business trends closely.",
+          "zh": "產業專家持續密切關注跨國商業趨勢。",
+          "vocab": [
+            {
+              "word": "trend",
+              "ipa": "/tɹˈɛnd/",
+              "pos": "n.",
+              "zh": "趨勢；傾向"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "AI Security Experts Warn of Internal Threats for Next Year",
+      "headline_zh": "人工智慧安全專家警告明年的內部威脅",
+      "sources": [
+        "https://www.taipeitimes.com",
+        "https://www.taipeitimes.com/News/front/archives/2026/12/25/2003849341"
+      ],
+      "sentences": [
+        {
+          "id": "s06",
+          "en": "Cybersecurity firms released new forecasts for upcoming enterprise risks.",
+          "zh": "資安公司針對即將到來的企業風險發布了最新預測。",
+          "vocab": [
+            {
+              "word": "forecast",
+              "ipa": "/fˈɔɹkˌæst/",
+              "pos": "n.",
+              "zh": "預測；預報"
+            }
+          ]
+        },
+        {
+          "id": "s07",
+          "en": "Companies are now adopting smart software to automate daily tasks.",
+          "zh": "各公司現在正採用智慧軟體來自動化日常任務。",
+          "vocab": [
+            {
+              "word": "automate",
+              "ipa": "/ˈɔtəmˌeɪt/",
+              "pos": "v.",
+              "zh": "使自動化"
+            }
+          ]
+        },
+        {
+          "id": "s08",
+          "en": "However, security analysts suggest that internal agents might cause breaches.",
+          "zh": "然而，安全分析師指出，內部代理程式可能會造成資料外洩。",
+          "vocab": [
+            {
+              "word": "internal",
+              "ipa": "/ˌɪntˈɝnəl/",
+              "pos": "adj.",
+              "zh": "內部的"
+            }
+          ]
+        },
+        {
+          "id": "s09",
+          "en": "Organizations need to establish stronger digital guardrails immediately.",
+          "zh": "各組織需要立即建立更強固的數位防護欄。",
+          "vocab": [
+            {
+              "word": "establish",
+              "ipa": "/ɪstˈæblɪʃ/",
+              "pos": "v.",
+              "zh": "建立；設立"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "en": "Proper governance will help protect sensitive databases from unauthorized access.",
+          "zh": "妥善的治理將有助於保護敏感資料庫免受未授權的存取。",
+          "vocab": [
+            {
+              "word": "protect",
+              "ipa": "/pɹətˈɛkt/",
+              "pos": "v.",
+              "zh": "保護"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Millions of Travelers Prepare for Year-End Holiday Trips",
+      "headline_zh": "數以百萬計的旅客準備進行年底假期旅遊",
+      "sources": [
+        "https://newsroom.aaa.com",
+        "https://www.taipeitimes.com"
+      ],
+      "sentences": [
+        {
+          "id": "s11",
+          "en": "Transportation agencies expect heavy traffic during the holiday season.",
+          "zh": "交通運輸機構預期假期期間將有龐大車潮。",
+          "vocab": [
+            {
+              "word": "transportation",
+              "ipa": "/tɹˌænspɚtˈeɪʃən/",
+              "pos": "n.",
+              "zh": "交通運輸"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "en": "Many people are visiting family members across different regions.",
+          "zh": "許多人正前往不同地區探望親屬。",
+          "vocab": []
+        },
+        {
+          "id": "s13",
+          "en": "Airports and train stations remain extremely busy this week.",
+          "zh": "機場與火車站這週依然極為忙碌。",
+          "vocab": []
+        },
+        {
+          "id": "s14",
+          "en": "Tourists should check their flight schedules before heading out.",
+          "zh": "遊客在出門前應該先檢查航班時刻表。",
+          "vocab": []
+        },
+        {
+          "id": "s15",
+          "en": "Local authorities advise everyone to pack patience for crowded terminals.",
+          "zh": "當地主管機關建議大家面對擁擠的航廈時要保持耐心。",
+          "vocab": []
+        }
+      ]
+    }
+  ]
+}
