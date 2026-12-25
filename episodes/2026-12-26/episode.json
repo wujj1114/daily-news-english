@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-26",
+  "title_en": "NEWS IN 10 — Dec 26",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 26 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan to exclude Chinese drone parts",
+      "headline_zh": "臺灣將自供應鏈排除中國製無人機零件",
+      "sources": [
+        "https://www.taipeitimes.com/News/front/archives/2026/12/26/2003849310",
+        "https://www.taiwanplus.com/news/taiwan-news"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan plans to fully ban Chinese drone components.",
+          "zh": "臺灣計畫全面禁止中國製無人機零件。",
+          "vocab": [
+            {
+              "word": "component",
+              "ipa": "/kəmpˈoʊnənt/",
+              "pos": "n.",
+              "zh": "零件；組件"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "This rule applies to government supply chains by 2028.",
+          "zh": "這項規定將在 2028 年前適用於政府供應鏈。",
+          "vocab": [
+            {
+              "word": "supply chain",
+              "ipa": "/səplˈaɪ tʃˈeɪn/",
+              "pos": "phr.",
+              "zh": "供應鏈"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Local drone exports have grown for four straight years.",
+          "zh": "本地無人機出口已連續四年成長。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "Officials want to protect national security and local industries.",
+          "zh": "官方希望維護國家安全與本地產業。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Winter storms disrupt holiday travel",
+      "headline_zh": "冬季風暴打亂假期旅遊行程",
+      "sources": [
+        "https://www.pbs.org/newshour/nation/storms-disrupt-christmas-travel-forcing-flight-cancellations-and-leaving-many-without-power",
+        "https://www.ksat.com/news/world/2026/12/25/storms-is-southern-us-disrupting-travel-as-holidays-provide-no-break"
+      ],
+      "sentences": [
+        {
+          "id": "s05",
+          "en": "Severe winter storms hit many parts of the country.",
+          "zh": "強烈冬季風暴侵襲該國許多地區。",
+          "vocab": [
+            {
+              "word": "severe",
+              "ipa": "/səvˈɪɹ/",
+              "pos": "adj.",
+              "zh": "嚴重的；劇烈的"
+            }
+          ]
+        },
+        {
+          "id": "s06",
+          "en": "Thousands of holiday travelers faced flight cancellations.",
+          "zh": "數千名度假旅客面臨航班取消。",
+          "vocab": [
+            {
+              "word": "cancellation",
+              "ipa": "/kˌænsəlˈeɪʃən/",
+              "pos": "n.",
+              "zh": "取消"
+            }
+          ]
+        },
+        {
+          "id": "s07",
+          "en": "Heavy snow and strong winds made roads very dangerous.",
+          "zh": "大雪與強風使道路變得非常危險。",
+          "vocab": []
+        },
+        {
+          "id": "s08",
+          "en": "Power outages also affected thousands of homes on Christmas.",
+          "zh": "停電也在耶誕節當天影響了數千戶住家。",
+          "vocab": [
+            {
+              "word": "outage",
+              "ipa": "/ˈaʊtədʒ/",
+              "pos": "n.",
+              "zh": "中斷；停電"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "財經",
+      "headline_en": "Global economic growth expected to stabilize",
+      "headline_zh": "預期全球經濟成長將趨於穩定",
+      "sources": [
+        "https://www.reuters.com/markets",
+        "https://www.bloomberg.com/markets"
+      ],
+      "sentences": [
+        {
+          "id": "s09",
+          "en": "Major financial institutions released new economic forecasts.",
+          "zh": "主要金融機構發布了新的經濟預測。",
+          "vocab": [
+            {
+              "word": "forecast",
+              "ipa": "/fˈɔɹkˌæst/",
+              "pos": "n.",
+              "zh": "預測"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "en": "Global economic growth will stabilize in the coming year.",
+          "zh": "全球經濟成長將在未來一年趨於穩定。",
+          "vocab": [
+            {
+              "word": "stabilize",
+              "ipa": "/stˈeɪbəlˌaɪz/",
+              "pos": "v.",
+              "zh": "穩定"
+            }
+          ]
+        },
+        {
+          "id": "s11",
+          "en": "Markets are closely watching changes in trade policies.",
+          "zh": "市場正密切關注貿易政策的變化。",
+          "vocab": []
+        },
+        {
+          "id": "s12",
+          "en": "Investors remain cautious about inflation and interest rates.",
+          "zh": "投資人對通膨與利率保持謹慎態度。",
+          "vocab": [
+            {
+              "word": "cautious",
+              "ipa": "/kˈɔʃəs/",
+              "pos": "adj.",
+              "zh": "謹慎的"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

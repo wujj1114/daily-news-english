@@ -1,0 +1,811 @@
+{
+  "date": "2026-12-26",
+  "total_duration_sec": 300.531,
+  "cache_hits": 43,
+  "cache_misses": 37,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 26.",
+      "start_sec": 0.0,
+      "end_sec": 4.794,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ef7667e17a25865c3d4f793544f14642dd614bcd6d737709c2bf2ae62276939f.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 26 日。",
+      "start_sec": 5.194,
+      "end_sec": 10.685,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f5ce357b25d0663196eac3e1c34161c86b6d5245d75e73ad46ed9688ac59b0f8.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：臺灣將自供應鏈排除中國製無人機零件",
+      "start_sec": 11.685,
+      "end_sec": 16.256,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bfa770abcdd77fd0b8b237fbcf396c3d5e9a5333613c284b0c5d9b6ab727d81f.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan plans to fully ban Chinese drone components.",
+      "start_sec": 16.856,
+      "end_sec": 21.796,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/abce216abc2776eb76e1d4b44e7bdf18339eb0b1504bd0df5cf555717108a009.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣計畫全面禁止中國製無人機零件。",
+      "start_sec": 22.596,
+      "end_sec": 27.167,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/997a3de76e219eaa45bf0aa4bb7419763efaee8bf6e788fae07a95f28bc4cdbc.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "component",
+      "start_sec": 27.767,
+      "end_sec": 29.501,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/51a13b3dee8731c69605661e720f5467b352d2fa0647c0ac4b127e3509016dfa.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "component"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, O, M, P, O, N, E, N, T",
+      "start_sec": 29.901,
+      "end_sec": 34.325,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/05bcd5f574da0e5108a0fe2dddfd6392d9a4c7f160593e1c9b99f585229bf277.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "component"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "component",
+      "start_sec": 34.725,
+      "end_sec": 36.459,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/51a13b3dee8731c69605661e720f5467b352d2fa0647c0ac4b127e3509016dfa.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "component"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，零件；組件。",
+      "start_sec": 36.859,
+      "end_sec": 40.99,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c5b7ef92d411b88358afa9bf7c0d14b4d09f28ae57f381e5eee3306d72bed6c8.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "component"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This rule applies to government supply chains by 2028.",
+      "start_sec": 41.39,
+      "end_sec": 47.077,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/08c44f050d9e480b4e421e3dd4b2b5a169462ad92028824037bb1c25bf8912f3.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項規定將在 2028 年前適用於政府供應鏈。",
+      "start_sec": 47.877,
+      "end_sec": 53.008,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/da87a0ebe99b4bd7f6b78d1fc5d86ece1ccb134fa089f8dd1d11f986666106f5.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "supply chain",
+      "start_sec": 53.608,
+      "end_sec": 55.389,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/636a1db71b00c2472d425d0f526de271906384cbccc2de74e506d4ce74c3ba7a.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "supply chain"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, U, P, P, L, Y, C, H, A, I, N",
+      "start_sec": 55.789,
+      "end_sec": 57.481,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/27bc45886dbb7e4ca0695305d0ca70765349ee9f3823b376ba2bf45802740aa0.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "supply chain"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "supply chain",
+      "start_sec": 57.881,
+      "end_sec": 59.661,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/636a1db71b00c2472d425d0f526de271906384cbccc2de74e506d4ce74c3ba7a.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "supply chain"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，供應鏈。",
+      "start_sec": 60.061,
+      "end_sec": 63.512,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d70e37eda1d91038c7e7a759c768e1359eb653123e84d2d82e7eec0946ba0a0.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "supply chain"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Local drone exports have grown for four straight years.",
+      "start_sec": 63.912,
+      "end_sec": 68.425,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1cbcda8a523533393db4422ccc210a3e3ee7f6c02985a455a9d128d46501e714.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "本地無人機出口已連續四年成長。",
+      "start_sec": 69.225,
+      "end_sec": 73.196,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/52b85c3b000568bbb127278f460e2b0f4d3b18ec6eed8d885eeb3d3bfa00f613.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials want to protect national security and local industries.",
+      "start_sec": 73.796,
+      "end_sec": 78.969,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/925d6cead048ff0efeaeeef1c44c842422c8da66f314c3bde74bdbff121313a9.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官方希望維護國家安全與本地產業。",
+      "start_sec": 79.769,
+      "end_sec": 83.58,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ad9a07a0fc17a7d1ed7479ada4232f318a574b0c06700171eb9fd74e205194af.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：冬季風暴打亂假期旅遊行程",
+      "start_sec": 85.68,
+      "end_sec": 89.411,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b3fa480a1da179f6cec8953437487cd6b4ba80ec790735d4968dabe8c213aca.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Severe winter storms hit many parts of the country.",
+      "start_sec": 90.011,
+      "end_sec": 94.615,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/49d8f2b8c2fa2b3999754583c82710736d4426c7993d76492173580ed18f68db.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "強烈冬季風暴侵襲該國許多地區。",
+      "start_sec": 95.415,
+      "end_sec": 98.986,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e69eb52f4eb940fe1d91abc2535b03df0aa4680a8aed3f8637f25cad05ebf77a.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "severe",
+      "start_sec": 99.586,
+      "end_sec": 101.177,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87ec56df47e76d3bb5e8c578055de4e2f639472f0fa1abedf7e4335ac6b395ca.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "severe"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, E, V, E, R, E",
+      "start_sec": 101.577,
+      "end_sec": 103.079,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3fae968eaff7c819333627d382838a692419f0cc304f86f7d2f909f4c637adb6.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "severe"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "severe",
+      "start_sec": 103.479,
+      "end_sec": 105.07,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87ec56df47e76d3bb5e8c578055de4e2f639472f0fa1abedf7e4335ac6b395ca.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "severe"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，嚴重的；劇烈的。",
+      "start_sec": 105.47,
+      "end_sec": 109.641,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8da03c4d86a4dd49ffbaf82b75932fc3c1b6b066da41646b7ec8193f5803e5e6.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "severe"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Thousands of holiday travelers faced flight cancellations.",
+      "start_sec": 110.041,
+      "end_sec": 114.881,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/20f31e721b9425a34d1c1828fd5226dce7cc18bed77923a460293d664adec446.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "數千名度假旅客面臨航班取消。",
+      "start_sec": 115.681,
+      "end_sec": 119.092,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/89248c2e3d82f5d023af2804e18bada33be62424fda66941d420d5d2bbebd9ed.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "cancellation",
+      "start_sec": 119.692,
+      "end_sec": 121.192,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/979eed48a35622650d470b083ebfcfb798590ca1ffd1f31580ca4398a9e2c8b8.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "cancellation"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, A, N, C, E, L, L, A, T, I, O, N",
+      "start_sec": 121.592,
+      "end_sec": 123.422,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/45948b3a040af0582fe34c0099f2b20dfcdb5e0f88c850a137f9e61a2be2473e.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "cancellation"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "cancellation",
+      "start_sec": 123.822,
+      "end_sec": 125.322,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/979eed48a35622650d470b083ebfcfb798590ca1ffd1f31580ca4398a9e2c8b8.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "cancellation"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，取消。",
+      "start_sec": 125.722,
+      "end_sec": 128.453,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/60dc8e17f3ceab7f21d3ddd6c859e1e02b18a84806c4dc77262830b3a9734bae.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "cancellation"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Heavy snow and strong winds made roads very dangerous.",
+      "start_sec": 128.853,
+      "end_sec": 134.413,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65265131c6f3c52a36c74080baa780f74f9c73482af966bd34f3e303ac591d54.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "大雪與強風使道路變得非常危險。",
+      "start_sec": 135.213,
+      "end_sec": 139.104,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/81e8868cbb8b943d6e56e25c55e51f1fe4be566219d7e6e502916fed3b65c3f0.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Power outages also affected thousands of homes on Christmas.",
+      "start_sec": 139.704,
+      "end_sec": 144.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/aed9ab77dcfb3237b9324d6c41e0612bf41daacfb07118907cf588f829b3424f.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "停電也在耶誕節當天影響了數千戶住家。",
+      "start_sec": 145.479,
+      "end_sec": 149.57,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9f874586f709e6f97bb4c22fcff64ed63b60e9dbacf02ab52fc4a94811474a51.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "outage",
+      "start_sec": 150.17,
+      "end_sec": 151.402,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9ed6d86b6cf0102210d9d38cc02c4c2182a8494c7d63cc2da4e84036db039f4.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "outage"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, U, T, A, G, E",
+      "start_sec": 151.802,
+      "end_sec": 158.433,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/26ce7ac2a364d144749aa2ddafbcc2c4641b8ce57e35e02404acf114b1aeccc4.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "outage"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "outage",
+      "start_sec": 158.833,
+      "end_sec": 160.065,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9ed6d86b6cf0102210d9d38cc02c4c2182a8494c7d63cc2da4e84036db039f4.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "outage"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，中斷；停電。",
+      "start_sec": 160.465,
+      "end_sec": 164.116,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/394a5722ccceddd4be71204efab6fcf7ee59582806dd73ff943a2ea98911767a.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "outage"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：預期全球經濟成長將趨於穩定",
+      "start_sec": 166.016,
+      "end_sec": 169.987,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/21cf2c35544f0eda2e11c733ef8ccdc5190d1c8a2ee6c574c121ddcea125b3f4.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Major financial institutions released new economic forecasts.",
+      "start_sec": 170.587,
+      "end_sec": 175.742,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8d80bde74073e717d064f5d2a4995f9332e3506811e446c7becde2835dd9492f.wav",
+      "story_index": 3,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "主要金融機構發布了新的經濟預測。",
+      "start_sec": 176.542,
+      "end_sec": 179.324,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/54613b3dc58c3bbe2b1f34a5637b6e2c933ef5c17a0699df24ec507aa2576fea.wav",
+      "story_index": 3,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 179.924,
+      "end_sec": 181.275,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s09",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "F, O, R, E, C, A, S, T",
+      "start_sec": 181.675,
+      "end_sec": 183.231,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/628945215ef1f88b9ee14129ceca24529e5e4eab80f0c7835caaf71ba9d09484.wav",
+      "story_index": 3,
+      "sentence_id": "s09",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 183.631,
+      "end_sec": 184.982,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "story_index": 3,
+      "sentence_id": "s09",
+      "word": "forecast"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測。",
+      "start_sec": 185.382,
+      "end_sec": 188.393,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/16e9b1fb2c913e8514b031ed14bb09f972474e1101bb09635e42a7c0b70ddf10.wav",
+      "story_index": 3,
+      "sentence_id": "s09",
+      "word": "forecast"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Global economic growth will stabilize in the coming year.",
+      "start_sec": 188.793,
+      "end_sec": 192.84,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e01c979502cb3f283949438486fc4cbc99056d7ea403600dca50aa726ac2f43f.wav",
+      "story_index": 3,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "全球經濟成長將在未來一年趨於穩定。",
+      "start_sec": 193.64,
+      "end_sec": 197.361,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/32974635949d3c028858848964ed716128adb3ff001aef6808d4518b91aced6f.wav",
+      "story_index": 3,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "stabilize",
+      "start_sec": 197.961,
+      "end_sec": 199.803,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9566af04c7d7c907145609a0ecb4462ca96462cb65ff779ac84dd07bfb21a58d.wav",
+      "story_index": 3,
+      "sentence_id": "s10",
+      "word": "stabilize"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, T, A, B, I, L, I, Z, E",
+      "start_sec": 200.203,
+      "end_sec": 201.94,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/042d54312503c3338f245c13e096321f06b7a832ec391c7fc87022fa07efe934.wav",
+      "story_index": 3,
+      "sentence_id": "s10",
+      "word": "stabilize"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "stabilize",
+      "start_sec": 202.34,
+      "end_sec": 204.182,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9566af04c7d7c907145609a0ecb4462ca96462cb65ff779ac84dd07bfb21a58d.wav",
+      "story_index": 3,
+      "sentence_id": "s10",
+      "word": "stabilize"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，穩定。",
+      "start_sec": 204.582,
+      "end_sec": 207.592,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cdc2d2626d54d93835ee44bd48f5bd79aa7c0c2fb5a40dbcc3e2caade8824fab.wav",
+      "story_index": 3,
+      "sentence_id": "s10",
+      "word": "stabilize"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Markets are closely watching changes in trade policies.",
+      "start_sec": 207.992,
+      "end_sec": 212.205,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/858d7ebf4f8a6ee4d561d0a73d177db6a1683894980e23fe24bb140ec6442a8d.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "市場正密切關注貿易政策的變化。",
+      "start_sec": 213.005,
+      "end_sec": 215.627,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2049618e5073712da40aca9ced6e6a0ac8f7b7ab08acd2ceb3abaa93ede22bf1.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Investors remain cautious about inflation and interest rates.",
+      "start_sec": 216.227,
+      "end_sec": 220.871,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cf8710fe72c0b00d21a05090fcb7d4cb09854951edf291ef1de82a37f714766e.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "投資人對通膨與利率保持謹慎態度。",
+      "start_sec": 221.671,
+      "end_sec": 225.132,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c31394686621d4f55b91292364701ebfc8a9ac52bc61e5759b629015a7521d35.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "cautious",
+      "start_sec": 225.732,
+      "end_sec": 227.501,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/be3bea8819c0cdaaa74dcafb05df4976a67341dace3adb82eb0b9956d979fbff.wav",
+      "story_index": 3,
+      "sentence_id": "s12",
+      "word": "cautious"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, A, U, T, I, O, U, S",
+      "start_sec": 227.901,
+      "end_sec": 235.374,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eb98c481ac3fd405e395e1ad862d05ec7b3941938ddd9df4f3392efbe94fb23b.wav",
+      "story_index": 3,
+      "sentence_id": "s12",
+      "word": "cautious"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "cautious",
+      "start_sec": 235.774,
+      "end_sec": 237.542,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/be3bea8819c0cdaaa74dcafb05df4976a67341dace3adb82eb0b9956d979fbff.wav",
+      "story_index": 3,
+      "sentence_id": "s12",
+      "word": "cautious"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，謹慎的。",
+      "start_sec": 237.942,
+      "end_sec": 241.103,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/09436371dbf0a192d911ede0f8832bcdf88a41012896baf6fbee688c6aede4ed.wav",
+      "story_index": 3,
+      "sentence_id": "s12",
+      "word": "cautious"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 242.503,
+      "end_sec": 245.943,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "component",
+      "start_sec": 246.443,
+      "end_sec": 248.177,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/51a13b3dee8731c69605661e720f5467b352d2fa0647c0ac4b127e3509016dfa.wav",
+      "word": "component"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，零件；組件。",
+      "start_sec": 248.577,
+      "end_sec": 252.708,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c5b7ef92d411b88358afa9bf7c0d14b4d09f28ae57f381e5eee3306d72bed6c8.wav",
+      "word": "component"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "supply chain",
+      "start_sec": 253.108,
+      "end_sec": 254.888,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/636a1db71b00c2472d425d0f526de271906384cbccc2de74e506d4ce74c3ba7a.wav",
+      "word": "supply chain"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，供應鏈。",
+      "start_sec": 255.288,
+      "end_sec": 258.739,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d70e37eda1d91038c7e7a759c768e1359eb653123e84d2d82e7eec0946ba0a0.wav",
+      "word": "supply chain"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "severe",
+      "start_sec": 259.139,
+      "end_sec": 260.73,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/87ec56df47e76d3bb5e8c578055de4e2f639472f0fa1abedf7e4335ac6b395ca.wav",
+      "word": "severe"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，嚴重的；劇烈的。",
+      "start_sec": 261.13,
+      "end_sec": 265.301,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8da03c4d86a4dd49ffbaf82b75932fc3c1b6b066da41646b7ec8193f5803e5e6.wav",
+      "word": "severe"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "cancellation",
+      "start_sec": 265.701,
+      "end_sec": 267.202,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/979eed48a35622650d470b083ebfcfb798590ca1ffd1f31580ca4398a9e2c8b8.wav",
+      "word": "cancellation"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，取消。",
+      "start_sec": 267.602,
+      "end_sec": 270.332,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/60dc8e17f3ceab7f21d3ddd6c859e1e02b18a84806c4dc77262830b3a9734bae.wav",
+      "word": "cancellation"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "outage",
+      "start_sec": 270.732,
+      "end_sec": 271.964,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9ed6d86b6cf0102210d9d38cc02c4c2182a8494c7d63cc2da4e84036db039f4.wav",
+      "word": "outage"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，中斷；停電。",
+      "start_sec": 272.364,
+      "end_sec": 276.015,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/394a5722ccceddd4be71204efab6fcf7ee59582806dd73ff943a2ea98911767a.wav",
+      "word": "outage"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "forecast",
+      "start_sec": 276.415,
+      "end_sec": 277.766,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/144e58d929aa154f78a570ff24ebb9fe8d2f43961d41d8b7b0de5cde108dfa28.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預測。",
+      "start_sec": 278.166,
+      "end_sec": 281.177,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/16e9b1fb2c913e8514b031ed14bb09f972474e1101bb09635e42a7c0b70ddf10.wav",
+      "word": "forecast"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "stabilize",
+      "start_sec": 281.577,
+      "end_sec": 283.418,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9566af04c7d7c907145609a0ecb4462ca96462cb65ff779ac84dd07bfb21a58d.wav",
+      "word": "stabilize"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，穩定。",
+      "start_sec": 283.818,
+      "end_sec": 286.829,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cdc2d2626d54d93835ee44bd48f5bd79aa7c0c2fb5a40dbcc3e2caade8824fab.wav",
+      "word": "stabilize"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "cautious",
+      "start_sec": 287.229,
+      "end_sec": 288.998,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/be3bea8819c0cdaaa74dcafb05df4976a67341dace3adb82eb0b9956d979fbff.wav",
+      "word": "cautious"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，謹慎的。",
+      "start_sec": 289.398,
+      "end_sec": 292.558,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/09436371dbf0a192d911ede0f8832bcdf88a41012896baf6fbee688c6aede4ed.wav",
+      "word": "cautious"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 292.958,
+      "end_sec": 297.091,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 297.491,
+      "end_sec": 300.531,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}
