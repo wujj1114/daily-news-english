@@ -1,0 +1,995 @@
+{
+  "date": "2026-12-28",
+  "total_duration_sec": 378.149,
+  "cache_hits": 39,
+  "cache_misses": 59,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 28.",
+      "start_sec": 0.0,
+      "end_sec": 4.373,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f954fe7f9185dcc4585cdc9ad4366d0318072461e30b7549f3218fee4aaa357d.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 28 日。",
+      "start_sec": 4.773,
+      "end_sec": 10.104,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/464967d11167ed5e9c28fb9348749561abecd9af8196f3f6e777f162b83fc213.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：基於安全考量 臺灣全面移除衛星定位天線",
+      "start_sec": 11.104,
+      "end_sec": 17.755,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dc5f3bdcda87475ae5ba2c59441a3ad63ef3874deae9b79d486736579a39100e.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan has removed all forty-seven satellite positioning antennas nationwide.",
+      "start_sec": 18.355,
+      "end_sec": 25.028,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d49ae1a140b34d683ea86dda7a84b8bae32c7240852f02b9babe6732ee77a746.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣已全面移除全國各地共四十七座衛星定位天線。",
+      "start_sec": 25.828,
+      "end_sec": 32.639,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c2b1c13e551efcf9a0ee9510dfecdc87ad18fefe5d72c30515596e173b2d7eb4.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "positioning",
+      "start_sec": 33.239,
+      "end_sec": 34.698,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93ff4b7fc4688f94affcd47640ce41c145b3023984d607c4151d8c33485fb9fd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "positioning"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, O, S, I, T, I, O, N, I, N, G",
+      "start_sec": 35.098,
+      "end_sec": 36.509,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fa786670593fc73382b44a9de8071c9be66df89e6c1fccc856a73b55dd21f588.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "positioning"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "positioning",
+      "start_sec": 36.909,
+      "end_sec": 38.368,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93ff4b7fc4688f94affcd47640ce41c145b3023984d607c4151d8c33485fb9fd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "positioning"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，定位。",
+      "start_sec": 38.768,
+      "end_sec": 41.539,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/22ad9252c37385fe833441e6668db4ec02dfe09d3690d0a69c4dfadb534e8c1f.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "positioning"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These devices were part of a global navigation network.",
+      "start_sec": 41.939,
+      "end_sec": 47.108,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d6aba6b6ae97b1ec3b74ea2789b0e92cf361acf4b11406339c1bcea42df1575a.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些設備是全球導航網路的一部分。",
+      "start_sec": 47.908,
+      "end_sec": 51.199,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c8119d7fae2a41d00c5f06bafef7cdee3d4c98f4cc0fb828dfda0c82fb6e53d8.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "network",
+      "start_sec": 51.799,
+      "end_sec": 53.013,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dc45ba12555712dee4d953134371da5dda1056680b7133729028b7841487258d.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "network"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "N, E, T, W, O, R, K",
+      "start_sec": 53.413,
+      "end_sec": 61.985,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f9937a27587f6a9e15e623c19bafcada1a46619e09696b6bbd522e550e70e797.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "network"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "network",
+      "start_sec": 62.385,
+      "end_sec": 63.598,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dc45ba12555712dee4d953134371da5dda1056680b7133729028b7841487258d.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "network"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，網路。",
+      "start_sec": 63.998,
+      "end_sec": 66.489,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/df94a97baf52c3d387784323e62310b5d08572c1e0abf2b467f9833abe858c01.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "network"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials raised serious cybersecurity and national security concerns.",
+      "start_sec": 66.889,
+      "end_sec": 72.83,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ecb7cb9757518aefa7f27a8898fde41034ab25b485530f6bd5b4df49751f5dca.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官員們提出了嚴重的資訊安全與國家安全疑慮。",
+      "start_sec": 73.63,
+      "end_sec": 78.2,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a9cb944d776082e94c96572720c9cdf5d810dd22818a48cde63f1944662deef5.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "security",
+      "start_sec": 78.8,
+      "end_sec": 80.249,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6e682d5ee27c2762d08d71e2e93ac80a862414b8027821b5d3fc43354693aaa5.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "security"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, E, C, U, R, I, T, Y",
+      "start_sec": 80.649,
+      "end_sec": 82.948,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e88fe39c3b090b6c6b12146875a1048a2c78452dc726a9375330716a3aa2daa.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "security"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "security",
+      "start_sec": 83.348,
+      "end_sec": 84.797,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6e682d5ee27c2762d08d71e2e93ac80a862414b8027821b5d3fc43354693aaa5.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "security"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，安全。",
+      "start_sec": 85.197,
+      "end_sec": 88.088,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/05260b27ec654bf3881ad91317ff9fe2f975d41beabd6e46a06a8f67a779515f.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "security"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The equipment could potentially support foreign navigation systems.",
+      "start_sec": 88.488,
+      "end_sec": 93.391,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/19a4b17a44f61236aa98a2fa105f0c7c5daef98ca19b18c3e9fd5c6a8f96067e.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "該設備可能潛在地支援外部的導航系統。",
+      "start_sec": 94.191,
+      "end_sec": 98.601,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3e46883d4fcb1776876f550ae0288febbe32c9746a9a13f081b4e1da046a2e38.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "support",
+      "start_sec": 99.201,
+      "end_sec": 100.526,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/151b62ed49422e13ac63a1163da428ecd0f987c1f6e9a3a5a1a466e4629ddbf2.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "support"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, U, P, P, O, R, T",
+      "start_sec": 100.926,
+      "end_sec": 102.427,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a9361f31e8dfa95e3b170ca39f1c7af6c7495974746a6d2b2dce3e4fd53a9240.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "support"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "support",
+      "start_sec": 102.827,
+      "end_sec": 104.151,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/151b62ed49422e13ac63a1163da428ecd0f987c1f6e9a3a5a1a466e4629ddbf2.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "support"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，支援；支持。",
+      "start_sec": 104.551,
+      "end_sec": 108.602,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/451b6fd1ae0d3815a1bb590b66157b9f490c7e81d61c3e37775a2a9d4b980378.wav",
+      "story_index": 1,
+      "sentence_id": "s04",
+      "word": "support"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Authorities completed the total removal process by December twenty-fifth.",
+      "start_sec": 109.002,
+      "end_sec": 114.408,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f84851bc0624ae1a1d788b0822cc529afec17d63ea2172daecb84a05371e06ed.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官方已在十二月二十五日完成全面清除作業。",
+      "start_sec": 115.208,
+      "end_sec": 120.419,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5181f7eceddcb7343a59a9a80ad58445930d278ba1e02cc12591f0b378682507.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "process",
+      "start_sec": 121.019,
+      "end_sec": 124.177,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/17a8ab9c9af8645d9bad6dea4dc760cc4aa1a223b6f5081e0ec6d753209dc3e3.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "process"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, O, C, E, S, S",
+      "start_sec": 124.577,
+      "end_sec": 126.124,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/757ee7c3f8825ddbcdc0ed11fe62883e75be8d4e17b218627953682d08402a0f.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "process"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "process",
+      "start_sec": 126.524,
+      "end_sec": 129.682,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/17a8ab9c9af8645d9bad6dea4dc760cc4aa1a223b6f5081e0ec6d753209dc3e3.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "process"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，過程。",
+      "start_sec": 130.082,
+      "end_sec": 133.333,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/39ea143e6c758996cd661720c8655ff06742f886905a2722f98073bdde95b992.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "process"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：基於強勁經濟基本面 分析師看好台股明年表現",
+      "start_sec": 135.233,
+      "end_sec": 141.764,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e0d81c20ea4a35fb26c9093e7b2623fa263e9d03964534fe4dccefb0dcdfccc7.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan's benchmark stock index might climb next year.",
+      "start_sec": 142.364,
+      "end_sec": 146.966,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e9fdb7e8090576cbcedd6e8710c211692680be4bf6b583d82a53f339217df6d.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣的基準股票指數明年可能會持續攀升。",
+      "start_sec": 147.766,
+      "end_sec": 152.377,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ac1ca8028a6fe22574b95d7039409b2859d2b2122b40f7d3b0bf3371e7d80bfb.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "benchmark",
+      "start_sec": 152.977,
+      "end_sec": 154.445,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d40b3941cca2ee386e9a6ad627cc36d616c3da09cff492202e3cb281e8b87b63.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "benchmark"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "B, E, N, C, H, M, A, R, K",
+      "start_sec": 154.845,
+      "end_sec": 156.204,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93863d324c0804f789e983b1e0eeae248263588b7b4ebb4ed689d92a70acfe2c.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "benchmark"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "benchmark",
+      "start_sec": 156.604,
+      "end_sec": 158.071,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d40b3941cca2ee386e9a6ad627cc36d616c3da09cff492202e3cb281e8b87b63.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "benchmark"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，基準；指標。",
+      "start_sec": 158.471,
+      "end_sec": 162.082,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5169868629776f7d9bd5b0c7f332077d2f14e1d4c25acb79a9f709098daf166.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "benchmark"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Analysts believe strong economic fundamentals will support this growth.",
+      "start_sec": 162.482,
+      "end_sec": 167.984,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/41dc03e058a6615240c630da8084f5a9537606c5c69c91f79ebf587ae2e88dc8.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "分析師相信強健的經濟基本面將支撐這項成長。",
+      "start_sec": 168.784,
+      "end_sec": 173.195,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d12525b3d7b3e9081260efd6addfaf38dd0bc158230da0246a7021498aca313f.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "growth",
+      "start_sec": 173.795,
+      "end_sec": 175.173,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7407ef117a0b4cda6f09e922fcb9225e3482eb5ea7f89bc6d4be8a16a5279ef4.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "growth"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "G, R, O, W, T, H",
+      "start_sec": 175.573,
+      "end_sec": 180.534,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cb82d3d54582e5c2b576a5452674f5681f307d5ea9e35fe3e1a5c6dc25b1dcc9.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "growth"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "growth",
+      "start_sec": 180.934,
+      "end_sec": 182.312,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7407ef117a0b4cda6f09e922fcb9225e3482eb5ea7f89bc6d4be8a16a5279ef4.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "growth"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，成長。",
+      "start_sec": 182.712,
+      "end_sec": 185.324,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/14a4a03153ab003d8c7b552a2f5df681e03326f3490d0a9963eafb3ea08e2023.wav",
+      "story_index": 2,
+      "sentence_id": "s07",
+      "word": "growth"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Market experts expect gradual gains despite tech sector uncertainties.",
+      "start_sec": 185.724,
+      "end_sec": 191.751,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/838c3cdf0293d20623c87099ddb8e534b3921d6c54f45da30d7f9e8304f1ed69.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "儘管科技產業存在不確定性，市場專家仍預期會逐步獲利增長。",
+      "start_sec": 192.551,
+      "end_sec": 197.822,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fe7a20d59be9c251a56786d400061761d04a43145440613e68013633b20a43ed.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "gradual",
+      "start_sec": 198.422,
+      "end_sec": 199.412,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1a896a736e8c46c00e542d4ee914d608a1bbc9942a62a93ca6e3c35f46abee35.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "gradual"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "G, R, A, D, U, A, L",
+      "start_sec": 199.812,
+      "end_sec": 205.907,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0e595f9d5bb66f5376eb8856243862797bc15568469041be952dee95109cacac.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "gradual"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "gradual",
+      "start_sec": 206.307,
+      "end_sec": 207.297,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1a896a736e8c46c00e542d4ee914d608a1bbc9942a62a93ca6e3c35f46abee35.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "gradual"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，逐漸的。",
+      "start_sec": 207.697,
+      "end_sec": 210.709,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/479555575717a1d9f4fa6e88e3234cb11d8c65886690750ed6be459589affc3a.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "gradual"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Investors are closely watching major cloud service providers.",
+      "start_sec": 211.109,
+      "end_sec": 215.43,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/98c0d913d8245c4840a544e4b9a46b7747355a0d3fae1fc86016c10902fa98bf.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "投資人正密切關注大型雲端服務供應商。",
+      "start_sec": 216.23,
+      "end_sec": 220.342,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fdf749caba016d220214afe428d55e101dad3fa04ad72dd4a766e76503668b58.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "investor",
+      "start_sec": 220.942,
+      "end_sec": 222.15,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/efce91de0f253b03563f04cc81ad94c55d6bee6f2d0d3d77931321d50e92a888.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "investor"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, N, V, E, S, T, O, R",
+      "start_sec": 222.55,
+      "end_sec": 228.877,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9df3b33b9f4fff62610075a522d764c1001a9d7d116df59f0fb2b4415ce1917b.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "investor"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "investor",
+      "start_sec": 229.277,
+      "end_sec": 230.485,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/efce91de0f253b03563f04cc81ad94c55d6bee6f2d0d3d77931321d50e92a888.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "investor"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，投資人。",
+      "start_sec": 230.885,
+      "end_sec": 233.647,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/083658c66a152562b6a4f439cc47cc1ffea06d682facef4ff1975d15d36a05e2.wav",
+      "story_index": 2,
+      "sentence_id": "s09",
+      "word": "investor"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Global demand for advanced technology remains quite stable.",
+      "start_sec": 234.047,
+      "end_sec": 238.176,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9d230f5fc28ef21bdf69f1eda99596cf12da59d2d2e4fdc5c4a2d83483a2b3ed.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "全球對先進技術的需求依然相當穩定。",
+      "start_sec": 238.976,
+      "end_sec": 242.397,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5d77a2d76017ad14c7e57ee9022b4f34d95917ce0b3ad83cc0d15ca2f9362162.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "stable",
+      "start_sec": 242.997,
+      "end_sec": 244.104,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5f55612052e965daf9552a876cdf6c3f518cd4042438075a04ede17f475d6e44.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "stable"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, T, A, B, L, E",
+      "start_sec": 244.504,
+      "end_sec": 248.641,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cdc136fb7005dd9ea5d1c1496e2d7e581ed849d304cd09f88265521d1f8218a7.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "stable"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "stable",
+      "start_sec": 249.041,
+      "end_sec": 250.148,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5f55612052e965daf9552a876cdf6c3f518cd4042438075a04ede17f475d6e44.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "stable"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，穩定的。",
+      "start_sec": 250.548,
+      "end_sec": 253.549,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b415e9f244f475448264b95f6ce918326d5171f2131374d357869d4d8f05991e.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "stable"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：強烈冬季風暴恐衝擊美國東岸假期旅遊交通",
+      "start_sec": 255.449,
+      "end_sec": 260.871,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/19ea498858726778e644daf54d05db10b51f075a0a40c024d8e508fef3f9d2d7.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "A ferocious winter storm is approaching the eastern United States.",
+      "start_sec": 261.471,
+      "end_sec": 266.586,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/57bf295a58c88d597db702f7fc34f783cdcf439436f09451e9f23d2a42a45698.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "一場猛烈的新風暴正逼近美國東部地區。",
+      "start_sec": 267.386,
+      "end_sec": 271.087,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f62c8531a3c4fa347721b5a7dcb5460998bc46add0ba729293a90c22407fa732.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Millions of travelers are returning home from year-end holidays.",
+      "start_sec": 271.687,
+      "end_sec": 276.161,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/12e3482d8ae8e6946fdf3c42b043bc7f25c987f28c410f186281a569edb12ff9.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "數以萬計的旅客正從年終假期結束返家。",
+      "start_sec": 276.961,
+      "end_sec": 280.473,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/68c414b03ae641674149214b16dcf9de17210fde7aee1f128aa98f91b3b59e6f.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Heavy rain and strong winds may disrupt road and air transport.",
+      "start_sec": 281.073,
+      "end_sec": 286.504,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/62a665a5a53a46d8f96de0229a717943fafcae07ac9c57f3824305524d8dfaa8.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "豪雨與強風可能會打亂道路與航空運輸。",
+      "start_sec": 287.304,
+      "end_sec": 291.376,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8991b39cb4d223bc07c7ff4ec2410465366cb3649e616347aaa92be066458584.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Local authorities have issued flood and high wind warnings.",
+      "start_sec": 291.976,
+      "end_sec": 296.324,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f90859ab24d39450ef62090fc22aa78e91984d70e29e28f20f430730f613e719.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "當地官方已經發布了洪水與強風警報。",
+      "start_sec": 297.124,
+      "end_sec": 300.786,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9b0f6716b4fdd0bf927d85c2e1ac470c517254a680bf36951899fe7d7d96555.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials advise residents to monitor forecasts and stay cautious.",
+      "start_sec": 301.386,
+      "end_sec": 306.708,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/53f735cf75465ac401b19783f867f950861a033854aa71de81b9d054689d9741.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官員建議居民密切關注氣象預報並保持謹慎。",
+      "start_sec": 307.508,
+      "end_sec": 311.83,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9eaf6bf192baafbeff0616d51c52117639221d382f64a0dbe4939ab67dfefe80.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 313.43,
+      "end_sec": 316.87,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "positioning",
+      "start_sec": 317.37,
+      "end_sec": 318.829,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93ff4b7fc4688f94affcd47640ce41c145b3023984d607c4151d8c33485fb9fd.wav",
+      "word": "positioning"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，定位。",
+      "start_sec": 319.229,
+      "end_sec": 322.0,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/22ad9252c37385fe833441e6668db4ec02dfe09d3690d0a69c4dfadb534e8c1f.wav",
+      "word": "positioning"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "network",
+      "start_sec": 322.4,
+      "end_sec": 323.614,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dc45ba12555712dee4d953134371da5dda1056680b7133729028b7841487258d.wav",
+      "word": "network"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，網路。",
+      "start_sec": 324.014,
+      "end_sec": 326.505,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/df94a97baf52c3d387784323e62310b5d08572c1e0abf2b467f9833abe858c01.wav",
+      "word": "network"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "security",
+      "start_sec": 326.905,
+      "end_sec": 328.354,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6e682d5ee27c2762d08d71e2e93ac80a862414b8027821b5d3fc43354693aaa5.wav",
+      "word": "security"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，安全。",
+      "start_sec": 328.754,
+      "end_sec": 331.645,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/05260b27ec654bf3881ad91317ff9fe2f975d41beabd6e46a06a8f67a779515f.wav",
+      "word": "security"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "support",
+      "start_sec": 332.045,
+      "end_sec": 333.369,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/151b62ed49422e13ac63a1163da428ecd0f987c1f6e9a3a5a1a466e4629ddbf2.wav",
+      "word": "support"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，支援；支持。",
+      "start_sec": 333.769,
+      "end_sec": 337.82,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/451b6fd1ae0d3815a1bb590b66157b9f490c7e81d61c3e37775a2a9d4b980378.wav",
+      "word": "support"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "process",
+      "start_sec": 338.22,
+      "end_sec": 341.378,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/17a8ab9c9af8645d9bad6dea4dc760cc4aa1a223b6f5081e0ec6d753209dc3e3.wav",
+      "word": "process"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，過程。",
+      "start_sec": 341.778,
+      "end_sec": 345.028,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/39ea143e6c758996cd661720c8655ff06742f886905a2722f98073bdde95b992.wav",
+      "word": "process"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "benchmark",
+      "start_sec": 345.428,
+      "end_sec": 346.896,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d40b3941cca2ee386e9a6ad627cc36d616c3da09cff492202e3cb281e8b87b63.wav",
+      "word": "benchmark"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，基準；指標。",
+      "start_sec": 347.296,
+      "end_sec": 350.907,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5169868629776f7d9bd5b0c7f332077d2f14e1d4c25acb79a9f709098daf166.wav",
+      "word": "benchmark"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "growth",
+      "start_sec": 351.307,
+      "end_sec": 352.685,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7407ef117a0b4cda6f09e922fcb9225e3482eb5ea7f89bc6d4be8a16a5279ef4.wav",
+      "word": "growth"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，成長。",
+      "start_sec": 353.085,
+      "end_sec": 355.697,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/14a4a03153ab003d8c7b552a2f5df681e03326f3490d0a9963eafb3ea08e2023.wav",
+      "word": "growth"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "gradual",
+      "start_sec": 356.097,
+      "end_sec": 357.087,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1a896a736e8c46c00e542d4ee914d608a1bbc9942a62a93ca6e3c35f46abee35.wav",
+      "word": "gradual"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，逐漸的。",
+      "start_sec": 357.487,
+      "end_sec": 360.498,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/479555575717a1d9f4fa6e88e3234cb11d8c65886690750ed6be459589affc3a.wav",
+      "word": "gradual"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "investor",
+      "start_sec": 360.898,
+      "end_sec": 362.107,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/efce91de0f253b03563f04cc81ad94c55d6bee6f2d0d3d77931321d50e92a888.wav",
+      "word": "investor"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，投資人。",
+      "start_sec": 362.507,
+      "end_sec": 365.268,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/083658c66a152562b6a4f439cc47cc1ffea06d682facef4ff1975d15d36a05e2.wav",
+      "word": "investor"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "stable",
+      "start_sec": 365.668,
+      "end_sec": 366.774,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5f55612052e965daf9552a876cdf6c3f518cd4042438075a04ede17f475d6e44.wav",
+      "word": "stable"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，穩定的。",
+      "start_sec": 367.174,
+      "end_sec": 370.176,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b415e9f244f475448264b95f6ce918326d5171f2131374d357869d4d8f05991e.wav",
+      "word": "stable"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 370.576,
+      "end_sec": 374.708,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 375.108,
+      "end_sec": 378.149,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

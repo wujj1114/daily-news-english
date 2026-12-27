@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-28",
+  "title_en": "NEWS IN 10 — Dec 28",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 28 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan Removes Satellite Antennas Over Security Concerns",
+      "headline_zh": "基於安全考量 臺灣全面移除衛星定位天線",
+      "sources": [
+        "https://www.taiwannews.com.tw/news/5973945",
+        "https://focustaiwan.tw/society/202612270005"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan has removed all forty-seven satellite positioning antennas nationwide.",
+          "zh": "臺灣已全面移除全國各地共四十七座衛星定位天線。",
+          "vocab": [
+            {
+              "word": "positioning",
+              "ipa": "/pəzˈɪʃənɪŋ/",
+              "pos": "n.",
+              "zh": "定位"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "These devices were part of a global navigation network.",
+          "zh": "這些設備是全球導航網路的一部分。",
+          "vocab": [
+            {
+              "word": "network",
+              "ipa": "/nˈɛtwˌɝk/",
+              "pos": "n.",
+              "zh": "網路"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Officials raised serious cybersecurity and national security concerns.",
+          "zh": "官員們提出了嚴重的資訊安全與國家安全疑慮。",
+          "vocab": [
+            {
+              "word": "security",
+              "ipa": "/sɪkjˈʊɹəti/",
+              "pos": "n.",
+              "zh": "安全"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "The equipment could potentially support foreign navigation systems.",
+          "zh": "該設備可能潛在地支援外部的導航系統。",
+          "vocab": [
+            {
+              "word": "support",
+              "ipa": "/səpˈɔɹt/",
+              "pos": "v.",
+              "zh": "支援；支持"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Authorities completed the total removal process by December twenty-fifth.",
+          "zh": "官方已在十二月二十五日完成全面清除作業。",
+          "vocab": [
+            {
+              "word": "process",
+              "ipa": "/pɹˈɑsˌɛs/",
+              "pos": "n.",
+              "zh": "過程"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "財經",
+      "headline_en": "TAIEX Could Reach High Levels Next Year Based on Strong Fundamentals",
+      "headline_zh": "基於強勁經濟基本面 分析師看好台股明年表現",
+      "sources": [
+        "https://www.taipeitimes.com/News/biz/archives/2026/12/28/2003850025",
+        "https://focustaiwan.tw/business/202612270003"
+      ],
+      "sentences": [
+        {
+          "id": "s06",
+          "en": "Taiwan's benchmark stock index might climb next year.",
+          "zh": "臺灣的基準股票指數明年可能會持續攀升。",
+          "vocab": [
+            {
+              "word": "benchmark",
+              "ipa": "/bˈɛntʃmˌɑɹk/",
+              "pos": "n.",
+              "zh": "基準；指標"
+            }
+          ]
+        },
+        {
+          "id": "s07",
+          "en": "Analysts believe strong economic fundamentals will support this growth.",
+          "zh": "分析師相信強健的經濟基本面將支撐這項成長。",
+          "vocab": [
+            {
+              "word": "growth",
+              "ipa": "/ɡɹˈoʊθ/",
+              "pos": "n.",
+              "zh": "成長"
+            }
+          ]
+        },
+        {
+          "id": "s08",
+          "en": "Market experts expect gradual gains despite tech sector uncertainties.",
+          "zh": "儘管科技產業存在不確定性，市場專家仍預期會逐步獲利增長。",
+          "vocab": [
+            {
+              "word": "gradual",
+              "ipa": "/ɡɹˈædʒuəl/",
+              "pos": "adj.",
+              "zh": "逐漸的"
+            }
+          ]
+        },
+        {
+          "id": "s09",
+          "en": "Investors are closely watching major cloud service providers.",
+          "zh": "投資人正密切關注大型雲端服務供應商。",
+          "vocab": [
+            {
+              "word": "investor",
+              "ipa": "/ˌɪnvˈɛstɚ/",
+              "pos": "n.",
+              "zh": "投資人"
+            }
+          ]
+        },
+        {
+          "id": "s10",
+          "en": "Global demand for advanced technology remains quite stable.",
+          "zh": "全球對先進技術的需求依然相當穩定。",
+          "vocab": [
+            {
+              "word": "stable",
+              "ipa": "/stˈeɪbəl/",
+              "pos": "adj.",
+              "zh": "穩定的"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "生活",
+      "headline_en": "Powerful Winter Storm Threatens US East Coast Holiday Travel",
+      "headline_zh": "強烈冬季風暴恐衝擊美國東岸假期旅遊交通",
+      "sources": [
+        "https://www.theguardian.com/us-news/2026/dec/27/us-east-coast-storm-holiday-travel",
+        "https://apnews.com/article/weather-storm-east-coast-travel-holiday"
+      ],
+      "sentences": [
+        {
+          "id": "s11",
+          "en": "A ferocious winter storm is approaching the eastern United States.",
+          "zh": "一場猛烈的新風暴正逼近美國東部地區。",
+          "vocab": []
+        },
+        {
+          "id": "s12",
+          "en": "Millions of travelers are returning home from year-end holidays.",
+          "zh": "數以萬計的旅客正從年終假期結束返家。",
+          "vocab": []
+        },
+        {
+          "id": "s13",
+          "en": "Heavy rain and strong winds may disrupt road and air transport.",
+          "zh": "豪雨與強風可能會打亂道路與航空運輸。",
+          "vocab": []
+        },
+        {
+          "id": "s14",
+          "en": "Local authorities have issued flood and high wind warnings.",
+          "zh": "當地官方已經發布了洪水與強風警報。",
+          "vocab": []
+        },
+        {
+          "id": "s15",
+          "en": "Officials advise residents to monitor forecasts and stay cautious.",
+          "zh": "官員建議居民密切關注氣象預報並保持謹慎。",
+          "vocab": []
+        }
+      ]
+    }
+  ]
+}
