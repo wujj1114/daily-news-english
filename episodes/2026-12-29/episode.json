@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-29",
+  "title_en": "NEWS IN 10 — Dec 29",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 29 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan Foreign Ministry Responds to Foreign Remarks",
+      "headline_zh": "外交部針對涉臺言論表達堅定立場",
+      "sources": [
+        "https://www.taiwanplus.com",
+        "https://www.storm.mg/article/5320000"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwan's government recently responded to comments made by foreign leaders.",
+          "zh": "臺灣政府最近針對外國領導人的言論做出回應。",
+          "vocab": [
+            {
+              "word": "government",
+              "ipa": "/ɡˈʌvɚmənt/",
+              "pos": "n.",
+              "zh": "政府"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "Officials stated that the People's Republic of China has never ruled the island.",
+          "zh": "官方官員表示，中華人民共和國從未統治過這座島嶼。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "Taipei continues to work closely with global partners in democratic supply chains.",
+          "zh": "臺北持續與全球民主供應鏈夥伴緊密合作。",
+          "vocab": [
+            {
+              "word": "partner",
+              "ipa": "/pˈɑɹtnɚ/",
+              "pos": "n.",
+              "zh": "夥伴"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Both sides have built strong economic ties over many years of cooperation.",
+          "zh": "雙方透過多年的合作建立了穩固的經濟連結。",
+          "vocab": []
+        },
+        {
+          "id": "s05",
+          "en": "The ministry emphasizes that mutual respect is key to regional stability.",
+          "zh": "外交部強調，相互尊重是區域穩定的關鍵。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "Tech Giants Unveil Advanced AI Models With Stronger Security",
+      "headline_zh": "科技巨頭推出具備更強安全防護的新一代人工智慧模型",
+      "sources": [
+        "https://thehackernews.com",
+        "https://www.computerweekly.com"
+      ],
+      "sentences": [
+        {
+          "id": "s06",
+          "en": "Major artificial intelligence companies recently released several upgraded systems.",
+          "zh": "主要的人工智慧公司最近發布了數個升級系統。",
+          "vocab": [
+            {
+              "word": "system",
+              "ipa": "/sˈɪstəm/",
+              "pos": "n.",
+              "zh": "系統"
+            }
+          ]
+        },
+        {
+          "id": "s07",
+          "en": "These new models show significant improvements in cybersecurity capabilities.",
+          "zh": "這些新模型在網路安全能力上展現了顯著的進步。",
+          "vocab": []
+        },
+        {
+          "id": "s08",
+          "en": "Developers have added stricter guardrails to prevent potential software misuse.",
+          "zh": "開發人員已加入更嚴格的防護欄，以防止軟體遭到潛在濫用。",
+          "vocab": [
+            {
+              "word": "prevent",
+              "ipa": "/pɹɪvˈɛnt/",
+              "pos": "v.",
+              "zh": "預防；防止"
+            }
+          ]
+        },
+        {
+          "id": "s09",
+          "en": "Automated audits help ensure that agents remain under proper human control.",
+          "zh": "自動化稽核有助於確保代理程式仍受到適當的人為控制。",
+          "vocab": []
+        },
+        {
+          "id": "s10",
+          "en": "Experts believe safety regulations must evolve alongside rapidly changing technology.",
+          "zh": "專家認為，安全規範必須隨著快速變遷的科技一同演進。",
+          "vocab": [
+            {
+              "word": "technology",
+              "ipa": "/tɛknˈɑlədʒi/",
+              "pos": "n.",
+              "zh": "科技"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Exclusive Private Island Resort Prepares for Grand Reopening",
+      "headline_zh": "頂級私人島嶼度假村為盛大重新開幕做準備",
+      "sources": [
+        "https://www.intltravelnews.com",
+        "https://jrnytravelmagazine.com"
+      ],
+      "sentences": [
+        {
+          "id": "s11",
+          "en": "A famous private island resort in the Indian Ocean is reopening soon.",
+          "zh": "印度洋上一座著名的私人島嶼度假村即將重新開張。",
+          "vocab": [
+            {
+              "word": "famous",
+              "ipa": "/fˈeɪməs/",
+              "pos": "adj.",
+              "zh": "著名的"
+            }
+          ]
+        },
+        {
+          "id": "s12",
+          "en": "Workers spent multiple years rebuilding villas and upgrading guest facilities.",
+          "zh": "工人們花費數年時間重建別墅並升級旅客設施。",
+          "vocab": []
+        },
+        {
+          "id": "s13",
+          "en": "The luxury destination limits visitor numbers to protect local wildlife habitats.",
+          "zh": "該奢華旅遊目的地限制訪客數量，以保護當地的野生動物棲息地。",
+          "vocab": [
+            {
+              "word": "protect",
+              "ipa": "/pɹətˈɛkt/",
+              "pos": "v.",
+              "zh": "保護"
+            }
+          ]
+        },
+        {
+          "id": "s14",
+          "en": "Conservation projects include caring for thousands of giant tortoises on land.",
+          "zh": "保育計畫包含照顧陸地上數以千計的巨型陸龜。",
+          "vocab": []
+        },
+        {
+          "id": "s15",
+          "en": "Travelers seeking quiet getaways can book unique eco-friendly holiday experiences there.",
+          "zh": "尋求靜謐休假旅程的旅客可以在那裡預訂獨特的環保度假體驗。",
+          "vocab": [
+            {
+              "word": "unique",
+              "ipa": "/junˈik/",
+              "pos": "adj.",
+              "zh": "獨特的"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

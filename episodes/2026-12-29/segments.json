@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-29",
+  "total_duration_sec": 357.053,
+  "cache_hits": 33,
+  "cache_misses": 53,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 29.",
+      "start_sec": 0.0,
+      "end_sec": 4.663,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e7d8cb304530ec674c29dff1f9ca0f3f59934af0da0b202a507fb8b9494b39cd.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 29 日。",
+      "start_sec": 5.063,
+      "end_sec": 11.114,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/55dd0d2927568b82deb0ce40e60a868bd181be46b8873e50fe8e068e060bdc43.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：外交部針對涉臺言論表達堅定立場",
+      "start_sec": 12.114,
+      "end_sec": 16.965,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ffcee8579b3fbe02f44ee9c76e0dbf4bc0ff07b1da3da6fcd20a8f5834f58dc.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwan's government recently responded to comments made by foreign leaders.",
+      "start_sec": 17.565,
+      "end_sec": 23.071,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b8ba937e4ffa9baf3709c73e6390225cc84bba20ff88255b542b309007a7e426.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣政府最近針對外國領導人的言論做出回應。",
+      "start_sec": 23.871,
+      "end_sec": 28.722,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1b289fcf200bcb28f963e04a4104179eff1ed1a0aee8761aeacb47639a16945e.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "government",
+      "start_sec": 29.322,
+      "end_sec": 30.96,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e604dd0120b5f3d8f8d350d7ead82d9d21ab893aeb046002763986b07c5e21e.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "government"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "G, O, V, E, R, N, M, E, N, T",
+      "start_sec": 31.36,
+      "end_sec": 32.915,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/071e8750aa326111930b232a22117667905e6033dc303331f34bc9438fd62005.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "government"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "government",
+      "start_sec": 33.315,
+      "end_sec": 34.952,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e604dd0120b5f3d8f8d350d7ead82d9d21ab893aeb046002763986b07c5e21e.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "government"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，政府。",
+      "start_sec": 35.352,
+      "end_sec": 38.683,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/21b917ccec78312fdbbdbe5fcc12c2b09e269b7c4b5a692c8ea5afb6a69b3c51.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "government"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials stated that the People's Republic of China has never ruled the island.",
+      "start_sec": 39.083,
+      "end_sec": 44.78,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e2c1d58140b48893b5a8a8d07c95996259d998849e2def635bc86f403bd6579c.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官方官員表示，中華人民共和國從未統治過這座島嶼。",
+      "start_sec": 45.58,
+      "end_sec": 50.911,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96b54545c3171a5d0cf61ffacf9bc7f0bc3bae518dbc80bef46994ea614a0d17.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taipei continues to work closely with global partners in democratic supply chains.",
+      "start_sec": 51.511,
+      "end_sec": 58.242,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/556012a143fc610491c09678e146b5ebdc7376260a89df3eb083b1b9294229ae.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺北持續與全球民主供應鏈夥伴緊密合作。",
+      "start_sec": 59.042,
+      "end_sec": 63.573,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/015661d89fd5d4287329af9584a26eb97b1e128dc5d38c376d1ba2109e88924d.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "partner",
+      "start_sec": 64.173,
+      "end_sec": 65.109,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/83e10dac47b89d0aab10d15978da258f62f1b3a6a931b2d49da1ed40b5e6fd05.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "partner"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, A, R, T, N, E, R",
+      "start_sec": 65.509,
+      "end_sec": 66.842,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b218f8371aebfc0097398deddc0e980132e533b7a8e456b3d5aaff2ef0e98b47.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "partner"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "partner",
+      "start_sec": 67.242,
+      "end_sec": 68.179,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/83e10dac47b89d0aab10d15978da258f62f1b3a6a931b2d49da1ed40b5e6fd05.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "partner"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，夥伴。",
+      "start_sec": 68.579,
+      "end_sec": 71.07,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ce713388d64004f98613e45407d041e38c1519b2fb65d7588b84c5b05f73831d.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "partner"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Both sides have built strong economic ties over many years of cooperation.",
+      "start_sec": 71.47,
+      "end_sec": 78.529,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a6fe278d50241c1d68ae43b09c9afbb3d52800b8b5c0cd288cf87f15f4ddde5f.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "雙方透過多年的合作建立了穩固的經濟連結。",
+      "start_sec": 79.329,
+      "end_sec": 84.74,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ed45b364951eedc9f4c8e21711613c410c1e423233d8bd4513de26dbc5a908d1.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The ministry emphasizes that mutual respect is key to regional stability.",
+      "start_sec": 85.34,
+      "end_sec": 91.067,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/77f8c9beb723e0feb262f223fff90f54ecd49ea64539193a2e18609b50f774a1.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "外交部強調，相互尊重是區域穩定的關鍵。",
+      "start_sec": 91.867,
+      "end_sec": 96.078,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4052073d850028458e451dcf585637af986df257f3825f074976ff9aee86f583.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：科技巨頭推出具備更強安全防護的新一代人工智慧模型",
+      "start_sec": 98.178,
+      "end_sec": 106.029,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8cad493f80912e914815b81d31f2b234dd7cecdb28cb4e85b285a3a789154462.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Major artificial intelligence companies recently released several upgraded systems.",
+      "start_sec": 106.629,
+      "end_sec": 113.258,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5d7a9663da35d8a1ed0a60f5b7fd050ef7db911f159a25a6dc59202061216ac1.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "主要的人工智慧公司最近發布了數個升級系統。",
+      "start_sec": 114.058,
+      "end_sec": 118.349,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/90d4ae18d03ba19cbc3fed421e350b05e641454cd11c74b20ae799ae8049bacf.wav",
+      "story_index": 2,
+      "sentence_id": "s06"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "system",
+      "start_sec": 118.949,
+      "end_sec": 120.359,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5cc1680e3f8da421567091686caa35c87ef9ceb06aa52250c9103c6b8c1f206a.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "system"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "S, Y, S, T, E, M",
+      "start_sec": 120.759,
+      "end_sec": 122.166,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f046c3db9f8a430fef31cb00096022ae3c4afc896666acaacddd5a87cfd89103.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "system"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "system",
+      "start_sec": 122.566,
+      "end_sec": 123.976,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5cc1680e3f8da421567091686caa35c87ef9ceb06aa52250c9103c6b8c1f206a.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "system"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，系統。",
+      "start_sec": 124.376,
+      "end_sec": 127.507,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/22b2cd24f4b5fa38017146aba8d422b0db020cc968d5a2dbd3792f238feb2b66.wav",
+      "story_index": 2,
+      "sentence_id": "s06",
+      "word": "system"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "These new models show significant improvements in cybersecurity capabilities.",
+      "start_sec": 127.907,
+      "end_sec": 134.346,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/74441b36a2e4e6b971caba2ca9ca204f57f42d1c45df27430fcc39aa7ea5ecbd.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這些新模型在網路安全能力上展現了顯著的進步。",
+      "start_sec": 135.146,
+      "end_sec": 139.677,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/74c126cce2a69e977cb935fb0455404eb5c89608fcd11de02a2865e493166792.wav",
+      "story_index": 2,
+      "sentence_id": "s07"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Developers have added stricter guardrails to prevent potential software misuse.",
+      "start_sec": 140.277,
+      "end_sec": 146.344,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/447f3568e99715b3f5fb0d86f9d2e86c6a8dc897be09eaf8bae95d8cbbd9dd02.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "開發人員已加入更嚴格的防護欄，以防止軟體遭到潛在濫用。",
+      "start_sec": 147.144,
+      "end_sec": 153.075,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cd1d9a4e21e0ba457bcc4e68b1c0fb7bc8c300f1902be1c3e37869b7132c9093.wav",
+      "story_index": 2,
+      "sentence_id": "s08"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "prevent",
+      "start_sec": 153.675,
+      "end_sec": 154.986,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f3c09cf299240355ee667d6f351ac760243e43186a39c326eb99f31225893260.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "prevent"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, E, V, E, N, T",
+      "start_sec": 155.386,
+      "end_sec": 156.608,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3d64234f47f8e1c6cea00eaa4d68e983d038a22ef18b2906ed5d488f68fbc2ad.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "prevent"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "prevent",
+      "start_sec": 157.008,
+      "end_sec": 158.319,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f3c09cf299240355ee667d6f351ac760243e43186a39c326eb99f31225893260.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "prevent"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預防；防止。",
+      "start_sec": 158.719,
+      "end_sec": 163.09,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/89d91023a9fe8f3bb67da2e8117024921c0668afcd8607ea157ad7151001083b.wav",
+      "story_index": 2,
+      "sentence_id": "s08",
+      "word": "prevent"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Automated audits help ensure that agents remain under proper human control.",
+      "start_sec": 163.49,
+      "end_sec": 169.419,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/051e14c92d6ba6f3c08ec6a0c24a409825ad74d41a6aaa7a5745090002078588.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "自動化稽核有助於確保代理程式仍受到適當的人為控制。",
+      "start_sec": 170.219,
+      "end_sec": 175.87,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dc4d5eec994df4b44cbfba9533527f184b897b47a132dd1f5a9e040909839774.wav",
+      "story_index": 2,
+      "sentence_id": "s09"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Experts believe safety regulations must evolve alongside rapidly changing technology.",
+      "start_sec": 176.47,
+      "end_sec": 183.668,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/210ad72506a208538b3e94dab126045aa727b99542122e6f3ba910688888722e.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "專家認為，安全規範必須隨著快速變遷的科技一同演進。",
+      "start_sec": 184.468,
+      "end_sec": 190.159,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eaa1cf8300a914dcfc4899a302a731c9fe88e0ae61e4eb4472c2f4b65552742e.wav",
+      "story_index": 2,
+      "sentence_id": "s10"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "technology",
+      "start_sec": 190.759,
+      "end_sec": 192.307,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65f7719c069d036dda1e96a47fb6eb86a80a4ea3fe8b56949948efda65315bae.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "technology"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "T, E, C, H, N, O, L, O, G, Y",
+      "start_sec": 192.707,
+      "end_sec": 194.392,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1f76cd0dd00c3122a814779abfa60c9aafa7f5579a2eaf0ae7911f8e8a7ec023.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "technology"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "technology",
+      "start_sec": 194.792,
+      "end_sec": 196.339,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65f7719c069d036dda1e96a47fb6eb86a80a4ea3fe8b56949948efda65315bae.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "technology"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，科技。",
+      "start_sec": 196.739,
+      "end_sec": 200.11,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d447cd1a4e7532618ac4835fe688f821a07351db5762b566380d76a284c4d1df.wav",
+      "story_index": 2,
+      "sentence_id": "s10",
+      "word": "technology"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：頂級私人島嶼度假村為盛大重新開幕做準備",
+      "start_sec": 202.01,
+      "end_sec": 207.002,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/61b19c0f8d89387637e159dac9a81d98ef1ae6df5f20b54341cc8e2ebba02810.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "A famous private island resort in the Indian Ocean is reopening soon.",
+      "start_sec": 207.602,
+      "end_sec": 212.95,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/47f1edf608a5c6d030425c1fc29760b1a3936ca54bb7bc024c8307ab4f3ed218.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "印度洋上一座著名的私人島嶼度假村即將重新開張。",
+      "start_sec": 213.75,
+      "end_sec": 217.892,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ea7aa9235fec40bcbefe330ba67eae85da13b567d2eacbc06e07a9731e55c4fe.wav",
+      "story_index": 3,
+      "sentence_id": "s11"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "famous",
+      "start_sec": 218.492,
+      "end_sec": 219.467,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/33ae2f8e435d432df3d4282af42a0ec56ffd2154a740516c0f2c2adc6c85a907.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "famous"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "F, A, M, O, U, S",
+      "start_sec": 219.867,
+      "end_sec": 223.51,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fc6da5d17f3dea74b3901f6adb241b1b0fe4bf369e0c1fe6db07a7c65dc04490.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "famous"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "famous",
+      "start_sec": 223.91,
+      "end_sec": 224.885,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/33ae2f8e435d432df3d4282af42a0ec56ffd2154a740516c0f2c2adc6c85a907.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "famous"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，著名的。",
+      "start_sec": 225.285,
+      "end_sec": 228.317,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/82488db37e1353276c4d6985ec0b62a9463ac4aae2044b4dba509c5b71604a3b.wav",
+      "story_index": 3,
+      "sentence_id": "s11",
+      "word": "famous"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Workers spent multiple years rebuilding villas and upgrading guest facilities.",
+      "start_sec": 228.717,
+      "end_sec": 234.446,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2913a79d13d2ab5f8901e861916cfa1f2f918311708c1aa46b1c953ad5c25bad.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "工人們花費數年時間重建別墅並升級旅客設施。",
+      "start_sec": 235.246,
+      "end_sec": 239.758,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1249271dec3c5f9ae4b2b9edc9a97c0976054e07f70dc8567cdc50fe09ea24de.wav",
+      "story_index": 3,
+      "sentence_id": "s12"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The luxury destination limits visitor numbers to protect local wildlife habitats.",
+      "start_sec": 240.358,
+      "end_sec": 246.222,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e3f612e0608d2a0a0972e06cb25c300e3b4850d58e2c17ae16d650c35095efad.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "該奢華旅遊目的地限制訪客數量，以保護當地的野生動物棲息地。",
+      "start_sec": 247.022,
+      "end_sec": 253.004,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2031428246c3d0f8883a52db6f44d952fc27972fc8fa31e76e66e9474dfa1e77.wav",
+      "story_index": 3,
+      "sentence_id": "s13"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 253.604,
+      "end_sec": 254.644,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "story_index": 3,
+      "sentence_id": "s13",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, O, T, E, C, T",
+      "start_sec": 255.044,
+      "end_sec": 260.837,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/266dee96c3f7e516dba187a466edddb0ef1095aefbe84871f97dad69a884a01e.wav",
+      "story_index": 3,
+      "sentence_id": "s13",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 261.237,
+      "end_sec": 262.277,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "story_index": 3,
+      "sentence_id": "s13",
+      "word": "protect"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保護。",
+      "start_sec": 262.677,
+      "end_sec": 265.249,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/093be152c5e297bcfd198596ab40c99687490fb5262a079f160a206afcf9272f.wav",
+      "story_index": 3,
+      "sentence_id": "s13",
+      "word": "protect"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Conservation projects include caring for thousands of giant tortoises on land.",
+      "start_sec": 265.649,
+      "end_sec": 271.429,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/63181923d68edcce5f68af950f52392ea0d8faa3372182036cec762bc65b9387.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "保育計畫包含照顧陸地上數以千計的巨型陸龜。",
+      "start_sec": 272.229,
+      "end_sec": 276.781,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5b9d6a35aaaa4dd139960552b848828d364cd1a5a5d5884b78f8c727273491fd.wav",
+      "story_index": 3,
+      "sentence_id": "s14"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Travelers seeking quiet getaways can book unique eco-friendly holiday experiences there.",
+      "start_sec": 277.381,
+      "end_sec": 284.327,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ec772d79adbce6a365c9c5f8e73a22114a99a325bbc54708d89d6f8cbbd824e4.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "尋求靜謐休假旅程的旅客可以在那裡預訂獨特的環保度假體驗。",
+      "start_sec": 285.127,
+      "end_sec": 291.049,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/022851978e4435dcaee5d0ec4ce69222222b7e1fd3ac7c98528da35e6e805da9.wav",
+      "story_index": 3,
+      "sentence_id": "s15"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "unique",
+      "start_sec": 291.649,
+      "end_sec": 292.682,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2718e094ddfbc5035f98e90a636edff7f1f6ef83e2c977dac32c064e13516176.wav",
+      "story_index": 3,
+      "sentence_id": "s15",
+      "word": "unique"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "U, N, I, Q, U, E",
+      "start_sec": 293.082,
+      "end_sec": 297.872,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c9287f3b913920c3b93827b6aca221855a8ef03e3472ea07e1dbc80c2648b8d1.wav",
+      "story_index": 3,
+      "sentence_id": "s15",
+      "word": "unique"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "unique",
+      "start_sec": 298.272,
+      "end_sec": 299.306,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2718e094ddfbc5035f98e90a636edff7f1f6ef83e2c977dac32c064e13516176.wav",
+      "story_index": 3,
+      "sentence_id": "s15",
+      "word": "unique"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，獨特的。",
+      "start_sec": 299.706,
+      "end_sec": 302.628,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b1613803d1ec6a180f1fbdfd170af3c1f2c33a9f759bab0fba2f44bd868ee0ae.wav",
+      "story_index": 3,
+      "sentence_id": "s15",
+      "word": "unique"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 304.028,
+      "end_sec": 307.468,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "government",
+      "start_sec": 307.968,
+      "end_sec": 309.606,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5e604dd0120b5f3d8f8d350d7ead82d9d21ab893aeb046002763986b07c5e21e.wav",
+      "word": "government"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，政府。",
+      "start_sec": 310.006,
+      "end_sec": 313.337,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/21b917ccec78312fdbbdbe5fcc12c2b09e269b7c4b5a692c8ea5afb6a69b3c51.wav",
+      "word": "government"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "partner",
+      "start_sec": 313.737,
+      "end_sec": 314.673,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/83e10dac47b89d0aab10d15978da258f62f1b3a6a931b2d49da1ed40b5e6fd05.wav",
+      "word": "partner"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，夥伴。",
+      "start_sec": 315.073,
+      "end_sec": 317.564,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ce713388d64004f98613e45407d041e38c1519b2fb65d7588b84c5b05f73831d.wav",
+      "word": "partner"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "system",
+      "start_sec": 317.964,
+      "end_sec": 319.374,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5cc1680e3f8da421567091686caa35c87ef9ceb06aa52250c9103c6b8c1f206a.wav",
+      "word": "system"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，系統。",
+      "start_sec": 319.774,
+      "end_sec": 322.905,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/22b2cd24f4b5fa38017146aba8d422b0db020cc968d5a2dbd3792f238feb2b66.wav",
+      "word": "system"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "prevent",
+      "start_sec": 323.305,
+      "end_sec": 324.616,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f3c09cf299240355ee667d6f351ac760243e43186a39c326eb99f31225893260.wav",
+      "word": "prevent"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，預防；防止。",
+      "start_sec": 325.016,
+      "end_sec": 329.387,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/89d91023a9fe8f3bb67da2e8117024921c0668afcd8607ea157ad7151001083b.wav",
+      "word": "prevent"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "technology",
+      "start_sec": 329.787,
+      "end_sec": 331.335,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/65f7719c069d036dda1e96a47fb6eb86a80a4ea3fe8b56949948efda65315bae.wav",
+      "word": "technology"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，科技。",
+      "start_sec": 331.735,
+      "end_sec": 335.105,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d447cd1a4e7532618ac4835fe688f821a07351db5762b566380d76a284c4d1df.wav",
+      "word": "technology"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "famous",
+      "start_sec": 335.505,
+      "end_sec": 336.481,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/33ae2f8e435d432df3d4282af42a0ec56ffd2154a740516c0f2c2adc6c85a907.wav",
+      "word": "famous"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，著名的。",
+      "start_sec": 336.881,
+      "end_sec": 339.912,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/82488db37e1353276c4d6985ec0b62a9463ac4aae2044b4dba509c5b71604a3b.wav",
+      "word": "famous"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "protect",
+      "start_sec": 340.312,
+      "end_sec": 341.353,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e276ae52e9896f012ce5dfb697d1694580a88ab7822d3598aa8c3377dac2fc9f.wav",
+      "word": "protect"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，保護。",
+      "start_sec": 341.753,
+      "end_sec": 344.324,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/093be152c5e297bcfd198596ab40c99687490fb5262a079f160a206afcf9272f.wav",
+      "word": "protect"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "unique",
+      "start_sec": 344.724,
+      "end_sec": 345.758,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2718e094ddfbc5035f98e90a636edff7f1f6ef83e2c977dac32c064e13516176.wav",
+      "word": "unique"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，獨特的。",
+      "start_sec": 346.158,
+      "end_sec": 349.08,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b1613803d1ec6a180f1fbdfd170af3c1f2c33a9f759bab0fba2f44bd868ee0ae.wav",
+      "word": "unique"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 349.48,
+      "end_sec": 353.612,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 354.012,
+      "end_sec": 357.053,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}
