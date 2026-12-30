@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-30",
+  "title_en": "NEWS IN 10 — Dec 30",
+  "title_zh": "NEWS IN 10 每日新聞英語｜12 月 30 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan Rejects Recent Remarks on Its Global Semiconductor Role",
+      "headline_zh": "臺灣對於近期關於其全球半導體角色的言論表達不贊同",
+      "sources": [
+        "https://www.taiwanplus.com",
+        "https://www.pbs.org/newshour/world/taiwan-pushes-back-against-trumps-suggestions-the-island-is-part-of-china"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Taiwanese officials recently responded to comments made about the island.",
+          "zh": "臺灣官員最近對有關這座島嶼的言論作出了回應。",
+          "vocab": [
+            {
+              "word": "officials",
+              "ipa": "/əfˈɪʃəlz/",
+              "pos": "n.",
+              "zh": "官員"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "The foreign ministry emphasized the importance of high-tech supply chains.",
+          "zh": "外交部強調了高科技供應鏈的重要性。",
+          "vocab": [
+            {
+              "word": "importance",
+              "ipa": "/ˌɪmpˈɔɹtəns/",
+              "pos": "n.",
+              "zh": "重要性"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Local leaders stated that democracy supports technological progress.",
+          "zh": "當地領導人表示，民主有助於技術進步。",
+          "vocab": [
+            {
+              "word": "progress",
+              "ipa": "/pɹˈɑɡɹˌɛs/",
+              "pos": "n.",
+              "zh": "進步；發展"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "The island remains a key partner for global artificial intelligence industries.",
+          "zh": "這座島嶼依然是全球人工智慧產業的關鍵夥伴。",
+          "vocab": []
+        },
+        {
+          "id": "s05",
+          "en": "Officials hope to maintain stable international cooperation.",
+          "zh": "官員們期盼維持穩定的國際合作。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "Rapid AI Growth Brings New Governance and Safety Debates",
+      "headline_zh": "人工智慧的快速成長引發了全新的治理與安全辯論",
+      "sources": [
+        "https://blog.google",
+        "https://blogs.microsoft.com"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Artificial intelligence systems became much smarter over the past year.",
+          "zh": "人工智慧系統在過去一年中變得更加聰明。",
+          "vocab": []
+        },
+        {
+          "id": "s02",
+          "en": "Tech companies developed advanced models to solve complex tasks.",
+          "zh": "科技公司開發了先進的模型來解決複雜的任務。",
+          "vocab": [
+            {
+              "word": "complex",
+              "ipa": "/kˈɑmplɛks/",
+              "pos": "adj.",
+              "zh": "複雜的"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "However, rapid advancements also created unexpected safety challenges.",
+          "zh": "然而，快速的進展也帶來了意料之外的安全挑戰。",
+          "vocab": [
+            {
+              "word": "challenges",
+              "ipa": "/tʃˈæləndʒɪz/",
+              "pos": "n.",
+              "zh": "挑戰"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "Experts urge leaders to establish stricter regulations before releasing software.",
+          "zh": "專家敦促領導人在發布軟體前建立更嚴格的規範。",
+          "vocab": [
+            {
+              "word": "regulations",
+              "ipa": "/ɹˌɛɡjəlˈeɪʃənz/",
+              "pos": "n.",
+              "zh": "法規；規範"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Maintaining human oversight is essential to keep the public safe.",
+          "zh": "維持人類的監督對於確保大眾安全至關重要。",
+          "vocab": []
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Millions of Travelers Head Out for Year-End Holidays",
+      "headline_zh": "數百萬名旅客在年底假期紛紛出遊",
+      "sources": [
+        "https://newsroom.aaa.com",
+        "https://www.intltravelnews.com"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "A massive number of people decided to travel for the holidays.",
+          "zh": "大量的人決定在假期期間出遊。",
+          "vocab": []
+        },
+        {
+          "id": "s02",
+          "en": "Most holiday travelers chose to drive to their destinations.",
+          "zh": "大多數的假期旅客選擇開車前往目的地。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "Airports experienced heavy traffic during the final week of December.",
+          "zh": "機場在十二月的最後一週迎來了龐大的人潮。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "Families gathered together to celebrate the transition into the new year.",
+          "zh": "許多家庭齊聚一堂，共同慶祝跨年時刻。",
+          "vocab": [
+            {
+              "word": "celebrate",
+              "ipa": "/sˈɛləbɹˌeɪt/",
+              "pos": "v.",
+              "zh": "慶祝"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Travel agencies advised tourists to plan their schedules carefully.",
+          "zh": "旅行社建議遊客們仔細規劃行程。",
+          "vocab": [
+            {
+              "word": "carefully",
+              "ipa": "/kˈɛɹfəli/",
+              "pos": "adv.",
+              "zh": "仔細地"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

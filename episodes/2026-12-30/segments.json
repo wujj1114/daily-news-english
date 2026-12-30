@@ -1,0 +1,871 @@
+{
+  "date": "2026-12-30",
+  "total_duration_sec": 356.229,
+  "cache_hits": 42,
+  "cache_misses": 44,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Dec 30.",
+      "start_sec": 0.0,
+      "end_sec": 4.331,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/31a87ef7042b88d24f070237e44b2488daef03090521926db8eb7a84adf2d897.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜12 月 30 日。",
+      "start_sec": 4.731,
+      "end_sec": 10.582,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b8c25aa6d04dc6628eb269268da955226b6995f2e4b49ff47a685112afe32426.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：臺灣對於近期關於其全球半導體角色的言論表達不贊同",
+      "start_sec": 11.582,
+      "end_sec": 16.993,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/790f349d259f3cd6b29347300d076564224997f9b211b6022e32d6d6d19d0611.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Taiwanese officials recently responded to comments made about the island.",
+      "start_sec": 17.593,
+      "end_sec": 23.663,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6d552993863484ed983f21b1b16eb8b4de447c49be4343d75c2c738729361007.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "臺灣官員最近對有關這座島嶼的言論作出了回應。",
+      "start_sec": 24.463,
+      "end_sec": 29.674,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6cf5689bfe5c3e805ef767c55ab663b64658fd09f6e1c1feecaf07e99afb84db.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "officials",
+      "start_sec": 30.274,
+      "end_sec": 31.633,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/867981db7720fefdca8b933efc702afd0f25776dd3198c8a0b1b465b2427d1dd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "officials"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, F, F, I, C, I, A, L, S",
+      "start_sec": 32.033,
+      "end_sec": 33.816,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/508ff480dfe7c07d92715d0a61673886cc625496fbff038375f1bd60bf7b45cb.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "officials"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "officials",
+      "start_sec": 34.216,
+      "end_sec": 35.574,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/867981db7720fefdca8b933efc702afd0f25776dd3198c8a0b1b465b2427d1dd.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "officials"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，官員。",
+      "start_sec": 35.974,
+      "end_sec": 38.985,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4e295489e4f7e081f1df99ecd7114d055cd1ce18ddfacfdd0c95b129e9b624a4.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "officials"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The foreign ministry emphasized the importance of high-tech supply chains.",
+      "start_sec": 39.385,
+      "end_sec": 45.459,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4fc9229e150e587567309ba492afd93fa33041f99373d6c6317e85a824cbb07b.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "外交部強調了高科技供應鏈的重要性。",
+      "start_sec": 46.259,
+      "end_sec": 49.75,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/54e68e63541865803b7c7828f1fd5f2033e7306f837b779036cf4e9e0ec3855b.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "importance",
+      "start_sec": 50.35,
+      "end_sec": 51.941,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1ac51798c610c49a38d16a1a698d3b393ede3773e25551c750600f9e30a9baeb.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "importance"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "I, M, P, O, R, T, A, N, C, E",
+      "start_sec": 52.341,
+      "end_sec": 54.221,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/59145232b490367ee3e1259b66ee0c40da40b55f0ae8241a0b41a3de7f08cfdc.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "importance"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "importance",
+      "start_sec": 54.621,
+      "end_sec": 56.213,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1ac51798c610c49a38d16a1a698d3b393ede3773e25551c750600f9e30a9baeb.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "importance"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，重要性。",
+      "start_sec": 56.613,
+      "end_sec": 59.624,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/84ec42170db44fa4807813a74d5bd8caac7bc0539002febaca01a3b719097e13.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "importance"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Local leaders stated that democracy supports technological progress.",
+      "start_sec": 60.024,
+      "end_sec": 65.288,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/da4203baaf520b0e0b77c87adacfeb2ebd2fae576b18ff12d22b957d85e5728d.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "當地領導人表示，民主有助於技術進步。",
+      "start_sec": 66.088,
+      "end_sec": 70.179,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/da82c6e88183c2c11fca5fb9e791069c1e6321a336c9a3c4bbf754ebae0968e0.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "progress",
+      "start_sec": 70.779,
+      "end_sec": 72.138,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3324205218ead882e0958051ab2007460d48eabb65ec92637640ad945b186b41.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "progress"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, R, O, G, R, E, S, S",
+      "start_sec": 72.538,
+      "end_sec": 80.955,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/79d4608a949be8283011866e2ff2ea9b40475a7af4cad912aaac55aea662d031.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "progress"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "progress",
+      "start_sec": 81.355,
+      "end_sec": 82.713,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3324205218ead882e0958051ab2007460d48eabb65ec92637640ad945b186b41.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "progress"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，進步；發展。",
+      "start_sec": 83.113,
+      "end_sec": 86.185,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eaf4665ed875187f7d27907d62cf23f85d133e5dcf84f1bafa87e753fa1869d4.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "progress"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The island remains a key partner for global artificial intelligence industries.",
+      "start_sec": 86.585,
+      "end_sec": 92.594,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/897051bc2610efe2472506d90b5164b5143f79a24091159be96b5579d2c46215.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這座島嶼依然是全球人工智慧產業的關鍵夥伴。",
+      "start_sec": 93.394,
+      "end_sec": 97.885,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7753e6d272e10ed8ea3ff316d6fe66b9416f1010932bf2318e324291dc74c8bb.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials hope to maintain stable international cooperation.",
+      "start_sec": 98.485,
+      "end_sec": 103.844,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9fcd9e1c421f87170d35f70fa0117e3974827a02590ce116f7f2e21f256bc679.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官員們期盼維持穩定的國際合作。",
+      "start_sec": 104.644,
+      "end_sec": 108.655,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0da3adadecb029e95a1c808ddf94bcfffd72b5b67a6defaa98af208f0b23b957.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：人工智慧的快速成長引發了全新的治理與安全辯論",
+      "start_sec": 110.755,
+      "end_sec": 117.206,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7581738170475e87cad4abb53d7cbb322654f1b02a3ced58c837ae95c588a945.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Artificial intelligence systems became much smarter over the past year.",
+      "start_sec": 117.806,
+      "end_sec": 123.166,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/45cc6d13950547889bc3b794a0391d29c49b10228c48d2d8b14e41047cbd0119.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "人工智慧系統在過去一年中變得更加聰明。",
+      "start_sec": 123.966,
+      "end_sec": 128.337,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dd6b1f36d9a9e38fc462d01271fcc8854d4637f89a69567bced629e275ddb074.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Tech companies developed advanced models to solve complex tasks.",
+      "start_sec": 128.937,
+      "end_sec": 134.628,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ed7558f51f5ca48006a90880fcc154c6703de922a5887a47ed67121cd6694927.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "科技公司開發了先進的模型來解決複雜的任務。",
+      "start_sec": 135.428,
+      "end_sec": 139.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2c4792f1b9d5393c5fd0b8b6f8edba44793190c1e5875b90da37b0e9bf5ceaad.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "complex",
+      "start_sec": 140.279,
+      "end_sec": 142.045,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/27e8d348c5eeafcc94847c24f53495f6e5279adeaf6a6ddab50336c70930a3cf.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "complex"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, O, M, P, L, E, X",
+      "start_sec": 142.445,
+      "end_sec": 148.838,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/93b71702a9258700ba1cd64e3a6fec7df004b2163600b429fe331688b0cc07d8.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "complex"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "complex",
+      "start_sec": 149.238,
+      "end_sec": 151.005,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/27e8d348c5eeafcc94847c24f53495f6e5279adeaf6a6ddab50336c70930a3cf.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "complex"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，複雜的。",
+      "start_sec": 151.405,
+      "end_sec": 154.605,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6048076db424f0485456ba6814d6c64eb22e6daed8edee00227e164b2b2bd977.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "complex"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "However, rapid advancements also created unexpected safety challenges.",
+      "start_sec": 155.005,
+      "end_sec": 161.728,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a59f5c36422191c72be2ac106787aac29e63d84d9ecdadde5a18a5d02698c07a.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "然而，快速的進展也帶來了意料之外的安全挑戰。",
+      "start_sec": 162.528,
+      "end_sec": 167.739,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ba1afe99d288f636c6d90f1dd4b1f4ee648c519a6bcd37b8837062db440d6908.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "challenges",
+      "start_sec": 168.339,
+      "end_sec": 170.168,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a21774cfea9c8e06ae0c3248f44b575b157f05c42a74bf38eb18bae7b9f8c411.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "challenges"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, H, A, L, L, E, N, G, E, S",
+      "start_sec": 170.568,
+      "end_sec": 172.495,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e9385a3b4c6a0c19d8edb3003837fa670f15deb66359eb81a4bd0072cf2ce7c3.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "challenges"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "challenges",
+      "start_sec": 172.895,
+      "end_sec": 174.724,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a21774cfea9c8e06ae0c3248f44b575b157f05c42a74bf38eb18bae7b9f8c411.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "challenges"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，挑戰。",
+      "start_sec": 175.124,
+      "end_sec": 178.015,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1575974495aabb98773f9ab7fce994d1e8ace7a2daec206a972d39b028892784.wav",
+      "story_index": 2,
+      "sentence_id": "s03",
+      "word": "challenges"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Experts urge leaders to establish stricter regulations before releasing software.",
+      "start_sec": 178.415,
+      "end_sec": 185.189,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d262075e830366b0090894a844cfa885ebb491db91a43dec2c94da4e3cbae2c9.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "專家敦促領導人在發布軟體前建立更嚴格的規範。",
+      "start_sec": 185.989,
+      "end_sec": 190.399,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f436e0fb76b3015ec46acff6eb5b6f013ef76bfb71880665e280827812cdbe38.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "regulations",
+      "start_sec": 190.999,
+      "end_sec": 192.743,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8b737e3fa58d2b1c94e825c5d67db6fb5f3058a306f1cb4930f744d3826b7e84.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "regulations"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, G, U, L, A, T, I, O, N, S",
+      "start_sec": 193.143,
+      "end_sec": 195.173,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/64563d5411ba88a048ce0b98169810643095d5d77dc5546a0bafad7f4793863b.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "regulations"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "regulations",
+      "start_sec": 195.573,
+      "end_sec": 197.316,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8b737e3fa58d2b1c94e825c5d67db6fb5f3058a306f1cb4930f744d3826b7e84.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "regulations"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，法規；規範。",
+      "start_sec": 197.716,
+      "end_sec": 201.247,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0d97db77de49a624b4ee0d0b7e79bf7991df69a54a3893c4cef0f84575f2e29b.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "regulations"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Maintaining human oversight is essential to keep the public safe.",
+      "start_sec": 201.647,
+      "end_sec": 207.056,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a5b65f76850ba4a755f3eedc37d9daaca5bb94871d6b657e9bc2a481fb72089e.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "維持人類的監督對於確保大眾安全至關重要。",
+      "start_sec": 207.856,
+      "end_sec": 212.387,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/48dd8485d76bd80afcca65fade97fbd8c0bbe99db1a23c09d614a732ed9fabc5.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：數百萬名旅客在年底假期紛紛出遊",
+      "start_sec": 214.487,
+      "end_sec": 219.778,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9b4bb30c8194dc9ff1a88ab120a7eb44a49329d7b5abed549be8923dd2fe9bcf.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "A massive number of people decided to travel for the holidays.",
+      "start_sec": 220.378,
+      "end_sec": 225.593,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/e44157a91e2c74eeb077c97c7c549db50f8a60399710bf7a3294337788efcae6.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "大量的人決定在假期期間出遊。",
+      "start_sec": 226.393,
+      "end_sec": 229.524,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a9db75a3722acef1e5d90c0bfc842309a1bb30275850f5a9cd4f3c4e113777f3.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Most holiday travelers chose to drive to their destinations.",
+      "start_sec": 230.124,
+      "end_sec": 234.882,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/544bf7291e7ddddb8be1097c40a945376a06c7d37923c6beeef9b51487f6c916.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "大多數的假期旅客選擇開車前往目的地。",
+      "start_sec": 235.682,
+      "end_sec": 240.012,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7565fd9be8723d43235f2222652b226260ed35d7f51c0ef84b9dbf8dda1d82cd.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Airports experienced heavy traffic during the final week of December.",
+      "start_sec": 240.612,
+      "end_sec": 245.605,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b866e49a7378c48740e29ab002a02361d67725a737d2e2131bdc79445fe6b9ec.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "機場在十二月的最後一週迎來了龐大的人潮。",
+      "start_sec": 246.405,
+      "end_sec": 251.456,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1c537e4e4c14c69cb3caf566f897b88b2ac477d2aa4bb55a62f77d852d666900.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Families gathered together to celebrate the transition into the new year.",
+      "start_sec": 252.056,
+      "end_sec": 258.688,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7c687cd9f4ff3b2fc1030b3b609ecd66ef48f3418a8abc8ce96cd29910024d4c.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "許多家庭齊聚一堂，共同慶祝跨年時刻。",
+      "start_sec": 259.488,
+      "end_sec": 264.139,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/69f77f9cdc80bb266b8c4f7bedcf32d65890575728f761d0cd14dc1f622b2c73.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "celebrate",
+      "start_sec": 264.739,
+      "end_sec": 266.188,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a735932fe953b1b118ab570201996f760e6e99392762033a7aac7d033ca0ca.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "celebrate"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, E, L, E, B, R, A, T, E",
+      "start_sec": 266.588,
+      "end_sec": 271.43,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4214497e9e40a64aa9395179737dbf025d9329e90545832894549c7107a5f47e.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "celebrate"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "celebrate",
+      "start_sec": 271.83,
+      "end_sec": 273.279,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a735932fe953b1b118ab570201996f760e6e99392762033a7aac7d033ca0ca.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "celebrate"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，慶祝。",
+      "start_sec": 273.679,
+      "end_sec": 276.65,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0d746e13e674ee3181129957d2d8d3b25c9d68589cbd287316b7ab56cb8b748.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "celebrate"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Travel agencies advised tourists to plan their schedules carefully.",
+      "start_sec": 277.05,
+      "end_sec": 281.818,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8e90d7f19e2db0c22b0e6baeada124eec72bf14d4a70d6de8442c550b592d20b.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "旅行社建議遊客們仔細規劃行程。",
+      "start_sec": 282.618,
+      "end_sec": 285.829,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/035c3cc08b904d6577b62208540799c619cbdf8d8b6f932cdec1652295422db7.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "carefully",
+      "start_sec": 286.429,
+      "end_sec": 287.465,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96f0d075157ce6a8bd6cf7690e433b7070d0dd9e0554db1d0eb4e37e907a539b.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "carefully"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, A, R, E, F, U, L, L, Y",
+      "start_sec": 287.865,
+      "end_sec": 295.496,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5c739d3595e1a29713b956f1593b0260f4d25ec77d34f4ef6c796121659423cb.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "carefully"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "carefully",
+      "start_sec": 295.896,
+      "end_sec": 296.932,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96f0d075157ce6a8bd6cf7690e433b7070d0dd9e0554db1d0eb4e37e907a539b.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "carefully"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，仔細地。",
+      "start_sec": 297.332,
+      "end_sec": 300.214,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5d02fbd2b47879379c880336f7c6601cd7c81aa5f1699fe85a05d4286e62843.wav",
+      "story_index": 3,
+      "sentence_id": "s05",
+      "word": "carefully"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 301.614,
+      "end_sec": 305.054,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "officials",
+      "start_sec": 305.554,
+      "end_sec": 306.913,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/867981db7720fefdca8b933efc702afd0f25776dd3198c8a0b1b465b2427d1dd.wav",
+      "word": "officials"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，官員。",
+      "start_sec": 307.313,
+      "end_sec": 310.324,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4e295489e4f7e081f1df99ecd7114d055cd1ce18ddfacfdd0c95b129e9b624a4.wav",
+      "word": "officials"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "importance",
+      "start_sec": 310.724,
+      "end_sec": 312.316,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1ac51798c610c49a38d16a1a698d3b393ede3773e25551c750600f9e30a9baeb.wav",
+      "word": "importance"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，重要性。",
+      "start_sec": 312.716,
+      "end_sec": 315.726,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/84ec42170db44fa4807813a74d5bd8caac7bc0539002febaca01a3b719097e13.wav",
+      "word": "importance"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "progress",
+      "start_sec": 316.126,
+      "end_sec": 317.485,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3324205218ead882e0958051ab2007460d48eabb65ec92637640ad945b186b41.wav",
+      "word": "progress"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，進步；發展。",
+      "start_sec": 317.885,
+      "end_sec": 320.957,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/eaf4665ed875187f7d27907d62cf23f85d133e5dcf84f1bafa87e753fa1869d4.wav",
+      "word": "progress"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "complex",
+      "start_sec": 321.357,
+      "end_sec": 323.123,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/27e8d348c5eeafcc94847c24f53495f6e5279adeaf6a6ddab50336c70930a3cf.wav",
+      "word": "complex"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，複雜的。",
+      "start_sec": 323.523,
+      "end_sec": 326.724,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6048076db424f0485456ba6814d6c64eb22e6daed8edee00227e164b2b2bd977.wav",
+      "word": "complex"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "challenges",
+      "start_sec": 327.124,
+      "end_sec": 328.953,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a21774cfea9c8e06ae0c3248f44b575b157f05c42a74bf38eb18bae7b9f8c411.wav",
+      "word": "challenges"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，挑戰。",
+      "start_sec": 329.353,
+      "end_sec": 332.244,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1575974495aabb98773f9ab7fce994d1e8ace7a2daec206a972d39b028892784.wav",
+      "word": "challenges"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "regulations",
+      "start_sec": 332.644,
+      "end_sec": 334.387,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8b737e3fa58d2b1c94e825c5d67db6fb5f3058a306f1cb4930f744d3826b7e84.wav",
+      "word": "regulations"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，法規；規範。",
+      "start_sec": 334.787,
+      "end_sec": 338.318,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0d97db77de49a624b4ee0d0b7e79bf7991df69a54a3893c4cef0f84575f2e29b.wav",
+      "word": "regulations"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "celebrate",
+      "start_sec": 338.718,
+      "end_sec": 340.168,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0a735932fe953b1b118ab570201996f760e6e99392762033a7aac7d033ca0ca.wav",
+      "word": "celebrate"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，慶祝。",
+      "start_sec": 340.568,
+      "end_sec": 343.539,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f0d746e13e674ee3181129957d2d8d3b25c9d68589cbd287316b7ab56cb8b748.wav",
+      "word": "celebrate"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "carefully",
+      "start_sec": 343.939,
+      "end_sec": 344.974,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96f0d075157ce6a8bd6cf7690e433b7070d0dd9e0554db1d0eb4e37e907a539b.wav",
+      "word": "carefully"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，仔細地。",
+      "start_sec": 345.374,
+      "end_sec": 348.256,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d5d02fbd2b47879379c880336f7c6601cd7c81aa5f1699fe85a05d4286e62843.wav",
+      "word": "carefully"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 348.656,
+      "end_sec": 352.788,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 353.188,
+      "end_sec": 356.229,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}
