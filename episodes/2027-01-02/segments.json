@@ -1,0 +1,995 @@
+{
+  "date": "2027-01-02",
+  "total_duration_sec": 422.916,
+  "cache_hits": 41,
+  "cache_misses": 57,
+  "segments": [
+    {
+      "type": "intro",
+      "lang": "en",
+      "text": "Welcome to NEWS IN 10 — Jan 2.",
+      "start_sec": 0.0,
+      "end_sec": 3.709,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/891a1a84ad3b7f1a6322966e5938f9532d4fa952b7b7b159b1fef4ed7b2dae9e.wav"
+    },
+    {
+      "type": "intro",
+      "lang": "zh",
+      "text": "歡迎收聽 NEWS IN 10 每日新聞英語｜1 月 2 日。",
+      "start_sec": 4.109,
+      "end_sec": 9.56,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d71f5bec9c4bba3ef6e54af35af7c605636c243b4fbb252ce26ff0eafb0452f.wav"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 1 則新聞：臺灣舉辦元旦升旗典禮並強調國家安全",
+      "start_sec": 10.56,
+      "end_sec": 15.171,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5bba5eb18c6db5d2f88ee54e0c8cd463b902c8b6c12ceb6b2c127cd98d91aece.wav",
+      "story_index": 1
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Thousands gathered outside the presidential office to join the annual flag-raising ceremony.",
+      "start_sec": 15.771,
+      "end_sec": 22.781,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1629c21a42bd4d4fa41fa7b6775e61ec7fe2f36d2cd92b72c90b617b06f2040f.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "數千人聚集在總統府外參加年度升旗典禮。",
+      "start_sec": 23.581,
+      "end_sec": 28.152,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/fb9142a226b6dc9a6fef9082508ab01acff66ede3bbd3bcd55d8fb56470e2a37.wav",
+      "story_index": 1,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "annual",
+      "start_sec": 28.752,
+      "end_sec": 30.119,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/406f81c74ebec91c77c8b608fd0f1a4a27570aa7c6da8ef375f7a3a529588914.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "annual"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, N, N, U, A, L",
+      "start_sec": 30.519,
+      "end_sec": 31.881,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2c62fcd0a7ea8eeadcc40118234e644a9eed54c31ebf49738b94f656ac1b6113.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "annual"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "annual",
+      "start_sec": 32.281,
+      "end_sec": 33.648,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/406f81c74ebec91c77c8b608fd0f1a4a27570aa7c6da8ef375f7a3a529588914.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "annual"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，年度的；每年的。",
+      "start_sec": 34.048,
+      "end_sec": 38.299,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6b4a36c10e30a53319a585b9d9abbbe8a5fbf9eee87057dc6fb271f667019ece.wav",
+      "story_index": 1,
+      "sentence_id": "s01",
+      "word": "annual"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Citizens braved the early morning chill to welcome the first sunrise of the year.",
+      "start_sec": 38.699,
+      "end_sec": 45.28,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a9cd9d4877b27e33c4c9e6678769f4b4bc398b53ae476e58905c4f31a36b36f3.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "市民們冒著清晨的寒意，迎接今年的第一道曙光。",
+      "start_sec": 46.08,
+      "end_sec": 51.331,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/08230b69208c35ffd9a5d41445e5fadf28129cf41a4ac9cb8999d0014feadab5.wav",
+      "story_index": 1,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "chill",
+      "start_sec": 51.931,
+      "end_sec": 53.106,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/12266048348dd8bdc71b67a17fb9776d2650fb2fbe62bb4f61817de6ee5ec9a3.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "chill"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, H, I, L, L",
+      "start_sec": 53.506,
+      "end_sec": 54.727,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/499360f9f86c580499a866b9988ea7ef382aa1c7fca012ea436ab11bc9a7c75b.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "chill"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "chill",
+      "start_sec": 55.127,
+      "end_sec": 56.302,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/12266048348dd8bdc71b67a17fb9776d2650fb2fbe62bb4f61817de6ee5ec9a3.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "chill"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，寒意；風寒。",
+      "start_sec": 56.702,
+      "end_sec": 61.033,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/52e334e548e521777477a0184b4b8551fb1eb469397ed5670c265c230c9d4a64.wav",
+      "story_index": 1,
+      "sentence_id": "s02",
+      "word": "chill"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "President Lai Ching-te delivered an address focusing on national security and economic growth.",
+      "start_sec": 61.433,
+      "end_sec": 69.055,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9b970690495e69b152bddebfea11e0679d9fb40fed682eca06c98442b7ecd67c.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "賴清德總統發表了聚焦於國家安全與經濟成長的演講。",
+      "start_sec": 69.855,
+      "end_sec": 75.146,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3ab0b37db4091e39a9298a90533dedd16027ad2e8dec8884fa4785240c2a89c2.wav",
+      "story_index": 1,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "address",
+      "start_sec": 75.746,
+      "end_sec": 77.068,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3b2f9467db44b257bbceb58e400402356d8aa2c9e269f6a54e18e2c7aad7eb9f.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "address"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "A, D, D, R, E, S, S",
+      "start_sec": 77.468,
+      "end_sec": 78.965,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/91f4c2ef749f4f3c18a90e62386e5b30351aaa5fb2214e0aa131e5de30ebe9c9.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "address"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "address",
+      "start_sec": 79.365,
+      "end_sec": 80.687,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3b2f9467db44b257bbceb58e400402356d8aa2c9e269f6a54e18e2c7aad7eb9f.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "address"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，演說；演講。",
+      "start_sec": 81.087,
+      "end_sec": 84.978,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c3d43f5e329af194361f4538142196304ef750ced1f929ea459becc65000ef4c.wav",
+      "story_index": 1,
+      "sentence_id": "s03",
+      "word": "address"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The event also featured a special exhibition showcasing domestic defense capabilities.",
+      "start_sec": 85.378,
+      "end_sec": 92.348,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d074798eb8d788541fe4f85b2573b759323061205e3928f9cd5844201c989e27.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "活動中也特別展出了國內的國防實力。",
+      "start_sec": 93.148,
+      "end_sec": 96.439,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/cdfd25c223ed9f28077a30d3c926ef3b66674c081d0ee66855cbb071229f7198.wav",
+      "story_index": 1,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Leaders emphasized resilience and peace as key priorities for the upcoming year.",
+      "start_sec": 97.039,
+      "end_sec": 103.237,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9371f61977f424a00e3ebbe84eb2fde42d85f0ae0424c65a1f63db1fd0a17675.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "領導人強調韌性與和平是新年度的主要工作目標。",
+      "start_sec": 104.037,
+      "end_sec": 109.808,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2b4d7f3dc9b43b4bce6a8f347b699af4753e603fb40fef3831d620b57c1f9f58.wav",
+      "story_index": 1,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "resilience",
+      "start_sec": 110.408,
+      "end_sec": 112.378,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d1dbebef1320e8ea8512385368ac402833d2c47b2112920099effcc4c0fda17.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "resilience"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "R, E, S, I, L, I, E, N, C, E",
+      "start_sec": 112.778,
+      "end_sec": 124.205,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/53f8cd3f65c12cd31ccebc00c30c9acceeecb7512cf266a198431f0da104faa1.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "resilience"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "resilience",
+      "start_sec": 124.605,
+      "end_sec": 126.576,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d1dbebef1320e8ea8512385368ac402833d2c47b2112920099effcc4c0fda17.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "resilience"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，韌性；恢復力。",
+      "start_sec": 126.976,
+      "end_sec": 130.867,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ca2fdd072e34517ea2f24a537106e6f4227ff839b4cd680f32f71d58b616df6.wav",
+      "story_index": 1,
+      "sentence_id": "s05",
+      "word": "resilience"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 2 則新聞：中國提出新法規以管理先進人工智慧模型",
+      "start_sec": 132.767,
+      "end_sec": 138.738,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9898aa8da7aec49dfabf509353a40e0a3167cb352ae13a7c14fd01c78a82574f.wav",
+      "story_index": 2
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Authorities have introduced draft rules aimed at controlling powerful artificial intelligence systems.",
+      "start_sec": 139.338,
+      "end_sec": 146.814,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/29c3b0f6de7c96992a9e9a6dfcb9a17a5d05862461896fa11b37b250bac6a68b.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官方已推出旨在控制強大人工智慧系統的草案規則。",
+      "start_sec": 147.614,
+      "end_sec": 152.345,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1a85cf9f784ff98faf7345d821f9268b445b5fafa038053d8401026fabd1ce62.wav",
+      "story_index": 2,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "draft",
+      "start_sec": 152.945,
+      "end_sec": 154.064,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d89b5638e50c98a2e91956077c5f572e001d1ff0702147844e3713625926cd3d.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "draft"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "D, R, A, F, T",
+      "start_sec": 154.464,
+      "end_sec": 157.725,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d8e909f89a933f95d1fe69cd01f6fd94031ee67dd0b6cc61bac681a8eb8b20a1.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "draft"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "draft",
+      "start_sec": 158.125,
+      "end_sec": 159.243,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d89b5638e50c98a2e91956077c5f572e001d1ff0702147844e3713625926cd3d.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "draft"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，草案；草稿。",
+      "start_sec": 159.643,
+      "end_sec": 163.405,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7e65592c1772b512b356a4259eb6c8063210ba26d40d22525abdd655241cbde6.wav",
+      "story_index": 2,
+      "sentence_id": "s01",
+      "word": "draft"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The proposed legislation seeks to prevent extreme risks and ensure safety.",
+      "start_sec": 163.805,
+      "end_sec": 169.472,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0b86ba60c87063f8d6b12b4c61298cdb9929efa27d4213c28ace184356b0d38a.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這項擬議中的法規旨在預防極端風險並確保安全。",
+      "start_sec": 170.272,
+      "end_sec": 174.994,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7f9accb1045b61b6271a2d1c20a3c5fa7d86f2e469edd36e6a71664ec0c1ddd4.wav",
+      "story_index": 2,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "legislation",
+      "start_sec": 175.594,
+      "end_sec": 177.187,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a7c9d2ba8426d140259c9490a2c453d2e946b79dd351ed91783811c47b26e5dc.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "legislation"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "L, E, G, I, S, L, A, T, I, O, N",
+      "start_sec": 177.587,
+      "end_sec": 179.506,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9584dc74c3ca4ecdc235567f7dba684141b15b82a34e97c99baeac6241354ae0.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "legislation"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "legislation",
+      "start_sec": 179.906,
+      "end_sec": 181.498,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a7c9d2ba8426d140259c9490a2c453d2e946b79dd351ed91783811c47b26e5dc.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "legislation"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，法規；立法。",
+      "start_sec": 181.898,
+      "end_sec": 185.58,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8044018c583d2456955a2faa68b14acc3dfd24edd039583cdac03d372293481b.wav",
+      "story_index": 2,
+      "sentence_id": "s02",
+      "word": "legislation"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Officials want to stop models from escaping control or launching cyber-attacks.",
+      "start_sec": 185.98,
+      "end_sec": 191.694,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/698259b005f28632be1109e1551fb5f95a22098c9eedc3b9a850ddad1d197eb2.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "官員希望防止模型失控或發動網路攻擊。",
+      "start_sec": 192.494,
+      "end_sec": 196.395,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/45c51e59e3741f763c428b6d8136967148ec5e8ddb07e95fb95932881f8a6c50.wav",
+      "story_index": 2,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Experts hope this measure could encourage better cross-border safety cooperation.",
+      "start_sec": 196.995,
+      "end_sec": 202.668,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/143fff1a12194cde261d378d3fd176ae03551b19bef44658d20882c828e32401.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "專家希望這項措施能促進更好的跨國安全合作。",
+      "start_sec": 203.468,
+      "end_sec": 207.85,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/0ab33a88c6bb38ba0f248ade7eda5fdfe36d0ef4032958613b6d7dd4225a92ad.wav",
+      "story_index": 2,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "cooperation",
+      "start_sec": 208.45,
+      "end_sec": 210.281,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/20537d814178b3bc6938d54eab484a4f251ca4f2ceae40e7bea886da1175bbc5.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "cooperation"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "C, O, O, P, E, R, A, T, I, O, N",
+      "start_sec": 210.681,
+      "end_sec": 226.903,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/5968d00d4fb52fd08d8f7c6fb2a7ec834c13bf1372dcecfa6b9c10a2dafade6e.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "cooperation"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "cooperation",
+      "start_sec": 227.303,
+      "end_sec": 229.134,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/20537d814178b3bc6938d54eab484a4f251ca4f2ceae40e7bea886da1175bbc5.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "cooperation"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，合作；協力。",
+      "start_sec": 229.534,
+      "end_sec": 233.376,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2073cc925289f2f38a86142606465e852cc2f5c59708011ca93149bdcf5ef7f3.wav",
+      "story_index": 2,
+      "sentence_id": "s04",
+      "word": "cooperation"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "The technology sector continues to face intense debate regarding proper oversight.",
+      "start_sec": 233.776,
+      "end_sec": 239.679,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/afb6b60716ced48981d83a4766163e618ad272a56fe3feed2984940c02c4c5f9.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "科技產業對於適當的監管仍面臨激烈的辯論。",
+      "start_sec": 240.479,
+      "end_sec": 244.36,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/834ca946508c3dc3c9d92a4b7be2512bf851db773eec5aabc662cd03f3633e2f.wav",
+      "story_index": 2,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "oversight",
+      "start_sec": 244.96,
+      "end_sec": 246.018,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4650e3ca46137b7c990249a9aaf2a33a167ba90fd0ed3780e36bd77f5c4d77f6.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "oversight"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "O, V, E, R, S, I, G, H, T",
+      "start_sec": 246.418,
+      "end_sec": 255.353,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/58404862b18530f2954db04d3c356982c2482b191d2f4c81a03a12f875f45435.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "oversight"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "oversight",
+      "start_sec": 255.753,
+      "end_sec": 256.811,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4650e3ca46137b7c990249a9aaf2a33a167ba90fd0ed3780e36bd77f5c4d77f6.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "oversight"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，監督；監管。",
+      "start_sec": 257.211,
+      "end_sec": 260.803,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ecf3a891518ada3e92ad04dc3dfd1d8bdcff95239b8d5e02965374946658608f.wav",
+      "story_index": 2,
+      "sentence_id": "s05",
+      "word": "oversight"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "第 3 則新聞：數十個航班讓旅客能夠慶祝兩次新年",
+      "start_sec": 262.703,
+      "end_sec": 267.575,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2a366337bab85124dbcd9e5bff922896d259e44e87b539b48f5a067b8a0bd4bb.wav",
+      "story_index": 3
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "A unique scheduling quirk allows some air travelers to turn back the clock.",
+      "start_sec": 268.175,
+      "end_sec": 273.631,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f1ef760da425227838322ab37c285c11aa6c73aecfc00100bb73fdee341c01a7.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "一項獨特的時刻表巧合讓一些搭機旅客能夠倒轉時鐘。",
+      "start_sec": 274.431,
+      "end_sec": 279.483,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/936e74fe1ba36f7e187ea9391d721fd28bfc02f218439df32892b8d60e91052b.wav",
+      "story_index": 3,
+      "sentence_id": "s01"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "quirk",
+      "start_sec": 280.083,
+      "end_sec": 280.867,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6ac609a0969b1765678d927dbf571072c629894178e780def12a38e8f5eb6ce6.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "quirk"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "Q, U, I, R, K",
+      "start_sec": 281.267,
+      "end_sec": 284.479,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/b64c55bf2f98c0a5e203fc5dc50760d3f2e9c48511a8467f30f4c61de0533622.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "quirk"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "quirk",
+      "start_sec": 284.879,
+      "end_sec": 285.664,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6ac609a0969b1765678d927dbf571072c629894178e780def12a38e8f5eb6ce6.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "quirk"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，巧合；怪癖。",
+      "start_sec": 286.064,
+      "end_sec": 289.175,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a17a827cebcb7fa2c02ca9c1a31318fc1cb9cef05dbad89c50a13f481a85d33d.wav",
+      "story_index": 3,
+      "sentence_id": "s01",
+      "word": "quirk"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Numerous scheduled flights cross the international date line right around midnight.",
+      "start_sec": 289.575,
+      "end_sec": 295.418,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c791bb5e9ddfbf6fb25f99ab6e8bc67d4a1beccbb4b44a547ce02e710219ad29.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "許多排定的航班剛好在午夜時分跨越國際換日線。",
+      "start_sec": 296.218,
+      "end_sec": 301.4,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a2a940c9e0639deaa5765c63df5d249b0b4fda0b0d9347f4b3887d67b9e8bcef.wav",
+      "story_index": 3,
+      "sentence_id": "s02"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Passengers can take off in the new year and land back in the previous year.",
+      "start_sec": 302.0,
+      "end_sec": 307.302,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a01b2575501cce190af5c9e863587df2999bbdf02c0a13e75a7ec99ada8498bc.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "旅客可以在新年起飛，並降落回到前一年。",
+      "start_sec": 308.102,
+      "end_sec": 312.483,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9434b6296d02a1ca3e458db22e9abafda729c69f1fbd658eddda2c2d4695f2c8.wav",
+      "story_index": 3,
+      "sentence_id": "s03"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "This unusual phenomenon gives tourists a rare chance to celebrate the countdown twice.",
+      "start_sec": 313.083,
+      "end_sec": 319.949,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7c936e3b016ce5595dbbb5755c40e428092cd727587e41b47f839a5cfb7711fd.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "這種不尋常的現象給了遊客難得的機會慶祝兩次倒數計時。",
+      "start_sec": 320.749,
+      "end_sec": 325.89,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/959e881a621a19b0b4a5f0563bb15bd0774d16febfcb1d3aa70fd169f51b594e.wav",
+      "story_index": 3,
+      "sentence_id": "s04"
+    },
+    {
+      "type": "vocab_word",
+      "lang": "en",
+      "text": "phenomenon",
+      "start_sec": 326.49,
+      "end_sec": 327.717,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9a24269822095ca24bb14290673db6b403a2285d991cdc00ab8f3878a765e02a.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "phenomenon"
+    },
+    {
+      "type": "vocab_spell",
+      "lang": "en",
+      "text": "P, H, E, N, O, M, E, N, O, N",
+      "start_sec": 328.117,
+      "end_sec": 334.558,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1f1ceb7536d95d8181a748c6e5d9e82de8087230753d3b14fe2eb2b81afc69e5.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "phenomenon"
+    },
+    {
+      "type": "vocab_word_repeat",
+      "lang": "en",
+      "text": "phenomenon",
+      "start_sec": 334.958,
+      "end_sec": 336.185,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9a24269822095ca24bb14290673db6b403a2285d991cdc00ab8f3878a765e02a.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "phenomenon"
+    },
+    {
+      "type": "vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，現象。",
+      "start_sec": 336.585,
+      "end_sec": 339.207,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bcadca29d93880026b16eb9b4f251b3406ef60eb6b04d7425edee8c9bb66ed94.wav",
+      "story_index": 3,
+      "sentence_id": "s04",
+      "word": "phenomenon"
+    },
+    {
+      "type": "en",
+      "lang": "en",
+      "text": "Aviation tracking platforms noted dozens of such special routes in operation.",
+      "start_sec": 339.607,
+      "end_sec": 345.891,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/f177bdf639d558fa14a6ed3a54c2b3b57b966516c04ac3d664d43f9638b36b77.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "zh",
+      "lang": "zh",
+      "text": "航空追蹤平臺記錄了數十條營運中的此類特殊航線。",
+      "start_sec": 346.691,
+      "end_sec": 351.382,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/999776db3ec46179442e9e4d08d9eb0fa92bfdace4fbf179805f93f30bb0820f.wav",
+      "story_index": 3,
+      "sentence_id": "s05"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "最後讓我們快速複習今天學到的單字。",
+      "start_sec": 352.982,
+      "end_sec": 356.423,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/96a8c12ff414ac63850914dd9f7d466a5ac048c7088759e1aad393a3ce3e5747.wav"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "annual",
+      "start_sec": 356.923,
+      "end_sec": 358.289,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/406f81c74ebec91c77c8b608fd0f1a4a27570aa7c6da8ef375f7a3a529588914.wav",
+      "word": "annual"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，年度的；每年的。",
+      "start_sec": 358.689,
+      "end_sec": 362.94,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6b4a36c10e30a53319a585b9d9abbbe8a5fbf9eee87057dc6fb271f667019ece.wav",
+      "word": "annual"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "chill",
+      "start_sec": 363.34,
+      "end_sec": 364.516,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/12266048348dd8bdc71b67a17fb9776d2650fb2fbe62bb4f61817de6ee5ec9a3.wav",
+      "word": "chill"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，寒意；風寒。",
+      "start_sec": 364.916,
+      "end_sec": 369.247,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/52e334e548e521777477a0184b4b8551fb1eb469397ed5670c265c230c9d4a64.wav",
+      "word": "chill"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "address",
+      "start_sec": 369.647,
+      "end_sec": 370.969,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/3b2f9467db44b257bbceb58e400402356d8aa2c9e269f6a54e18e2c7aad7eb9f.wav",
+      "word": "address"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，演說；演講。",
+      "start_sec": 371.369,
+      "end_sec": 375.259,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/c3d43f5e329af194361f4538142196304ef750ced1f929ea459becc65000ef4c.wav",
+      "word": "address"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "resilience",
+      "start_sec": 375.659,
+      "end_sec": 377.63,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/1d1dbebef1320e8ea8512385368ac402833d2c47b2112920099effcc4c0fda17.wav",
+      "word": "resilience"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，韌性；恢復力。",
+      "start_sec": 378.03,
+      "end_sec": 381.921,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ca2fdd072e34517ea2f24a537106e6f4227ff839b4cd680f32f71d58b616df6.wav",
+      "word": "resilience"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "draft",
+      "start_sec": 382.321,
+      "end_sec": 383.44,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/d89b5638e50c98a2e91956077c5f572e001d1ff0702147844e3713625926cd3d.wav",
+      "word": "draft"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，草案；草稿。",
+      "start_sec": 383.84,
+      "end_sec": 387.601,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/7e65592c1772b512b356a4259eb6c8063210ba26d40d22525abdd655241cbde6.wav",
+      "word": "draft"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "legislation",
+      "start_sec": 388.001,
+      "end_sec": 389.594,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a7c9d2ba8426d140259c9490a2c453d2e946b79dd351ed91783811c47b26e5dc.wav",
+      "word": "legislation"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，法規；立法。",
+      "start_sec": 389.994,
+      "end_sec": 393.676,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8044018c583d2456955a2faa68b14acc3dfd24edd039583cdac03d372293481b.wav",
+      "word": "legislation"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "cooperation",
+      "start_sec": 394.076,
+      "end_sec": 395.907,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/20537d814178b3bc6938d54eab484a4f251ca4f2ceae40e7bea886da1175bbc5.wav",
+      "word": "cooperation"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，合作；協力。",
+      "start_sec": 396.307,
+      "end_sec": 400.149,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/2073cc925289f2f38a86142606465e852cc2f5c59708011ca93149bdcf5ef7f3.wav",
+      "word": "cooperation"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "oversight",
+      "start_sec": 400.549,
+      "end_sec": 401.607,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/4650e3ca46137b7c990249a9aaf2a33a167ba90fd0ed3780e36bd77f5c4d77f6.wav",
+      "word": "oversight"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，監督；監管。",
+      "start_sec": 402.007,
+      "end_sec": 405.598,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/ecf3a891518ada3e92ad04dc3dfd1d8bdcff95239b8d5e02965374946658608f.wav",
+      "word": "oversight"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "quirk",
+      "start_sec": 405.998,
+      "end_sec": 406.783,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/6ac609a0969b1765678d927dbf571072c629894178e780def12a38e8f5eb6ce6.wav",
+      "word": "quirk"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，巧合；怪癖。",
+      "start_sec": 407.183,
+      "end_sec": 410.294,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/a17a827cebcb7fa2c02ca9c1a31318fc1cb9cef05dbad89c50a13f481a85d33d.wav",
+      "word": "quirk"
+    },
+    {
+      "type": "outro_vocab_en",
+      "lang": "en",
+      "text": "phenomenon",
+      "start_sec": 410.694,
+      "end_sec": 411.921,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/9a24269822095ca24bb14290673db6b403a2285d991cdc00ab8f3878a765e02a.wav",
+      "word": "phenomenon"
+    },
+    {
+      "type": "outro_vocab_zh",
+      "lang": "zh",
+      "text": "這個字的中文意思是，現象。",
+      "start_sec": 412.321,
+      "end_sec": 414.943,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/bcadca29d93880026b16eb9b4f251b3406ef60eb6b04d7425edee8c9bb66ed94.wav",
+      "word": "phenomenon"
+    },
+    {
+      "type": "outro",
+      "lang": "en",
+      "text": "Thanks for listening to NEWS IN 10. See you tomorrow!",
+      "start_sec": 415.343,
+      "end_sec": 419.475,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/8ad249f376a23a4cbbf58f606f65845bb1776f86978a4803799b18a1390cf4d3.wav"
+    },
+    {
+      "type": "outro",
+      "lang": "zh",
+      "text": "感謝收聽 NEWS IN 10，我們明天見。",
+      "start_sec": 419.875,
+      "end_sec": 422.916,
+      "audio_file": "/home/runner/work/daily-news-english/daily-news-english/.tts_cache/dcfa8d1f94019496e8a2ebe1525c7d9693ecc76c8b44fafc49f20caf499d410f.wav"
+    }
+  ]
+}

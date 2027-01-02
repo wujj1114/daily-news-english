@@ -1,0 +1,200 @@
+{
+  "date": "2027-01-02",
+  "title_en": "NEWS IN 10 — Jan 2",
+  "title_zh": "NEWS IN 10 每日新聞英語｜1 月 2 日",
+  "stories": [
+    {
+      "topic": "臺灣",
+      "headline_en": "Taiwan Holds New Year Flag-Raising and Emphasizes Security",
+      "headline_zh": "臺灣舉辦元旦升旗典禮並強調國家安全",
+      "sources": [
+        "https://www.taiwanplus.com",
+        "https://www.taipeitimes.com"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Thousands gathered outside the presidential office to join the annual flag-raising ceremony.",
+          "zh": "數千人聚集在總統府外參加年度升旗典禮。",
+          "vocab": [
+            {
+              "word": "annual",
+              "ipa": "/ˈænjuəl/",
+              "pos": "adj.",
+              "zh": "年度的；每年的"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "Citizens braved the early morning chill to welcome the first sunrise of the year.",
+          "zh": "市民們冒著清晨的寒意，迎接今年的第一道曙光。",
+          "vocab": [
+            {
+              "word": "chill",
+              "ipa": "/tʃˈɪl/",
+              "pos": "n.",
+              "zh": "寒意；風寒"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "President Lai Ching-te delivered an address focusing on national security and economic growth.",
+          "zh": "賴清德總統發表了聚焦於國家安全與經濟成長的演講。",
+          "vocab": [
+            {
+              "word": "address",
+              "ipa": "/ˈædɹˌɛs/",
+              "pos": "n.",
+              "zh": "演說；演講"
+            }
+          ]
+        },
+        {
+          "id": "s04",
+          "en": "The event also featured a special exhibition showcasing domestic defense capabilities.",
+          "zh": "活動中也特別展出了國內的國防實力。",
+          "vocab": []
+        },
+        {
+          "id": "s05",
+          "en": "Leaders emphasized resilience and peace as key priorities for the upcoming year.",
+          "zh": "領導人強調韌性與和平是新年度的主要工作目標。",
+          "vocab": [
+            {
+              "word": "resilience",
+              "ipa": "/ɹɪzˈɪliəns/",
+              "pos": "n.",
+              "zh": "韌性；恢復力"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "AI 發展",
+      "headline_en": "China Proposes New Regulations to Manage Advanced AI Models",
+      "headline_zh": "中國提出新法規以管理先進人工智慧模型",
+      "sources": [
+        "https://www.theguardian.com",
+        "https://apnews.com"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "Authorities have introduced draft rules aimed at controlling powerful artificial intelligence systems.",
+          "zh": "官方已推出旨在控制強大人工智慧系統的草案規則。",
+          "vocab": [
+            {
+              "word": "draft",
+              "ipa": "/dɹˈæft/",
+              "pos": "n.",
+              "zh": "草案；草稿"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "The proposed legislation seeks to prevent extreme risks and ensure safety.",
+          "zh": "這項擬議中的法規旨在預防極端風險並確保安全。",
+          "vocab": [
+            {
+              "word": "legislation",
+              "ipa": "/lˌɛdʒəslˈeɪʃən/",
+              "pos": "n.",
+              "zh": "法規；立法"
+            }
+          ]
+        },
+        {
+          "id": "s03",
+          "en": "Officials want to stop models from escaping control or launching cyber-attacks.",
+          "zh": "官員希望防止模型失控或發動網路攻擊。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "Experts hope this measure could encourage better cross-border safety cooperation.",
+          "zh": "專家希望這項措施能促進更好的跨國安全合作。",
+          "vocab": [
+            {
+              "word": "cooperation",
+              "ipa": "/koʊˌɑpɚˈeɪʃən/",
+              "pos": "n.",
+              "zh": "合作；協力"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "The technology sector continues to face intense debate regarding proper oversight.",
+          "zh": "科技產業對於適當的監管仍面臨激烈的辯論。",
+          "vocab": [
+            {
+              "word": "oversight",
+              "ipa": "/ˈoʊvɚsˌaɪt/",
+              "pos": "n.",
+              "zh": "監督；監管"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "topic": "旅遊",
+      "headline_en": "Dozens of Flights Let Passengers Celebrate New Year Twice",
+      "headline_zh": "數十個航班讓旅客能夠慶祝兩次新年",
+      "sources": [
+        "https://www.cbsnews.com",
+        "https://www.ctvnews.ca"
+      ],
+      "sentences": [
+        {
+          "id": "s01",
+          "en": "A unique scheduling quirk allows some air travelers to turn back the clock.",
+          "zh": "一項獨特的時刻表巧合讓一些搭機旅客能夠倒轉時鐘。",
+          "vocab": [
+            {
+              "word": "quirk",
+              "ipa": "/kwˈɝk/",
+              "pos": "n.",
+              "zh": "巧合；怪癖"
+            }
+          ]
+        },
+        {
+          "id": "s02",
+          "en": "Numerous scheduled flights cross the international date line right around midnight.",
+          "zh": "許多排定的航班剛好在午夜時分跨越國際換日線。",
+          "vocab": []
+        },
+        {
+          "id": "s03",
+          "en": "Passengers can take off in the new year and land back in the previous year.",
+          "zh": "旅客可以在新年起飛，並降落回到前一年。",
+          "vocab": []
+        },
+        {
+          "id": "s04",
+          "en": "This unusual phenomenon gives tourists a rare chance to celebrate the countdown twice.",
+          "zh": "這種不尋常的現象給了遊客難得的機會慶祝兩次倒數計時。",
+          "vocab": [
+            {
+              "word": "phenomenon",
+              "ipa": "/fənˈɑmənˌɑn/",
+              "pos": "n.",
+              "zh": "現象"
+            }
+          ]
+        },
+        {
+          "id": "s05",
+          "en": "Aviation tracking platforms noted dozens of such special routes in operation.",
+          "zh": "航空追蹤平臺記錄了數十條營運中的此類特殊航線。",
+          "vocab": []
+        }
+      ]
+    }
+  ]
+}
